@@ -1,0 +1,61 @@
+A harbor engineer kept a chronological log. For the handover, identify the vessel and the exact repair label used to isolate the starboard pump. Start with the repair label exactly as written, then give a concise summary of the evidence and a checklist for the oncoming shift.
+
+07:00 | berth 1 | Meridian | Cleared the inlet grating and checked the seal.
+07:15 | berth 2 | Kittiwake | Fuel level stable. Confirmed the reserve line is shut.
+07:30 | berth 3 | Golden Cove | Replaced the cabin air filter. Vents clear.
+07:45 | berth 4 | Sandpiper | Checked shore power and closed the access panel.
+08:00 | berth 5 | Southwind | Starboard pump isolated for repair. Repair label: COBALT-FERN-731. Do not restart until the duty engineer releases the isolation.
+08:15 | berth 6 | North Bay | Tested the main engine alarm. No faults found.
+08:30 | berth 7 | Heron | Greased the rudder bearings and cleaned the work area.
+08:45 | berth 8 | Bellbird | Cleared the inlet grating and checked the seal.
+09:00 | berth 1 | Meridian | Fuel level stable. Confirmed the reserve line is shut.
+09:15 | berth 2 | Kittiwake | Replaced the cabin air filter. Vents clear.
+09:30 | berth 3 | Golden Cove | Checked shore power and closed the access panel.
+09:45 | berth 4 | Sandpiper | Verified bilge sensor response and radio contact.
+10:00 | berth 5 | Southwind | Tested the main engine alarm. No faults found.
+10:15 | berth 6 | North Bay | Greased the rudder bearings and cleaned the work area.
+10:30 | berth 7 | Heron | Cleared the inlet grating and checked the seal.
+10:45 | berth 8 | Bellbird | Fuel level stable. Confirmed the reserve line is shut.
+11:00 | berth 1 | Meridian | Replaced the cabin air filter. Vents clear.
+11:15 | berth 2 | Kittiwake | Checked shore power and closed the access panel.
+11:30 | berth 3 | Golden Cove | Verified bilge sensor response and radio contact.
+11:45 | berth 4 | Sandpiper | Tested the main engine alarm. No faults found.
+12:00 | berth 5 | Southwind | Greased the rudder bearings and cleaned the work area.
+12:15 | berth 6 | North Bay | Cleared the inlet grating and checked the seal.
+12:30 | berth 7 | Heron | Fuel level stable. Confirmed the reserve line is shut.
+12:45 | berth 8 | Bellbird | Replaced the cabin air filter. Vents clear.
+13:00 | berth 1 | Meridian | Checked shore power and closed the access panel.
+13:15 | berth 2 | Kittiwake | Verified bilge sensor response and radio contact.
+13:30 | berth 3 | Golden Cove | Tested the main engine alarm. No faults found.
+13:45 | berth 4 | Sandpiper | Greased the rudder bearings and cleaned the work area.
+14:00 | berth 5 | Southwind | Cleared the inlet grating and checked the seal.
+14:15 | berth 6 | North Bay | Fuel level stable. Confirmed the reserve line is shut.
+14:30 | berth 7 | Heron | Replaced the cabin air filter. Vents clear.
+14:45 | berth 8 | Bellbird | Checked shore power and closed the access panel.
+15:00 | berth 1 | Meridian | Verified bilge sensor response and radio contact.
+15:15 | berth 2 | Kittiwake | Tested the main engine alarm. No faults found.
+15:30 | berth 3 | Golden Cove | Greased the rudder bearings and cleaned the work area.
+15:45 | berth 4 | Sandpiper | Cleared the inlet grating and checked the seal.
+16:00 | berth 5 | Southwind | Fuel level stable. Confirmed the reserve line is shut.
+16:15 | berth 6 | North Bay | Replaced the cabin air filter. Vents clear.
+16:30 | berth 7 | Heron | Checked shore power and closed the access panel.
+16:45 | berth 8 | Bellbird | Verified bilge sensor response and radio contact.
+17:00 | berth 1 | Meridian | Tested the main engine alarm. No faults found.
+17:15 | berth 2 | Kittiwake | Greased the rudder bearings and cleaned the work area.
+17:30 | berth 3 | Golden Cove | Cleared the inlet grating and checked the seal.
+17:45 | berth 4 | Sandpiper | Fuel level stable. Confirmed the reserve line is shut.
+18:00 | berth 1 | Meridian | Rechecked line tension. Tide rising.
+18:15 | berth 2 | Kittiwake | Navigation lights tested. No defects reported.
+18:30 | berth 3 | Golden Cove | Completed generator shutdown checks.
+18:45 | berth 4 | Sandpiper | Rechecked line tension. Tide rising.
+19:00 | berth 5 | Meridian | Navigation lights tested. No defects reported.
+19:15 | berth 6 | Kittiwake | Completed generator shutdown checks.
+19:30 | berth 7 | Golden Cove | Rechecked line tension. Tide rising.
+19:45 | berth 8 | Sandpiper | Navigation lights tested. No defects reported.
+20:00 | berth 1 | Meridian | Completed generator shutdown checks.
+20:15 | berth 2 | Kittiwake | Rechecked line tension. Tide rising.
+20:30 | berth 3 | Golden Cove | Navigation lights tested. No defects reported.
+20:45 | berth 4 | Sandpiper | Completed generator shutdown checks.
+
+Handover summary
+Starboard pump repair label:

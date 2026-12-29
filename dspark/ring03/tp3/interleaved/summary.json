@@ -1,0 +1,14 @@
+{
+  "numbers": {
+    "tokens": 144,
+    "draft_frames": 25,
+    "matched_proposals": 175,
+    "median_worker_ms": 2.157101
+  },
+  "lookup": {
+    "tokens": 16,
+    "draft_frames": 31,
+    "matched_proposals": 217,
+    "median_worker_ms": 2.199345
+  }
+}

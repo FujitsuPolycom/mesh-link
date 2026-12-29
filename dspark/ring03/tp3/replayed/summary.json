@@ -1,0 +1,50 @@
+{
+  "requests": {
+    "powers": {
+      "prompt": 22,
+      "generated": 32,
+      "rounds": 8,
+      "accepted": 24,
+      "first_difference": null,
+      "remote_seconds": 0.8949842450674623,
+      "target_seconds": 1.9279610079247504,
+      "text": " 8, 16, 32, 64, 128, 256, 512.! I need to find the sum of the first",
+      "control_text": " 8, 16, 32, 64, 128, 256, 512.! I need to find the sum of the first"
+    },
+    "numbers": {
+      "prompt": 33,
+      "generated": 144,
+      "rounds": 20,
+      "accepted": 125,
+      "first_difference": null,
+      "remote_seconds": 4.018376475898549,
+      "target_seconds": 8.170908553991467,
+      "text": "5. five\n6. six\n7. seven\n8. eight\n9. nine\n10. ten\n11. eleven\n12. twelve\n13. thirteen\n14. fourteen\n15. fifteen\n16. sixteen\n17. seventeen\n18. eighteen\n19. nineteen\n20. twenty\n21. twenty-one\n22. twenty-two\n23. twenty-three\n24. twenty-four\n25. twenty-five\n26. twenty-six\n27. twenty-seven\n28. twenty-eight\n29. twenty-nine\n30. thirty\n31. thirty-one\n32. thirty-two\n33. thirty-three\n34. thirty-four\n35. thirty-five\n36. thirty-six\n37",
+      "control_text": "5. five\n6. six\n7. seven\n8. eight\n9. nine\n10. ten\n11. eleven\n12. twelve\n13. thirteen\n14. fourteen\n15. fifteen\n16. sixteen\n17. seventeen\n18. eighteen\n19. nineteen\n20. twenty\n21. twenty-one\n22. twenty-two\n23. twenty-three\n24. twenty-four\n25. twenty-five\n26. twenty-six\n27. twenty-seven\n28. twenty-eight\n29. twenty-nine\n30. thirty\n31. thirty-one\n32. thirty-two\n33. thirty-three\n34. thirty-four\n35. thirty-five\n36. thirty-six\n37"
+    },
+    "lookup": {
+      "prompt": 185,
+      "generated": 16,
+      "rounds": 7,
+      "accepted": 11,
+      "first_difference": null,
+      "remote_seconds": 4.398672309936956,
+      "target_seconds": 2.7194183100946248,
+      "text": " Magnolia.|| assistant\nThe name of the observation station is",
+      "control_text": " Magnolia.|| assistant\nThe name of the observation station is"
+    },
+    "restart": {
+      "prompt": 22,
+      "generated": 32,
+      "rounds": 8,
+      "accepted": 24,
+      "first_difference": null,
+      "remote_seconds": 0.8919360148720443,
+      "target_seconds": 2.027354381978512,
+      "text": " 8, 16, 32, 64, 128, 256, 512.! I need to find the sum of the first",
+      "control_text": " 8, 16, 32, 64, 128, 256, 512.! I need to find the sum of the first"
+    }
+  },
+  "transactions": 78,
+  "remote_restart_equal": true
+}

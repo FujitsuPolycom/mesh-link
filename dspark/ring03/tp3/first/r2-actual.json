@@ -1,0 +1,503 @@
+{
+  "prompt": "The first ten powers of two, beginning with 1, are 1, 2, 4,",
+  "prompt_ids": [
+    671,
+    1257,
+    5147,
+    14589,
+    294,
+    1234,
+    14,
+    7407,
+    418,
+    223,
+    19,
+    14,
+    477,
+    223,
+    19,
+    14,
+    223,
+    20,
+    14,
+    223,
+    22,
+    14
+  ],
+  "runs": {
+    "remote": {
+      "first": 223,
+      "ids": [
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19
+      ],
+      "steps": [
+        {
+          "position": 22,
+          "anchor": 223,
+          "offered": [
+            26,
+            14,
+            223,
+            926,
+            14,
+            223,
+            20
+          ],
+          "accepted": 0,
+          "emitted": [
+            19
+          ]
+        },
+        {
+          "position": 23,
+          "anchor": 19,
+          "offered": [
+            14,
+            223,
+            19,
+            14,
+            223,
+            19,
+            14
+          ],
+          "accepted": 7,
+          "emitted": [
+            14,
+            223,
+            19,
+            14,
+            223,
+            19,
+            14,
+            223
+          ]
+        },
+        {
+          "position": 31,
+          "anchor": 223,
+          "offered": [
+            19,
+            14,
+            223,
+            19,
+            14,
+            223,
+            19
+          ],
+          "accepted": 7,
+          "emitted": [
+            19,
+            14,
+            223,
+            19,
+            14,
+            223,
+            19,
+            14
+          ]
+        },
+        {
+          "position": 39,
+          "anchor": 14,
+          "offered": [
+            223,
+            19,
+            14,
+            223,
+            19,
+            14,
+            223
+          ],
+          "accepted": 7,
+          "emitted": [
+            223,
+            19,
+            14,
+            223,
+            19,
+            14,
+            223,
+            19
+          ]
+        },
+        {
+          "position": 47,
+          "anchor": 19,
+          "offered": [
+            14,
+            223,
+            19,
+            14,
+            223,
+            19,
+            14
+          ],
+          "accepted": 7,
+          "emitted": [
+            14,
+            223,
+            19,
+            14,
+            223,
+            19,
+            14,
+            223
+          ]
+        }
+      ],
+      "text": " 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1",
+      "seconds": 1.7777106130961329
+    },
+    "target": {
+      "first": 223,
+      "ids": [
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19,
+        14,
+        223,
+        19
+      ],
+      "steps": [
+        {
+          "position": 22,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            19
+          ]
+        },
+        {
+          "position": 23,
+          "anchor": 19,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 24,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 25,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            19
+          ]
+        },
+        {
+          "position": 26,
+          "anchor": 19,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 27,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 28,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            19
+          ]
+        },
+        {
+          "position": 29,
+          "anchor": 19,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 30,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 31,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            19
+          ]
+        },
+        {
+          "position": 32,
+          "anchor": 19,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 33,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 34,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            19
+          ]
+        },
+        {
+          "position": 35,
+          "anchor": 19,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 36,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 37,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            19
+          ]
+        },
+        {
+          "position": 38,
+          "anchor": 19,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 39,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 40,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            19
+          ]
+        },
+        {
+          "position": 41,
+          "anchor": 19,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 42,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 43,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            19
+          ]
+        },
+        {
+          "position": 44,
+          "anchor": 19,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 45,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 46,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            19
+          ]
+        },
+        {
+          "position": 47,
+          "anchor": 19,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 48,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 49,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            19
+          ]
+        },
+        {
+          "position": 50,
+          "anchor": 19,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 51,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 52,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            19
+          ]
+        }
+      ],
+      "text": " 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1",
+      "seconds": 5.835775156039745
+    }
+  }
+}

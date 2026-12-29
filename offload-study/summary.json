@@ -1,0 +1,142 @@
+{
+  "by_width": {
+    "1": {
+      "samples": 1,
+      "graph_us": 5631.389,
+      "draft_span_us": 0,
+      "before_validate_us": 5.408,
+      "absorb_us": 88.384
+    },
+    "2": {
+      "samples": 18,
+      "graph_us": 6360.013,
+      "draft_span_us": 428.048,
+      "before_validate_us": 453.424,
+      "absorb_us": 96.56
+    },
+    "3": {
+      "samples": 124,
+      "graph_us": 7240.8765,
+      "draft_span_us": 863.5035,
+      "before_validate_us": 890.192,
+      "absorb_us": 96.6235
+    },
+    "4": {
+      "samples": 3,
+      "graph_us": 7906.205,
+      "draft_span_us": 1303.104,
+      "before_validate_us": 1330.592,
+      "absorb_us": 97.952
+    },
+    "5": {
+      "samples": 1,
+      "graph_us": 8551.164,
+      "draft_span_us": 1705.919,
+      "before_validate_us": 1732.799,
+      "absorb_us": 99.776
+    },
+    "6": {
+      "samples": 2,
+      "graph_us": 9041.835500000001,
+      "draft_span_us": 2159.631,
+      "before_validate_us": 2187.343,
+      "absorb_us": 100.896
+    }
+  },
+  "live": {
+    "coding": {
+      "rounds": 645,
+      "drafts": 1317,
+      "accepted": 888,
+      "emitted": 1533,
+      "median_tps": 345.02600258422177,
+      "committed_per_round": 2.3767441860465115,
+      "mean_round_us": 6855.367896124032,
+      "estimated_draft_fraction": 0.1286178362170521,
+      "projected_gain_pct_no_draft_cost": 14.760209878370825,
+      "min_async_candidate_tps": 297.8484154396338
+    },
+    "story": {
+      "rounds": 942,
+      "drafts": 1043,
+      "accepted": 591,
+      "emitted": 1533,
+      "median_tps": 273.54294372032297,
+      "committed_per_round": 1.627388535031847,
+      "mean_round_us": 5966.281635881104,
+      "estimated_draft_fraction": 0.07956178227927106,
+      "projected_gain_pct_no_draft_cost": 8.643902518116755,
+      "min_async_candidate_tps": 185.57935263950878
+    }
+  },
+  "head_read_proxy_us": {
+    "rtx4080s-host": 418.4104,
+    "rtx5090-host": 175.9232
+  },
+  "median_observed_head_us": 175.936,
+  "link": [
+    {
+      "request": 16,
+      "response": 20,
+      "count": 2376,
+      "p50_us": 97.901,
+      "p95_us": 103.43,
+      "p99_us": 143.497,
+      "mean_us": 98.70547306397307
+    },
+    {
+      "request": 16400,
+      "response": 20,
+      "count": 2376,
+      "p50_us": 372.408,
+      "p95_us": 391.129,
+      "p99_us": 419.801,
+      "mean_us": 373.0101026936027
+    },
+    {
+      "request": 16400,
+      "response": 993280,
+      "count": 88,
+      "p50_us": 9131.029,
+      "p95_us": 9468.975,
+      "p99_us": 9533.111,
+      "mean_us": 9228.966
+    },
+    {
+      "request": 32784,
+      "response": 20,
+      "count": 2376,
+      "p50_us": 562.63,
+      "p95_us": 569.252,
+      "p99_us": 590.657,
+      "mean_us": 562.7389297138047
+    },
+    {
+      "request": 49168,
+      "response": 20,
+      "count": 1836,
+      "p50_us": 739.087,
+      "p95_us": 951.318,
+      "p99_us": 963.781,
+      "mean_us": 709.6559738562092
+    },
+    {
+      "request": 65552,
+      "response": 20,
+      "count": 1376,
+      "p50_us": 759.503,
+      "p95_us": 861.058,
+      "p99_us": 1098.322,
+      "mean_us": 771.898851744186
+    },
+    {
+      "request": 98320,
+      "response": 20,
+      "count": 920,
+      "p50_us": 1148.012,
+      "p95_us": 1162.968,
+      "p99_us": 1329.311,
+      "mean_us": 1152.539470652174
+    }
+  ]
+}

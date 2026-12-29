@@ -1,0 +1,410 @@
+{
+  "transactions": 1257,
+  "rank_tps": [
+    46.524980842772244,
+    46.52698308546439,
+    46.522660874664716
+  ],
+  "story": {
+    "full": {
+      "decode_tps": 20.230739778697508,
+      "decode_seconds": 11.714845951879397,
+      "generated": 240,
+      "rounds": 114,
+      "rows": 912,
+      "short": 0,
+      "accepted": 126,
+      "offered": 798,
+      "rates": [
+        14.491,
+        25.178,
+        25.275
+      ],
+      "median_ms": {
+        "stage_ms": 1.3147160643711686,
+        "verifier_ms": 63.51041603088379,
+        "total_ms": 84.56187497358769,
+        "rpc_ms": 7.015178562141955,
+        "commit_project_ms": 1.2365159345790744
+      }
+    },
+    "short": {
+      "decode_tps": 28.29185936142803,
+      "decode_seconds": 8.37696798122488,
+      "generated": 240,
+      "rounds": 117,
+      "rows": 468,
+      "short": 117,
+      "accepted": 123,
+      "offered": 351,
+      "rates": [
+        26.054,
+        30.876,
+        28.354
+      ],
+      "median_ms": {
+        "stage_ms": 0.9554529096931219,
+        "verifier_ms": 48.45635223388672,
+        "total_ms": 70.10435895062983,
+        "rpc_ms": 7.5494961347430944,
+        "commit_project_ms": 1.1997728142887354
+      }
+    },
+    "adaptive": {
+      "decode_tps": 28.086869916306508,
+      "decode_seconds": 8.438106514047831,
+      "generated": 240,
+      "rounds": 105,
+      "rows": 468,
+      "short": 93,
+      "accepted": 135,
+      "offered": 363,
+      "rates": [
+        22.788,
+        31.845,
+        31.719
+      ],
+      "median_ms": {
+        "stage_ms": 0.9416451212018728,
+        "verifier_ms": 49.00841522216797,
+        "total_ms": 71.93609792739153,
+        "rpc_ms": 6.926539121195674,
+        "commit_project_ms": 1.1936919763684273
+      }
+    },
+    "repeat_only": {
+      "full": 25.226457417887097,
+      "short": 29.561289819738487,
+      "adaptive": 31.781748383662332
+    },
+    "unique_sequences": 2,
+    "adaptive_pct": 38.832638962028064
+  },
+  "list": {
+    "full": {
+      "decode_tps": 95.6467917168133,
+      "decode_seconds": 4.485252378042787,
+      "generated": 432,
+      "rounds": 60,
+      "rows": 480,
+      "short": 0,
+      "accepted": 375,
+      "offered": 420,
+      "rates": [
+        100.882,
+        92.835,
+        93.624
+      ],
+      "median_ms": {
+        "stage_ms": 1.1411246377974749,
+        "verifier_ms": 58.44878387451172,
+        "total_ms": 74.51918604783714,
+        "rpc_ms": 5.169752053916454,
+        "commit_project_ms": 1.2815799564123154
+      }
+    },
+    "short": {
+      "decode_tps": 59.20615276802128,
+      "decode_seconds": 7.245868544792756,
+      "generated": 432,
+      "rounds": 108,
+      "rows": 432,
+      "short": 108,
+      "accepted": 324,
+      "offered": 324,
+      "rates": [
+        61.979,
+        56.514,
+        59.378
+      ],
+      "median_ms": {
+        "stage_ms": 0.9907969506457448,
+        "verifier_ms": 48.457374572753906,
+        "total_ms": 67.4042240716517,
+        "rpc_ms": 5.309286992996931,
+        "commit_project_ms": 1.284915953874588
+      }
+    },
+    "adaptive": {
+      "decode_tps": 92.84141381940265,
+      "decode_seconds": 4.620782712707296,
+      "generated": 432,
+      "rounds": 60,
+      "rows": 480,
+      "short": 0,
+      "accepted": 375,
+      "offered": 420,
+      "rates": [
+        88.9,
+        95.34,
+        94.556
+      ],
+      "median_ms": {
+        "stage_ms": 1.151452073827386,
+        "verifier_ms": 58.46563148498535,
+        "total_ms": 77.14679348282516,
+        "rpc_ms": 5.648302030749619,
+        "commit_project_ms": 1.2718919897451997
+      }
+    },
+    "repeat_only": {
+      "full": 93.22770913908803,
+      "short": 57.91068245618278,
+      "adaptive": 94.94628273043845
+    },
+    "unique_sequences": 1,
+    "adaptive_pct": -2.93306011320974
+  },
+  "code": {
+    "full": {
+      "decode_tps": 88.13846678028537,
+      "decode_seconds": 3.2335484200157225,
+      "generated": 288,
+      "rounds": 36,
+      "rows": 288,
+      "short": 0,
+      "accepted": 249,
+      "offered": 252,
+      "rates": [
+        83.637,
+        90.124,
+        91.032
+      ],
+      "median_ms": {
+        "stage_ms": 1.2939160224050283,
+        "verifier_ms": 64.87783813476562,
+        "total_ms": 88.29851902555674,
+        "rpc_ms": 7.852071546949446,
+        "commit_project_ms": 1.3312759110704064
+      }
+    },
+    "short": {
+      "decode_tps": 56.90148527783447,
+      "decode_seconds": 5.0086566037498415,
+      "generated": 288,
+      "rounds": 72,
+      "rows": 288,
+      "short": 72,
+      "accepted": 216,
+      "offered": 216,
+      "rates": [
+        56.154,
+        56.062,
+        58.558
+      ],
+      "median_ms": {
+        "stage_ms": 1.000541029497981,
+        "verifier_ms": 49.00448036193848,
+        "total_ms": 70.519485976547,
+        "rpc_ms": 7.254514028318226,
+        "commit_project_ms": 1.2310439487919211
+      }
+    },
+    "adaptive": {
+      "decode_tps": 89.85457387896312,
+      "decode_seconds": 3.1717917930800468,
+      "generated": 288,
+      "rounds": 36,
+      "rows": 288,
+      "short": 0,
+      "accepted": 249,
+      "offered": 252,
+      "rates": [
+        92.513,
+        88.034,
+        89.136
+      ],
+      "median_ms": {
+        "stage_ms": 1.0899085318669677,
+        "verifier_ms": 64.95820999145508,
+        "total_ms": 88.34306348580867,
+        "rpc_ms": 8.574317558668554,
+        "commit_project_ms": 1.2026840122416615
+      }
+    },
+    "repeat_only": {
+      "full": 90.57592448799106,
+      "short": 57.282577951607635,
+      "adaptive": 88.58186662410479
+    },
+    "unique_sequences": 1,
+    "adaptive_pct": 1.9470580342130672
+  },
+  "summary": {
+    "full": {
+      "decode_tps": 28.502313788176764,
+      "decode_seconds": 6.631040602689609,
+      "generated": 192,
+      "rounds": 63,
+      "rows": 504,
+      "short": 0,
+      "accepted": 138,
+      "offered": 441,
+      "rates": [
+        19.653,
+        36.219,
+        37.366
+      ],
+      "median_ms": {
+        "stage_ms": 1.1163970921188593,
+        "verifier_ms": 66.02623748779297,
+        "total_ms": 84.81289097107947,
+        "rpc_ms": 6.454124115407467,
+        "commit_project_ms": 1.2263159733265638
+      }
+    },
+    "short": {
+      "decode_tps": 36.3330812738098,
+      "decode_seconds": 5.201870949938893,
+      "generated": 192,
+      "rounds": 69,
+      "rows": 276,
+      "short": 69,
+      "accepted": 123,
+      "offered": 207,
+      "rates": [
+        33.391,
+        38.136,
+        37.88
+      ],
+      "median_ms": {
+        "stage_ms": 0.9659810457378626,
+        "verifier_ms": 50.737056732177734,
+        "total_ms": 72.30368093587458,
+        "rpc_ms": 6.971211172640324,
+        "commit_project_ms": 1.2207480613142252
+      }
+    },
+    "adaptive": {
+      "decode_tps": 35.129040565283454,
+      "decode_seconds": 5.380164016969502,
+      "generated": 192,
+      "rounds": 66,
+      "rows": 372,
+      "short": 39,
+      "accepted": 123,
+      "offered": 306,
+      "rates": [
+        32.361,
+        36.348,
+        37.056
+      ],
+      "median_ms": {
+        "stage_ms": 1.065037096850574,
+        "verifier_ms": 55.30971336364746,
+        "total_ms": 79.42047493997961,
+        "rpc_ms": 7.247553556226194,
+        "commit_project_ms": 1.2106286594644189
+      }
+    },
+    "repeat_only": {
+      "full": 36.78355528909879,
+      "short": 38.007263514108125,
+      "adaptive": 36.69854012590127
+    },
+    "unique_sequences": 3,
+    "adaptive_pct": 23.24978535551583
+  },
+  "pooled": {
+    "full": {
+      "decode_tps": 43.73733644209929,
+      "decode_seconds": 26.064687352627516,
+      "generated": 1152,
+      "rounds": 273,
+      "rows": 2184,
+      "short": 0,
+      "accepted": 888,
+      "offered": 1911,
+      "rates": [
+        14.491,
+        100.882,
+        83.637,
+        19.653,
+        25.178,
+        92.835,
+        90.124,
+        36.219,
+        25.275,
+        93.624,
+        91.032,
+        37.366
+      ],
+      "median_ms": {
+        "stage_ms": 1.15385209210217,
+        "verifier_ms": 63.373023986816406,
+        "total_ms": 82.98246399499476,
+        "rpc_ms": 6.518875947222114,
+        "commit_project_ms": 1.2566999066621065
+      }
+    },
+    "short": {
+      "decode_tps": 44.12897973653912,
+      "decode_seconds": 25.83336407970637,
+      "generated": 1152,
+      "rounds": 366,
+      "rows": 1464,
+      "short": 366,
+      "accepted": 786,
+      "offered": 1098,
+      "rates": [
+        26.054,
+        61.979,
+        56.154,
+        33.391,
+        30.876,
+        56.514,
+        56.062,
+        38.136,
+        28.354,
+        59.378,
+        58.558,
+        37.88
+      ],
+      "median_ms": {
+        "stage_ms": 0.9687411366030574,
+        "verifier_ms": 48.9060173034668,
+        "total_ms": 69.5087774656713,
+        "rpc_ms": 6.671522976830602,
+        "commit_project_ms": 1.2292680330574512
+      }
+    },
+    "adaptive": {
+      "decode_tps": 52.75129214329684,
+      "decode_seconds": 21.610845036804676,
+      "generated": 1152,
+      "rounds": 267,
+      "rows": 1608,
+      "short": 132,
+      "accepted": 882,
+      "offered": 1341,
+      "rates": [
+        22.788,
+        88.9,
+        92.513,
+        32.361,
+        31.845,
+        95.34,
+        88.034,
+        36.348,
+        31.719,
+        94.556,
+        89.136,
+        37.056
+      ],
+      "median_ms": {
+        "stage_ms": 1.0803639888763428,
+        "verifier_ms": 57.24204635620117,
+        "total_ms": 77.66233594156802,
+        "rpc_ms": 6.9833549205213785,
+        "commit_project_ms": 1.2108602095395327
+      }
+    },
+    "repeat_only": {
+      "full": 51.164137717763424,
+      "short": 44.92917219968639,
+      "adaptive": 56.039246507408734
+    },
+    "unique_sequences": 7,
+    "adaptive_pct": 20.60929273352179
+  }
+}

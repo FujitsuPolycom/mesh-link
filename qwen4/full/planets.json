@@ -1,0 +1,209 @@
+{
+  "prompts": [
+    "Name the four planets closest to the Sun, in order. Only list the names."
+  ],
+  "inputs": [
+    [
+      [
+        248045,
+        8678,
+        198,
+        24342,
+        286,
+        4879,
+        369,
+        716,
+        310,
+        974,
+        13,
+        248046,
+        198,
+        248045,
+        846,
+        198,
+        657,
+        279,
+        2943,
+        31784,
+        17554,
+        310,
+        279,
+        7806,
+        11,
+        303,
+        1906,
+        13,
+        8020,
+        1103,
+        279,
+        4874,
+        13,
+        248046,
+        198,
+        248045,
+        74455,
+        198,
+        248068,
+        248069
+      ],
+      24
+    ]
+  ],
+  "checkpoint": "local-inference-lab/Qwen4-35B-A3B-NVFP4@79ff2f57e1debb9133b79db88fccacb63019268c",
+  "reference": {
+    "role": "single",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "torch": "2.15.0+cu132",
+    "layers": [
+      0,
+      40
+    ],
+    "load_seconds": 14.475598549935967,
+    "weights_cuda": 23771762176,
+    "results": [
+      {
+        "ids": [
+          25863,
+          24648,
+          11,
+          47334,
+          11,
+          8964,
+          11,
+          20403,
+          248046
+        ],
+        "first_ms": 1354.797087,
+        "elapsed_ns": [
+          1354797087,
+          1566026259,
+          1763997773,
+          1963031461,
+          2162817075,
+          2362151009,
+          2562865479,
+          2761739787,
+          2960821208
+        ],
+        "tps": 4.981245234983616,
+        "logits_sha256": "1c1e3ccff75d878f4edaa91cf369e56861abe734fa56a85cebb47304af33db98",
+        "boundary_sha256": null,
+        "activation_bytes": 0,
+        "mode": "single"
+      }
+    ],
+    "peak_cuda": 23890337792
+  },
+  "first": {
+    "role": "first",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "torch": "2.15.0+cu132",
+    "layers": [
+      0,
+      20
+    ],
+    "load_seconds": 7.4709089579992,
+    "weights_cuda": 11911212032,
+    "results": [
+      {
+        "ids": [
+          25863,
+          24648,
+          11,
+          47334,
+          11,
+          8964,
+          11,
+          20403,
+          248046
+        ],
+        "first_ms": 2132.905572,
+        "elapsed_ns": [
+          2132905572,
+          2315592148,
+          2475008379,
+          2647238205,
+          2819253161,
+          2989146727,
+          3163217941,
+          3337395664,
+          3497529086
+        ],
+        "tps": 5.862422798615208,
+        "logits_sha256": null,
+        "boundary_sha256": "0b3fc7abc988d4af477ca1245c7523752a45efd98973dfa10c2b8e5a77cc8c24",
+        "activation_bytes": 786432,
+        "mode": "residual"
+      }
+    ],
+    "peak_cuda": 11996886528
+  },
+  "last": {
+    "role": "last",
+    "gpu": "NVIDIA GeForce RTX 5090",
+    "torch": "2.14.1+cu132",
+    "layers": [
+      20,
+      40
+    ],
+    "load_seconds": 16.57756451301975,
+    "weights_cuda": 11869038080,
+    "results": [
+      {
+        "ids": [
+          25863,
+          24648,
+          11,
+          47334,
+          11,
+          8964,
+          11,
+          20403,
+          248046
+        ],
+        "first_ms": 2086.112396,
+        "elapsed_ns": [
+          2086112396,
+          2265774151,
+          2422594456,
+          2591942163,
+          2761080557,
+          2928205683,
+          3099913144,
+          3271805546,
+          3429905167
+        ],
+        "tps": 5.953298881081717,
+        "logits_sha256": "1c1e3ccff75d878f4edaa91cf369e56861abe734fa56a85cebb47304af33db98",
+        "boundary_sha256": "0b3fc7abc988d4af477ca1245c7523752a45efd98973dfa10c2b8e5a77cc8c24",
+        "activation_bytes": 786432,
+        "mode": "residual"
+      }
+    ],
+    "peak_cuda": 11979138560
+  },
+  "same_tokens": [
+    true
+  ],
+  "same_logits": [
+    true
+  ],
+  "seconds": 50.32800000003772,
+  "source": {
+    "engine.py": "0f14e06d7aef1cad38fbfaf42bc0cd176f284ca18b7ffc7ac49dc3db03f3792a",
+    "experts.py": "2a6af4f137ae9ddca8c613235d1020e7f4631afc509abe198bf261273a5a7a24",
+    "generate.py": "5fd0f175cf6e857ece4d22ddeb40e2a163dc837192b953fb8f429ac8d7370774",
+    "join.py": "9b2b1485da33957ec0d8b33f45ce553b0b5d09c128cfd55717cdd5b778bc7e58",
+    "pack.py": "846438fe15f075fad3a356695c675820f6a1dc368b242184e40be91842ea7d96",
+    "provision.py": "9048be5597e5cba6b433f8891b1c95faaed38c1c0c6391c21379358b482b1b22",
+    "source.py": "1fd37fc051ab3076d4a4d1c8564a1173964d3797728020d6c5fdf3a3734686b6",
+    "stage_files.py": "37c8b54d79022095e2f38d766535d1daa98aa65d9f42abb939c012ddab32fb2b",
+    "test_validation.py": "b4f21d03c622847860d38f1e4682b4969f13c9141ba478ba2ba2343b50935c79",
+    "verify.py": "380af58f7efc08533ded06a7743383f17861346f003a38319374e585cac2ccf2",
+    "worker.py": "77688d5f914f78713821776f4fd498787a6db3db52e78b8875c658a4b3d7e5e1",
+    "expert.cu": "e18e0379cf54a6106dbde7846da80361f9dcef7f50e6d3c1df1bc21dff7a32cf",
+    "expert.cubin": "6000afd049425012a45e97e963b08d4b8033300b872e44109266f4bb3d1de697",
+    "config.json": "438375b0546f61f83ce0d93911430ca8102bf757dd1d8d3837a1a12b4e49ec94",
+    "tokenizer.json": "acfb8b5f1aefe5b6705cb33f4bd82e0525efcd6c26658f26a15397696983262e"
+  }
+}

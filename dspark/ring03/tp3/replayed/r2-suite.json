@@ -1,0 +1,3707 @@
+{
+  "powers": {
+    "prompt_ids": [
+      671,
+      1257,
+      5147,
+      14589,
+      294,
+      1234,
+      14,
+      7407,
+      418,
+      223,
+      19,
+      14,
+      477,
+      223,
+      19,
+      14,
+      223,
+      20,
+      14,
+      223,
+      22,
+      14
+    ],
+    "prompt": "The first ten powers of two, beginning with 1, are 1, 2, 4,",
+    "runs": {
+      "remote": {
+        "first": 223,
+        "ids": [
+          223,
+          26,
+          14,
+          223,
+          926,
+          14,
+          223,
+          2111,
+          14,
+          223,
+          2892,
+          14,
+          223,
+          7833,
+          14,
+          223,
+          9636,
+          14,
+          223,
+          16006,
+          16,
+          1,
+          3,
+          342,
+          1309,
+          304,
+          1783,
+          270,
+          2595,
+          294,
+          270,
+          1257
+        ],
+        "steps": [
+          {
+            "position": 22,
+            "anchor": 223,
+            "offered": [
+              26,
+              14,
+              223,
+              926,
+              14,
+              223,
+              2111
+            ],
+            "accepted": 7,
+            "emitted": [
+              26,
+              14,
+              223,
+              926,
+              14,
+              223,
+              2111,
+              14
+            ]
+          },
+          {
+            "position": 30,
+            "anchor": 14,
+            "offered": [
+              223,
+              2892,
+              14,
+              223,
+              7833,
+              14,
+              223
+            ],
+            "accepted": 7,
+            "emitted": [
+              223,
+              2892,
+              14,
+              223,
+              7833,
+              14,
+              223,
+              9636
+            ]
+          },
+          {
+            "position": 38,
+            "anchor": 9636,
+            "offered": [
+              14,
+              223,
+              16006,
+              16,
+              455,
+              223,
+              19
+            ],
+            "accepted": 4,
+            "emitted": [
+              14,
+              223,
+              16006,
+              16,
+              1
+            ]
+          },
+          {
+            "position": 43,
+            "anchor": 1,
+            "offered": [
+              10257,
+              36315,
+              303,
+              2788,
+              2635,
+              1613,
+              455
+            ],
+            "accepted": 0,
+            "emitted": [
+              3
+            ]
+          },
+          {
+            "position": 44,
+            "anchor": 3,
+            "offered": [
+              37157,
+              14,
+              270,
+              1257,
+              223,
+              19,
+              16
+            ],
+            "accepted": 0,
+            "emitted": [
+              342
+            ]
+          },
+          {
+            "position": 45,
+            "anchor": 342,
+            "offered": [
+              5922,
+              9352,
+              270,
+              2595,
+              294,
+              270,
+              2894
+            ],
+            "accepted": 0,
+            "emitted": [
+              1309
+            ]
+          },
+          {
+            "position": 46,
+            "anchor": 1309,
+            "offered": [
+              304,
+              1783,
+              270,
+              2894,
+              304,
+              1783,
+              270
+            ],
+            "accepted": 3,
+            "emitted": [
+              304,
+              1783,
+              270,
+              2595
+            ]
+          },
+          {
+            "position": 50,
+            "anchor": 2595,
+            "offered": [
+              294,
+              270,
+              1257,
+              223,
+              553,
+              14589,
+              294
+            ],
+            "accepted": 3,
+            "emitted": [
+              294,
+              270,
+              1257,
+              5147
+            ]
+          }
+        ],
+        "seconds": 0.9021352799609303,
+        "text": " 8, 16, 32, 64, 128, 256, 512.! I need to find the sum of the first"
+      },
+      "target": {
+        "first": 223,
+        "ids": [
+          223,
+          26,
+          14,
+          223,
+          926,
+          14,
+          223,
+          2111,
+          14,
+          223,
+          2892,
+          14,
+          223,
+          7833,
+          14,
+          223,
+          9636,
+          14,
+          223,
+          16006,
+          16,
+          1,
+          3,
+          342,
+          1309,
+          304,
+          1783,
+          270,
+          2595,
+          294,
+          270,
+          1257
+        ],
+        "steps": [
+          {
+            "position": 22,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              26
+            ]
+          },
+          {
+            "position": 23,
+            "anchor": 26,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14
+            ]
+          },
+          {
+            "position": 24,
+            "anchor": 14,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              223
+            ]
+          },
+          {
+            "position": 25,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              926
+            ]
+          },
+          {
+            "position": 26,
+            "anchor": 926,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14
+            ]
+          },
+          {
+            "position": 27,
+            "anchor": 14,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              223
+            ]
+          },
+          {
+            "position": 28,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              2111
+            ]
+          },
+          {
+            "position": 29,
+            "anchor": 2111,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14
+            ]
+          },
+          {
+            "position": 30,
+            "anchor": 14,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              223
+            ]
+          },
+          {
+            "position": 31,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              2892
+            ]
+          },
+          {
+            "position": 32,
+            "anchor": 2892,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14
+            ]
+          },
+          {
+            "position": 33,
+            "anchor": 14,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              223
+            ]
+          },
+          {
+            "position": 34,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              7833
+            ]
+          },
+          {
+            "position": 35,
+            "anchor": 7833,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14
+            ]
+          },
+          {
+            "position": 36,
+            "anchor": 14,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              223
+            ]
+          },
+          {
+            "position": 37,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              9636
+            ]
+          },
+          {
+            "position": 38,
+            "anchor": 9636,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14
+            ]
+          },
+          {
+            "position": 39,
+            "anchor": 14,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              223
+            ]
+          },
+          {
+            "position": 40,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16006
+            ]
+          },
+          {
+            "position": 41,
+            "anchor": 16006,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 42,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1
+            ]
+          },
+          {
+            "position": 43,
+            "anchor": 1,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              3
+            ]
+          },
+          {
+            "position": 44,
+            "anchor": 3,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              342
+            ]
+          },
+          {
+            "position": 45,
+            "anchor": 342,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1309
+            ]
+          },
+          {
+            "position": 46,
+            "anchor": 1309,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              304
+            ]
+          },
+          {
+            "position": 47,
+            "anchor": 304,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1783
+            ]
+          },
+          {
+            "position": 48,
+            "anchor": 1783,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              270
+            ]
+          },
+          {
+            "position": 49,
+            "anchor": 270,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              2595
+            ]
+          },
+          {
+            "position": 50,
+            "anchor": 2595,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              294
+            ]
+          },
+          {
+            "position": 51,
+            "anchor": 294,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              270
+            ]
+          },
+          {
+            "position": 52,
+            "anchor": 270,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1257
+            ]
+          }
+        ],
+        "seconds": 1.9293574569746852,
+        "text": " 8, 16, 32, 64, 128, 256, 512.! I need to find the sum of the first"
+      }
+    }
+  },
+  "numbers": {
+    "prompt_ids": [
+      56761,
+      270,
+      8205,
+      513,
+      19565,
+      798,
+      270,
+      18392,
+      295,
+      3947,
+      14,
+      418,
+      834,
+      1167,
+      716,
+      2562,
+      603,
+      19,
+      16,
+      834,
+      201,
+      20,
+      16,
+      1234,
+      201,
+      21,
+      16,
+      2038,
+      201,
+      22,
+      16,
+      2689,
+      201
+    ],
+    "prompt": "Continue the sequence by spelling out the integers in English, with one number per line.\n1. one\n2. two\n3. three\n4. four\n",
+    "runs": {
+      "remote": {
+        "first": 23,
+        "ids": [
+          23,
+          16,
+          3818,
+          201,
+          24,
+          16,
+          4104,
+          201,
+          25,
+          16,
+          6170,
+          201,
+          26,
+          16,
+          4944,
+          201,
+          27,
+          16,
+          7341,
+          201,
+          553,
+          16,
+          5147,
+          201,
+          779,
+          16,
+          30116,
+          201,
+          736,
+          16,
+          20626,
+          201,
+          907,
+          16,
+          35953,
+          201,
+          929,
+          16,
+          37181,
+          201,
+          856,
+          16,
+          25535,
+          201,
+          926,
+          16,
+          37287,
+          201,
+          1002,
+          16,
+          44480,
+          201,
+          864,
+          16,
+          40355,
+          201,
+          511,
+          16,
+          48516,
+          201,
+          397,
+          16,
+          8346,
+          201,
+          1602,
+          16,
+          8346,
+          13031,
+          201,
+          1302,
+          16,
+          8346,
+          15171,
+          201,
+          1349,
+          16,
+          8346,
+          16459,
+          201,
+          1173,
+          16,
+          8346,
+          15311,
+          201,
+          1069,
+          16,
+          8346,
+          14905,
+          201,
+          1450,
+          16,
+          8346,
+          16933,
+          201,
+          1477,
+          16,
+          8346,
+          17749,
+          201,
+          1449,
+          16,
+          8346,
+          17130,
+          201,
+          1557,
+          16,
+          8346,
+          15542,
+          201,
+          1059,
+          16,
+          10577,
+          201,
+          2181,
+          16,
+          10577,
+          13031,
+          201,
+          2111,
+          16,
+          10577,
+          15171,
+          201,
+          1671,
+          16,
+          10577,
+          16459,
+          201,
+          2012,
+          16,
+          10577,
+          15311,
+          201,
+          1810,
+          16,
+          10577,
+          14905,
+          201,
+          1872,
+          16,
+          10577,
+          16933,
+          201,
+          1942
+        ],
+        "steps": [
+          {
+            "position": 33,
+            "anchor": 23,
+            "offered": [
+              16,
+              3818,
+              201,
+              24,
+              16,
+              4104,
+              201
+            ],
+            "accepted": 7,
+            "emitted": [
+              16,
+              3818,
+              201,
+              24,
+              16,
+              4104,
+              201,
+              25
+            ]
+          },
+          {
+            "position": 41,
+            "anchor": 25,
+            "offered": [
+              16,
+              6170,
+              201,
+              26,
+              16,
+              4944,
+              201
+            ],
+            "accepted": 7,
+            "emitted": [
+              16,
+              6170,
+              201,
+              26,
+              16,
+              4944,
+              201,
+              27
+            ]
+          },
+          {
+            "position": 49,
+            "anchor": 27,
+            "offered": [
+              16,
+              7341,
+              201,
+              553,
+              16,
+              5147,
+              201
+            ],
+            "accepted": 7,
+            "emitted": [
+              16,
+              7341,
+              201,
+              553,
+              16,
+              5147,
+              201,
+              779
+            ]
+          },
+          {
+            "position": 57,
+            "anchor": 779,
+            "offered": [
+              16,
+              30116,
+              201,
+              736,
+              16,
+              20626,
+              16
+            ],
+            "accepted": 6,
+            "emitted": [
+              16,
+              30116,
+              201,
+              736,
+              16,
+              20626,
+              201
+            ]
+          },
+          {
+            "position": 64,
+            "anchor": 201,
+            "offered": [
+              907,
+              16,
+              35953,
+              201,
+              929,
+              16,
+              929
+            ],
+            "accepted": 6,
+            "emitted": [
+              907,
+              16,
+              35953,
+              201,
+              929,
+              16,
+              37181
+            ]
+          },
+          {
+            "position": 71,
+            "anchor": 37181,
+            "offered": [
+              201,
+              856,
+              16,
+              25535,
+              201,
+              856,
+              201
+            ],
+            "accepted": 5,
+            "emitted": [
+              201,
+              856,
+              16,
+              25535,
+              201,
+              926
+            ]
+          },
+          {
+            "position": 77,
+            "anchor": 926,
+            "offered": [
+              16,
+              37287,
+              201,
+              1002,
+              16,
+              44480,
+              16
+            ],
+            "accepted": 6,
+            "emitted": [
+              16,
+              37287,
+              201,
+              1002,
+              16,
+              44480,
+              201
+            ]
+          },
+          {
+            "position": 84,
+            "anchor": 201,
+            "offered": [
+              864,
+              16,
+              40355,
+              201,
+              511,
+              16,
+              511
+            ],
+            "accepted": 6,
+            "emitted": [
+              864,
+              16,
+              40355,
+              201,
+              511,
+              16,
+              48516
+            ]
+          },
+          {
+            "position": 91,
+            "anchor": 48516,
+            "offered": [
+              201,
+              397,
+              16,
+              8346,
+              201,
+              1602,
+              201
+            ],
+            "accepted": 6,
+            "emitted": [
+              201,
+              397,
+              16,
+              8346,
+              201,
+              1602,
+              16
+            ]
+          },
+          {
+            "position": 98,
+            "anchor": 16,
+            "offered": [
+              8346,
+              13031,
+              201,
+              1302,
+              16,
+              8346,
+              201
+            ],
+            "accepted": 6,
+            "emitted": [
+              8346,
+              13031,
+              201,
+              1302,
+              16,
+              8346,
+              15171
+            ]
+          },
+          {
+            "position": 105,
+            "anchor": 15171,
+            "offered": [
+              201,
+              1349,
+              16,
+              8346,
+              16459,
+              201,
+              8346
+            ],
+            "accepted": 6,
+            "emitted": [
+              201,
+              1349,
+              16,
+              8346,
+              16459,
+              201,
+              1173
+            ]
+          },
+          {
+            "position": 112,
+            "anchor": 1173,
+            "offered": [
+              16,
+              8346,
+              15311,
+              201,
+              1069,
+              16,
+              1069
+            ],
+            "accepted": 6,
+            "emitted": [
+              16,
+              8346,
+              15311,
+              201,
+              1069,
+              16,
+              8346
+            ]
+          },
+          {
+            "position": 119,
+            "anchor": 8346,
+            "offered": [
+              14905,
+              201,
+              1450,
+              16,
+              8346,
+              16933,
+              8346
+            ],
+            "accepted": 6,
+            "emitted": [
+              14905,
+              201,
+              1450,
+              16,
+              8346,
+              16933,
+              201
+            ]
+          },
+          {
+            "position": 126,
+            "anchor": 201,
+            "offered": [
+              1477,
+              16,
+              8346,
+              17749,
+              201,
+              1449,
+              16
+            ],
+            "accepted": 7,
+            "emitted": [
+              1477,
+              16,
+              8346,
+              17749,
+              201,
+              1449,
+              16,
+              8346
+            ]
+          },
+          {
+            "position": 134,
+            "anchor": 8346,
+            "offered": [
+              17130,
+              201,
+              1557,
+              16,
+              8346,
+              15542,
+              8346
+            ],
+            "accepted": 6,
+            "emitted": [
+              17130,
+              201,
+              1557,
+              16,
+              8346,
+              15542,
+              201
+            ]
+          },
+          {
+            "position": 141,
+            "anchor": 201,
+            "offered": [
+              1059,
+              16,
+              10577,
+              201,
+              2181,
+              16,
+              2181
+            ],
+            "accepted": 6,
+            "emitted": [
+              1059,
+              16,
+              10577,
+              201,
+              2181,
+              16,
+              10577
+            ]
+          },
+          {
+            "position": 148,
+            "anchor": 10577,
+            "offered": [
+              13031,
+              201,
+              2111,
+              16,
+              10577,
+              15171,
+              10577
+            ],
+            "accepted": 6,
+            "emitted": [
+              13031,
+              201,
+              2111,
+              16,
+              10577,
+              15171,
+              201
+            ]
+          },
+          {
+            "position": 155,
+            "anchor": 201,
+            "offered": [
+              1671,
+              16,
+              10577,
+              16459,
+              201,
+              2012,
+              16
+            ],
+            "accepted": 7,
+            "emitted": [
+              1671,
+              16,
+              10577,
+              16459,
+              201,
+              2012,
+              16,
+              10577
+            ]
+          },
+          {
+            "position": 163,
+            "anchor": 10577,
+            "offered": [
+              15311,
+              201,
+              1810,
+              16,
+              10577,
+              14905,
+              10577
+            ],
+            "accepted": 6,
+            "emitted": [
+              15311,
+              201,
+              1810,
+              16,
+              10577,
+              14905,
+              201
+            ]
+          },
+          {
+            "position": 170,
+            "anchor": 201,
+            "offered": [
+              1872,
+              16,
+              10577,
+              16933,
+              201,
+              1942,
+              16
+            ],
+            "accepted": 7,
+            "emitted": [
+              1872,
+              16,
+              10577,
+              16933,
+              201,
+              1942,
+              16,
+              10577
+            ]
+          }
+        ],
+        "seconds": 4.017673375084996,
+        "text": "5. five\n6. six\n7. seven\n8. eight\n9. nine\n10. ten\n11. eleven\n12. twelve\n13. thirteen\n14. fourteen\n15. fifteen\n16. sixteen\n17. seventeen\n18. eighteen\n19. nineteen\n20. twenty\n21. twenty-one\n22. twenty-two\n23. twenty-three\n24. twenty-four\n25. twenty-five\n26. twenty-six\n27. twenty-seven\n28. twenty-eight\n29. twenty-nine\n30. thirty\n31. thirty-one\n32. thirty-two\n33. thirty-three\n34. thirty-four\n35. thirty-five\n36. thirty-six\n37"
+      },
+      "target": {
+        "first": 23,
+        "ids": [
+          23,
+          16,
+          3818,
+          201,
+          24,
+          16,
+          4104,
+          201,
+          25,
+          16,
+          6170,
+          201,
+          26,
+          16,
+          4944,
+          201,
+          27,
+          16,
+          7341,
+          201,
+          553,
+          16,
+          5147,
+          201,
+          779,
+          16,
+          30116,
+          201,
+          736,
+          16,
+          20626,
+          201,
+          907,
+          16,
+          35953,
+          201,
+          929,
+          16,
+          37181,
+          201,
+          856,
+          16,
+          25535,
+          201,
+          926,
+          16,
+          37287,
+          201,
+          1002,
+          16,
+          44480,
+          201,
+          864,
+          16,
+          40355,
+          201,
+          511,
+          16,
+          48516,
+          201,
+          397,
+          16,
+          8346,
+          201,
+          1602,
+          16,
+          8346,
+          13031,
+          201,
+          1302,
+          16,
+          8346,
+          15171,
+          201,
+          1349,
+          16,
+          8346,
+          16459,
+          201,
+          1173,
+          16,
+          8346,
+          15311,
+          201,
+          1069,
+          16,
+          8346,
+          14905,
+          201,
+          1450,
+          16,
+          8346,
+          16933,
+          201,
+          1477,
+          16,
+          8346,
+          17749,
+          201,
+          1449,
+          16,
+          8346,
+          17130,
+          201,
+          1557,
+          16,
+          8346,
+          15542,
+          201,
+          1059,
+          16,
+          10577,
+          201,
+          2181,
+          16,
+          10577,
+          13031,
+          201,
+          2111,
+          16,
+          10577,
+          15171,
+          201,
+          1671,
+          16,
+          10577,
+          16459,
+          201,
+          2012,
+          16,
+          10577,
+          15311,
+          201,
+          1810,
+          16,
+          10577,
+          14905,
+          201,
+          1872,
+          16,
+          10577,
+          16933,
+          201,
+          1942
+        ],
+        "steps": [
+          {
+            "position": 33,
+            "anchor": 23,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 34,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              3818
+            ]
+          },
+          {
+            "position": 35,
+            "anchor": 3818,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 36,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              24
+            ]
+          },
+          {
+            "position": 37,
+            "anchor": 24,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 38,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              4104
+            ]
+          },
+          {
+            "position": 39,
+            "anchor": 4104,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 40,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              25
+            ]
+          },
+          {
+            "position": 41,
+            "anchor": 25,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 42,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              6170
+            ]
+          },
+          {
+            "position": 43,
+            "anchor": 6170,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 44,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              26
+            ]
+          },
+          {
+            "position": 45,
+            "anchor": 26,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 46,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              4944
+            ]
+          },
+          {
+            "position": 47,
+            "anchor": 4944,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 48,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              27
+            ]
+          },
+          {
+            "position": 49,
+            "anchor": 27,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 50,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              7341
+            ]
+          },
+          {
+            "position": 51,
+            "anchor": 7341,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 52,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              553
+            ]
+          },
+          {
+            "position": 53,
+            "anchor": 553,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 54,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              5147
+            ]
+          },
+          {
+            "position": 55,
+            "anchor": 5147,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 56,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              779
+            ]
+          },
+          {
+            "position": 57,
+            "anchor": 779,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 58,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              30116
+            ]
+          },
+          {
+            "position": 59,
+            "anchor": 30116,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 60,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              736
+            ]
+          },
+          {
+            "position": 61,
+            "anchor": 736,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 62,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              20626
+            ]
+          },
+          {
+            "position": 63,
+            "anchor": 20626,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 64,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              907
+            ]
+          },
+          {
+            "position": 65,
+            "anchor": 907,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 66,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              35953
+            ]
+          },
+          {
+            "position": 67,
+            "anchor": 35953,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 68,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              929
+            ]
+          },
+          {
+            "position": 69,
+            "anchor": 929,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 70,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              37181
+            ]
+          },
+          {
+            "position": 71,
+            "anchor": 37181,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 72,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              856
+            ]
+          },
+          {
+            "position": 73,
+            "anchor": 856,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 74,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              25535
+            ]
+          },
+          {
+            "position": 75,
+            "anchor": 25535,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 76,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              926
+            ]
+          },
+          {
+            "position": 77,
+            "anchor": 926,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 78,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              37287
+            ]
+          },
+          {
+            "position": 79,
+            "anchor": 37287,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 80,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1002
+            ]
+          },
+          {
+            "position": 81,
+            "anchor": 1002,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 82,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              44480
+            ]
+          },
+          {
+            "position": 83,
+            "anchor": 44480,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 84,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              864
+            ]
+          },
+          {
+            "position": 85,
+            "anchor": 864,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 86,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              40355
+            ]
+          },
+          {
+            "position": 87,
+            "anchor": 40355,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 88,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              511
+            ]
+          },
+          {
+            "position": 89,
+            "anchor": 511,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 90,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              48516
+            ]
+          },
+          {
+            "position": 91,
+            "anchor": 48516,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 92,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              397
+            ]
+          },
+          {
+            "position": 93,
+            "anchor": 397,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 94,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              8346
+            ]
+          },
+          {
+            "position": 95,
+            "anchor": 8346,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 96,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1602
+            ]
+          },
+          {
+            "position": 97,
+            "anchor": 1602,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 98,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              8346
+            ]
+          },
+          {
+            "position": 99,
+            "anchor": 8346,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              13031
+            ]
+          },
+          {
+            "position": 100,
+            "anchor": 13031,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 101,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1302
+            ]
+          },
+          {
+            "position": 102,
+            "anchor": 1302,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 103,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              8346
+            ]
+          },
+          {
+            "position": 104,
+            "anchor": 8346,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              15171
+            ]
+          },
+          {
+            "position": 105,
+            "anchor": 15171,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 106,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1349
+            ]
+          },
+          {
+            "position": 107,
+            "anchor": 1349,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 108,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              8346
+            ]
+          },
+          {
+            "position": 109,
+            "anchor": 8346,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16459
+            ]
+          },
+          {
+            "position": 110,
+            "anchor": 16459,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 111,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1173
+            ]
+          },
+          {
+            "position": 112,
+            "anchor": 1173,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 113,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              8346
+            ]
+          },
+          {
+            "position": 114,
+            "anchor": 8346,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              15311
+            ]
+          },
+          {
+            "position": 115,
+            "anchor": 15311,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 116,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1069
+            ]
+          },
+          {
+            "position": 117,
+            "anchor": 1069,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 118,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              8346
+            ]
+          },
+          {
+            "position": 119,
+            "anchor": 8346,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14905
+            ]
+          },
+          {
+            "position": 120,
+            "anchor": 14905,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 121,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1450
+            ]
+          },
+          {
+            "position": 122,
+            "anchor": 1450,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 123,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              8346
+            ]
+          },
+          {
+            "position": 124,
+            "anchor": 8346,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16933
+            ]
+          },
+          {
+            "position": 125,
+            "anchor": 16933,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 126,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1477
+            ]
+          },
+          {
+            "position": 127,
+            "anchor": 1477,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 128,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              8346
+            ]
+          },
+          {
+            "position": 129,
+            "anchor": 8346,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              17749
+            ]
+          },
+          {
+            "position": 130,
+            "anchor": 17749,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 131,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1449
+            ]
+          },
+          {
+            "position": 132,
+            "anchor": 1449,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 133,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              8346
+            ]
+          },
+          {
+            "position": 134,
+            "anchor": 8346,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              17130
+            ]
+          },
+          {
+            "position": 135,
+            "anchor": 17130,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 136,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1557
+            ]
+          },
+          {
+            "position": 137,
+            "anchor": 1557,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 138,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              8346
+            ]
+          },
+          {
+            "position": 139,
+            "anchor": 8346,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              15542
+            ]
+          },
+          {
+            "position": 140,
+            "anchor": 15542,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 141,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1059
+            ]
+          },
+          {
+            "position": 142,
+            "anchor": 1059,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 143,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              10577
+            ]
+          },
+          {
+            "position": 144,
+            "anchor": 10577,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 145,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              2181
+            ]
+          },
+          {
+            "position": 146,
+            "anchor": 2181,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 147,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              10577
+            ]
+          },
+          {
+            "position": 148,
+            "anchor": 10577,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              13031
+            ]
+          },
+          {
+            "position": 149,
+            "anchor": 13031,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 150,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              2111
+            ]
+          },
+          {
+            "position": 151,
+            "anchor": 2111,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 152,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              10577
+            ]
+          },
+          {
+            "position": 153,
+            "anchor": 10577,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              15171
+            ]
+          },
+          {
+            "position": 154,
+            "anchor": 15171,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 155,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1671
+            ]
+          },
+          {
+            "position": 156,
+            "anchor": 1671,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 157,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              10577
+            ]
+          },
+          {
+            "position": 158,
+            "anchor": 10577,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16459
+            ]
+          },
+          {
+            "position": 159,
+            "anchor": 16459,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 160,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              2012
+            ]
+          },
+          {
+            "position": 161,
+            "anchor": 2012,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 162,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              10577
+            ]
+          },
+          {
+            "position": 163,
+            "anchor": 10577,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              15311
+            ]
+          },
+          {
+            "position": 164,
+            "anchor": 15311,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 165,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1810
+            ]
+          },
+          {
+            "position": 166,
+            "anchor": 1810,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 167,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              10577
+            ]
+          },
+          {
+            "position": 168,
+            "anchor": 10577,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14905
+            ]
+          },
+          {
+            "position": 169,
+            "anchor": 14905,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 170,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1872
+            ]
+          },
+          {
+            "position": 171,
+            "anchor": 1872,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 172,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              10577
+            ]
+          },
+          {
+            "position": 173,
+            "anchor": 10577,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16933
+            ]
+          },
+          {
+            "position": 174,
+            "anchor": 16933,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 175,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1942
+            ]
+          }
+        ],
+        "seconds": 8.169344385853037,
+        "text": "5. five\n6. six\n7. seven\n8. eight\n9. nine\n10. ten\n11. eleven\n12. twelve\n13. thirteen\n14. fourteen\n15. fifteen\n16. sixteen\n17. seventeen\n18. eighteen\n19. nineteen\n20. twenty\n21. twenty-one\n22. twenty-two\n23. twenty-three\n24. twenty-four\n25. twenty-five\n26. twenty-six\n27. twenty-seven\n28. twenty-eight\n29. twenty-nine\n30. thirty\n31. thirty-one\n32. thirty-two\n33. thirty-three\n34. thirty-four\n35. thirty-five\n36. thirty-six\n37"
+      }
+    }
+  },
+  "lookup": {
+    "prompt_ids": [
+      8158,
+      270,
+      14605,
+      4167,
+      305,
+      5553,
+      270,
+      2336,
+      10175,
+      603,
+      671,
+      16261,
+      9466,
+      344,
+      9306,
+      17071,
+      29155,
+      603,
+      31973,
+      223,
+      18,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      19,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      20,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      21,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      22,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      23,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      24,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      25,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      26,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      27,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      553,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      779,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      736,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      907,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      929,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      31973,
+      223,
+      856,
+      8773,
+      4521,
+      56178,
+      3554,
+      270,
+      30795,
+      603,
+      671,
+      2329,
+      294,
+      270,
+      16261,
+      9466,
+      344
+    ],
+    "prompt": "Read the observations below and complete the last sentence.\nThe observation station is named Magnolia.\nEntry 0 reports clear skies above the valley.\nEntry 1 reports clear skies above the valley.\nEntry 2 reports clear skies above the valley.\nEntry 3 reports clear skies above the valley.\nEntry 4 reports clear skies above the valley.\nEntry 5 reports clear skies above the valley.\nEntry 6 reports clear skies above the valley.\nEntry 7 reports clear skies above the valley.\nEntry 8 reports clear skies above the valley.\nEntry 9 reports clear skies above the valley.\nEntry 10 reports clear skies above the valley.\nEntry 11 reports clear skies above the valley.\nEntry 12 reports clear skies above the valley.\nEntry 13 reports clear skies above the valley.\nEntry 14 reports clear skies above the valley.\nEntry 15 reports clear skies above the valley.\nThe name of the observation station is",
+    "runs": {
+      "remote": {
+        "first": 17071,
+        "ids": [
+          17071,
+          29155,
+          16,
+          1,
+          94,
+          1,
+          94,
+          22896,
+          201,
+          671,
+          2329,
+          294,
+          270,
+          16261,
+          9466,
+          344
+        ],
+        "steps": [
+          {
+            "position": 185,
+            "anchor": 17071,
+            "offered": [
+              29155,
+              16,
+              455,
+              16261,
+              344,
+              270,
+              582
+            ],
+            "accepted": 2,
+            "emitted": [
+              29155,
+              16,
+              1
+            ]
+          },
+          {
+            "position": 188,
+            "anchor": 1,
+            "offered": [
+              10257,
+              39059,
+              14,
+              270,
+              12709,
+              344,
+              4521
+            ],
+            "accepted": 0,
+            "emitted": [
+              94
+            ]
+          },
+          {
+            "position": 189,
+            "anchor": 94,
+            "offered": [
+              4521,
+              201,
+              114158,
+              28,
+              270,
+              12709,
+              344
+            ],
+            "accepted": 0,
+            "emitted": [
+              1
+            ]
+          },
+          {
+            "position": 190,
+            "anchor": 1,
+            "offered": [
+              10257,
+              36315,
+              114158,
+              28,
+              582,
+              114158,
+              28
+            ],
+            "accepted": 0,
+            "emitted": [
+              94
+            ]
+          },
+          {
+            "position": 191,
+            "anchor": 94,
+            "offered": [
+              539,
+              671,
+              12709,
+              201,
+              671,
+              2446,
+              201
+            ],
+            "accepted": 0,
+            "emitted": [
+              22896
+            ]
+          },
+          {
+            "position": 192,
+            "anchor": 22896,
+            "offered": [
+              201,
+              671,
+              3967,
+              20407,
+              582,
+              671,
+              9466
+            ],
+            "accepted": 2,
+            "emitted": [
+              201,
+              671,
+              2329
+            ]
+          },
+          {
+            "position": 195,
+            "anchor": 2329,
+            "offered": [
+              294,
+              270,
+              16261,
+              9466,
+              344,
+              17071,
+              29155
+            ],
+            "accepted": 7,
+            "emitted": [
+              294,
+              270,
+              16261,
+              9466,
+              344,
+              17071,
+              29155,
+              16
+            ]
+          }
+        ],
+        "seconds": 4.39866070705466,
+        "text": " Magnolia.|| assistant\nThe name of the observation station is"
+      },
+      "target": {
+        "first": 17071,
+        "ids": [
+          17071,
+          29155,
+          16,
+          1,
+          94,
+          1,
+          94,
+          22896,
+          201,
+          671,
+          2329,
+          294,
+          270,
+          16261,
+          9466,
+          344
+        ],
+        "steps": [
+          {
+            "position": 185,
+            "anchor": 17071,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              29155
+            ]
+          },
+          {
+            "position": 186,
+            "anchor": 29155,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 187,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1
+            ]
+          },
+          {
+            "position": 188,
+            "anchor": 1,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              94
+            ]
+          },
+          {
+            "position": 189,
+            "anchor": 94,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1
+            ]
+          },
+          {
+            "position": 190,
+            "anchor": 1,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              94
+            ]
+          },
+          {
+            "position": 191,
+            "anchor": 94,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              22896
+            ]
+          },
+          {
+            "position": 192,
+            "anchor": 22896,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              201
+            ]
+          },
+          {
+            "position": 193,
+            "anchor": 201,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              671
+            ]
+          },
+          {
+            "position": 194,
+            "anchor": 671,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              2329
+            ]
+          },
+          {
+            "position": 195,
+            "anchor": 2329,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              294
+            ]
+          },
+          {
+            "position": 196,
+            "anchor": 294,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              270
+            ]
+          },
+          {
+            "position": 197,
+            "anchor": 270,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16261
+            ]
+          },
+          {
+            "position": 198,
+            "anchor": 16261,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              9466
+            ]
+          },
+          {
+            "position": 199,
+            "anchor": 9466,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              344
+            ]
+          }
+        ],
+        "seconds": 2.7203474768903106,
+        "text": " Magnolia.|| assistant\nThe name of the observation station is"
+      }
+    }
+  },
+  "restart": {
+    "prompt_ids": [
+      671,
+      1257,
+      5147,
+      14589,
+      294,
+      1234,
+      14,
+      7407,
+      418,
+      223,
+      19,
+      14,
+      477,
+      223,
+      19,
+      14,
+      223,
+      20,
+      14,
+      223,
+      22,
+      14
+    ],
+    "prompt": "The first ten powers of two, beginning with 1, are 1, 2, 4,",
+    "runs": {
+      "remote": {
+        "first": 223,
+        "ids": [
+          223,
+          26,
+          14,
+          223,
+          926,
+          14,
+          223,
+          2111,
+          14,
+          223,
+          2892,
+          14,
+          223,
+          7833,
+          14,
+          223,
+          9636,
+          14,
+          223,
+          16006,
+          16,
+          1,
+          3,
+          342,
+          1309,
+          304,
+          1783,
+          270,
+          2595,
+          294,
+          270,
+          1257
+        ],
+        "steps": [
+          {
+            "position": 22,
+            "anchor": 223,
+            "offered": [
+              26,
+              14,
+              223,
+              926,
+              14,
+              223,
+              2111
+            ],
+            "accepted": 7,
+            "emitted": [
+              26,
+              14,
+              223,
+              926,
+              14,
+              223,
+              2111,
+              14
+            ]
+          },
+          {
+            "position": 30,
+            "anchor": 14,
+            "offered": [
+              223,
+              2892,
+              14,
+              223,
+              7833,
+              14,
+              223
+            ],
+            "accepted": 7,
+            "emitted": [
+              223,
+              2892,
+              14,
+              223,
+              7833,
+              14,
+              223,
+              9636
+            ]
+          },
+          {
+            "position": 38,
+            "anchor": 9636,
+            "offered": [
+              14,
+              223,
+              16006,
+              16,
+              455,
+              223,
+              19
+            ],
+            "accepted": 4,
+            "emitted": [
+              14,
+              223,
+              16006,
+              16,
+              1
+            ]
+          },
+          {
+            "position": 43,
+            "anchor": 1,
+            "offered": [
+              10257,
+              36315,
+              303,
+              2788,
+              2635,
+              1613,
+              455
+            ],
+            "accepted": 0,
+            "emitted": [
+              3
+            ]
+          },
+          {
+            "position": 44,
+            "anchor": 3,
+            "offered": [
+              37157,
+              14,
+              270,
+              1257,
+              223,
+              19,
+              16
+            ],
+            "accepted": 0,
+            "emitted": [
+              342
+            ]
+          },
+          {
+            "position": 45,
+            "anchor": 342,
+            "offered": [
+              5922,
+              9352,
+              270,
+              2595,
+              294,
+              270,
+              2894
+            ],
+            "accepted": 0,
+            "emitted": [
+              1309
+            ]
+          },
+          {
+            "position": 46,
+            "anchor": 1309,
+            "offered": [
+              304,
+              1783,
+              270,
+              2894,
+              304,
+              1783,
+              270
+            ],
+            "accepted": 3,
+            "emitted": [
+              304,
+              1783,
+              270,
+              2595
+            ]
+          },
+          {
+            "position": 50,
+            "anchor": 2595,
+            "offered": [
+              294,
+              270,
+              1257,
+              223,
+              553,
+              14589,
+              294
+            ],
+            "accepted": 3,
+            "emitted": [
+              294,
+              270,
+              1257,
+              5147
+            ]
+          }
+        ],
+        "seconds": 0.8921913718804717,
+        "text": " 8, 16, 32, 64, 128, 256, 512.! I need to find the sum of the first"
+      },
+      "target": {
+        "first": 223,
+        "ids": [
+          223,
+          26,
+          14,
+          223,
+          926,
+          14,
+          223,
+          2111,
+          14,
+          223,
+          2892,
+          14,
+          223,
+          7833,
+          14,
+          223,
+          9636,
+          14,
+          223,
+          16006,
+          16,
+          1,
+          3,
+          342,
+          1309,
+          304,
+          1783,
+          270,
+          2595,
+          294,
+          270,
+          1257
+        ],
+        "steps": [
+          {
+            "position": 22,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              26
+            ]
+          },
+          {
+            "position": 23,
+            "anchor": 26,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14
+            ]
+          },
+          {
+            "position": 24,
+            "anchor": 14,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              223
+            ]
+          },
+          {
+            "position": 25,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              926
+            ]
+          },
+          {
+            "position": 26,
+            "anchor": 926,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14
+            ]
+          },
+          {
+            "position": 27,
+            "anchor": 14,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              223
+            ]
+          },
+          {
+            "position": 28,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              2111
+            ]
+          },
+          {
+            "position": 29,
+            "anchor": 2111,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14
+            ]
+          },
+          {
+            "position": 30,
+            "anchor": 14,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              223
+            ]
+          },
+          {
+            "position": 31,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              2892
+            ]
+          },
+          {
+            "position": 32,
+            "anchor": 2892,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14
+            ]
+          },
+          {
+            "position": 33,
+            "anchor": 14,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              223
+            ]
+          },
+          {
+            "position": 34,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              7833
+            ]
+          },
+          {
+            "position": 35,
+            "anchor": 7833,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14
+            ]
+          },
+          {
+            "position": 36,
+            "anchor": 14,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              223
+            ]
+          },
+          {
+            "position": 37,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              9636
+            ]
+          },
+          {
+            "position": 38,
+            "anchor": 9636,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              14
+            ]
+          },
+          {
+            "position": 39,
+            "anchor": 14,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              223
+            ]
+          },
+          {
+            "position": 40,
+            "anchor": 223,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16006
+            ]
+          },
+          {
+            "position": 41,
+            "anchor": 16006,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              16
+            ]
+          },
+          {
+            "position": 42,
+            "anchor": 16,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1
+            ]
+          },
+          {
+            "position": 43,
+            "anchor": 1,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              3
+            ]
+          },
+          {
+            "position": 44,
+            "anchor": 3,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              342
+            ]
+          },
+          {
+            "position": 45,
+            "anchor": 342,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1309
+            ]
+          },
+          {
+            "position": 46,
+            "anchor": 1309,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              304
+            ]
+          },
+          {
+            "position": 47,
+            "anchor": 304,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1783
+            ]
+          },
+          {
+            "position": 48,
+            "anchor": 1783,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              270
+            ]
+          },
+          {
+            "position": 49,
+            "anchor": 270,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              2595
+            ]
+          },
+          {
+            "position": 50,
+            "anchor": 2595,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              294
+            ]
+          },
+          {
+            "position": 51,
+            "anchor": 294,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              270
+            ]
+          },
+          {
+            "position": 52,
+            "anchor": 270,
+            "offered": [],
+            "accepted": 0,
+            "emitted": [
+              1257
+            ]
+          }
+        ],
+        "seconds": 2.0273608218412846,
+        "text": " 8, 16, 32, 64, 128, 256, 512.! I need to find the sum of the first"
+      }
+    }
+  }
+}

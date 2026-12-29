@@ -1,0 +1,40 @@
+{
+  "prompt": 740,
+  "capacity": 1024,
+  "output": 1024,
+  "matched": true,
+  "verified_prefix": 64,
+  "first_s": 0.5029349438846111,
+  "prefill_s": 0.5499993418343365,
+  "decode_s": 20.87950382218696,
+  "decode_tps": 48.99541716661584,
+  "eos": false,
+  "quarters": [
+    {
+      "tokens": 257,
+      "rounds": 94,
+      "tps": 41.146937613533936,
+      "yield_per_round": 2.734042553191489
+    },
+    {
+      "tokens": 255,
+      "rounds": 85,
+      "tps": 45.06690166914154,
+      "yield_per_round": 3
+    },
+    {
+      "tokens": 259,
+      "rounds": 64,
+      "tps": 57.84402559799077,
+      "yield_per_round": 4.046875
+    },
+    {
+      "tokens": 252,
+      "rounds": 64,
+      "tps": 56.073786330308025,
+      "yield_per_round": 3.9375
+    }
+  ],
+  "rounds": 307,
+  "accepted_in_budget": 716
+}

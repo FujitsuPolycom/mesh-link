@@ -1,0 +1,194 @@
+{
+  "deployments/gb202-tp1/rank-0/graphs.safetensors": [
+    1273779,
+    "3bade181813fa5116c003d879001ae65cfaa7d787ba8fee8b6beb773eb3b0f41"
+  ],
+  "deployments/gb202-tp1/rank-0/initial-state-globals.safetensors": [
+    539903,
+    "32a6f36b112ee5e8aea4d7485e32f766848f6f4e35682fe40987745698662f2a"
+  ],
+  "deployments/gb202-tp1/rank-0/initial-state.safetensors": [
+    282593380,
+    "5641682cb085c7ab8d5b239a77f4194d95353608eba53eb8e09352bfa1b46399"
+  ],
+  "deployments/gb202-tp1/rank-0/kernels.safetensors": [
+    18448687,
+    "5cb8554d023e7178ea0ffd6259725b88707f65849f975534180749bac85aad9c"
+  ],
+  "model.safetensors": [
+    14854135,
+    "6790885192148a377700f5c917b5c157cc6b407b17ca524720d18537810ffeb3"
+  ],
+  "weights/engram-0-scales.safetensors": [
+    1280032768,
+    "ef5805b8f66a2f1c53361d8febb8d55a46e45c5312617d154f920c2c9eb292c6"
+  ],
+  "weights/engram-0-weights.safetensors": [
+    10240233472,
+    "1e57df45b6ef9369587fab509e4d8efe9cbf6601761ebbc0e46101bc1a95044b"
+  ],
+  "weights/layer-000.safetensors": [
+    510188928,
+    "1024fc1f47eeeafa165e08031ca1ce234aee9c4a9aa3a1e04c8fdee978d602e3"
+  ],
+  "weights/layer-001.safetensors": [
+    552246656,
+    "680aed0be3c6b935c6e637c06e51cb13dd2661f3052e77560544a5afd00be513"
+  ],
+  "weights/layer-002.safetensors": [
+    510188928,
+    "099d9ea9000e37f18d0f554f421cbcc8e99c0b96b94243871e48cfb12d83a5b5"
+  ],
+  "weights/layer-003.safetensors": [
+    504689152,
+    "1fd534ed5d8bce3c17b5bc6bd44adfa234ec15d9812613b716b07ded8cfdc258"
+  ],
+  "weights/layer-004.safetensors": [
+    510188928,
+    "ee1c94e0819433aaa33a0d5d18eb319bf79c65707606b719c2c85dfdc0fdf4c7"
+  ],
+  "weights/layer-005.safetensors": [
+    510188928,
+    "01394bf5cdcfa434828d3b94f172680c25a70013d6c08ab5ed6544748a144505"
+  ],
+  "weights/layer-006.safetensors": [
+    510188928,
+    "ab9093e6ff91bbf5cd2f5d8adca4b553453e7efd85b2cd567b0c6b67f0ce7e9c"
+  ],
+  "weights/layer-007.safetensors": [
+    504689152,
+    "29e577408739a9d54bc67822562d3e25ab0303a4ad3a4f15034fc9217ba42320"
+  ],
+  "weights/layer-008.safetensors": [
+    510188928,
+    "2fa35e70e27457886894f99aebb58ce1c55f6c207ab43d9296594bdcf451bb92"
+  ],
+  "weights/layer-009.safetensors": [
+    510188928,
+    "d7545276c85d09a8fb0106f419f1172bf4413020b6dabdd9f7edca8cce39d3e3"
+  ],
+  "weights/layer-010.safetensors": [
+    510188928,
+    "ebc2b5c072d6384c031b6cf229ebd2101c2f652b0589adde8d37b0d546697129"
+  ],
+  "weights/layer-011.safetensors": [
+    504689152,
+    "6111f47b79a132a4dee973499925b8d89cad845060c1149d5d95f78a308f79da"
+  ],
+  "weights/layer-012.safetensors": [
+    510188928,
+    "f4d963e392c74c1bbb382ae96f94a306fa700c363bcc5059ff04dab29b4c681c"
+  ],
+  "weights/layer-013.safetensors": [
+    510188928,
+    "74898755ab511a0b8d3aee733ef7601158f6c9ac1fe462b98b71787e428b43a1"
+  ],
+  "weights/layer-014.safetensors": [
+    510188928,
+    "47b1bb7cc4d964a5ce955815d833bc062eaae0547b5de2a429029fb7bf878129"
+  ],
+  "weights/layer-015.safetensors": [
+    504689152,
+    "44506f6dd04a343ec1b30991b590c985cfc6a71409c61baf60cfd60a5d34f893"
+  ],
+  "weights/layer-016.safetensors": [
+    510188928,
+    "40a8885f5ec4818b4be400589f19e86f566a3d14d2a0c13cb67e95939f8ce034"
+  ],
+  "weights/layer-017.safetensors": [
+    510188928,
+    "69926a86a6141272b1344d8b95ca4c05d1a90a073674d0eef24a5cfa36d56cc5"
+  ],
+  "weights/layer-018.safetensors": [
+    510188928,
+    "c2fd3597b5bad5385058e4b292f6655c4bd298ab71c489da707b19a35898ed43"
+  ],
+  "weights/layer-019.safetensors": [
+    504689152,
+    "94f21887de25671f277f3ac8ecc182ef96f368a8b6a32b58ddfcc2662098e133"
+  ],
+  "weights/layer-020.safetensors": [
+    510188928,
+    "8bd18263f3d5ab8cf06c1d571b4d0fb9dc362f49dbf706e305376fddc80aa68d"
+  ],
+  "weights/layer-021.safetensors": [
+    510188928,
+    "8374c0aae11255ef4f216d6901c876e0f129db84a45477f58026f823ce9e61b7"
+  ],
+  "weights/layer-022.safetensors": [
+    510188928,
+    "762237468ee5d66ef9641b494bd6671ce0c31ca372c34d357db5a6a8e5203b2d"
+  ],
+  "weights/layer-023.safetensors": [
+    504689152,
+    "1305bd65230c48abcdc9b5773de9c4e82022c85230ec5cefcdedcdf09d2ab92e"
+  ],
+  "weights/layer-024.safetensors": [
+    510188928,
+    "83d208d1ea5658575ff87a061717da0ee1c2b7adba448f48a8cced8c45d2e2a0"
+  ],
+  "weights/layer-025.safetensors": [
+    510188928,
+    "cfabefceec98032200e4a2ab7941b7848b9874ae236a73a5beb32c2d668117d9"
+  ],
+  "weights/layer-026.safetensors": [
+    510188928,
+    "ef19b4a87452a0cce5e7df437367f97adcc7f87db2192538dbdb6f5cb6e52cc9"
+  ],
+  "weights/layer-027.safetensors": [
+    504689152,
+    "6fba177e07225baef503c9d054874d84dab0158cc780096c182ec0900f4e6c18"
+  ],
+  "weights/layer-028.safetensors": [
+    510188928,
+    "77edc2339b376eaf7189f13c23bb5464371e2f10fbaba928aee80830340bab1d"
+  ],
+  "weights/layer-029.safetensors": [
+    510188928,
+    "e51065f280002b4b4099583f508b7de9e3bb59663c7eb3cb438da1a502afe7cd"
+  ],
+  "weights/layer-030.safetensors": [
+    510188928,
+    "3926f9bb1e3b94f28a8f34566e27cb1fb6e53209cfd4d1d7151378fe2a180a2d"
+  ],
+  "weights/layer-031.safetensors": [
+    504689152,
+    "0200a891a5ca9dac25b82563052a17039a804eb969de3ea8833594a954f4432b"
+  ],
+  "weights/layer-032.safetensors": [
+    510188928,
+    "4c64491847c88849b1c636adf584b52fb9a0537757d2333a1bd15d714f1a2a8c"
+  ],
+  "weights/layer-033.safetensors": [
+    510188928,
+    "e83c8e798eda7f3d6882897e5a910f91c994c014c6ed36e0e647fa5d77880d8d"
+  ],
+  "weights/layer-034.safetensors": [
+    510188928,
+    "f771122e0aff6e5ce14d1ec01afd42983286f28f684bfcf864633928f0119a69"
+  ],
+  "weights/layer-035.safetensors": [
+    504689152,
+    "90b0a93a59ee25c70a0c998bd97900913d78ba01b2d348c607ba85998669f735"
+  ],
+  "weights/layer-036.safetensors": [
+    510188928,
+    "413f474042e97070b0404830783fc183399c481f63cadb983b4f40e77f07b345"
+  ],
+  "weights/layer-037.safetensors": [
+    510188928,
+    "42d195d3086511a1d293525b7c22b0c4f30cb76ce5b3bcacdd3f29a20b86dbeb"
+  ],
+  "weights/layer-038.safetensors": [
+    510188928,
+    "8575915f9d49db27a3c71583cf9a8c7404221b43310d5c9266a49fbca4008f4a"
+  ],
+  "weights/layer-039.safetensors": [
+    504689152,
+    "7fc39ed11bb1c41f68c848fe42100958082204594be2a093eb814f3a271c979c"
+  ],
+  "weights/misc.safetensors": [
+    3219072196,
+    "deb41e99d0c26214b51306e8c5041bf9d099c69cd4a4af4de4c185b6864f5a0f"
+  ]
+}

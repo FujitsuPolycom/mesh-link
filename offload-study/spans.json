@@ -1,0 +1,2376 @@
+[
+  {
+    "corr": 556490,
+    "graph": 71,
+    "width": 6,
+    "kernels": 1828,
+    "start_ns": 32814060272,
+    "graph_us": 8921.787,
+    "before_validate_us": 2183.551,
+    "draft_span_us": 2155.807,
+    "head_us": [
+      177.504,
+      166.464,
+      166.976,
+      167.2,
+      167.008
+    ],
+    "absorb_us": 100.8,
+    "target_and_commit_us": 6637.436
+  },
+  {
+    "corr": 561173,
+    "graph": 74,
+    "width": 5,
+    "kernels": 1737,
+    "start_ns": 32823168779,
+    "graph_us": 8551.164,
+    "before_validate_us": 1732.799,
+    "draft_span_us": 1705.919,
+    "head_us": [
+      177.216,
+      169.44,
+      168.48,
+      167.679
+    ],
+    "absorb_us": 99.776,
+    "target_and_commit_us": 6718.589
+  },
+  {
+    "corr": 565604,
+    "graph": 77,
+    "width": 4,
+    "kernels": 1606,
+    "start_ns": 32831902247,
+    "graph_us": 7805.789,
+    "before_validate_us": 1320.416,
+    "draft_span_us": 1293.28,
+    "head_us": [
+      176.416,
+      169.056,
+      169.6
+    ],
+    "absorb_us": 96.64,
+    "target_and_commit_us": 6388.733
+  },
+  {
+    "corr": 569662,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32839876803,
+    "graph_us": 7219.421,
+    "before_validate_us": 913.952,
+    "draft_span_us": 886.56,
+    "head_us": [
+      176.384,
+      168.928
+    ],
+    "absorb_us": 96.448,
+    "target_and_commit_us": 6209.021
+  },
+  {
+    "corr": 573376,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 32847261824,
+    "graph_us": 6330.461,
+    "before_validate_us": 446.784,
+    "draft_span_us": 420.96,
+    "head_us": [
+      175.808
+    ],
+    "absorb_us": 94.24,
+    "target_and_commit_us": 5789.437
+  },
+  {
+    "corr": 576554,
+    "graph": 104,
+    "width": 1,
+    "kernels": 1369,
+    "start_ns": 32853758845,
+    "graph_us": 5631.389,
+    "before_validate_us": 5.408,
+    "draft_span_us": 0,
+    "head_us": [],
+    "absorb_us": 88.384,
+    "target_and_commit_us": 5537.597
+  },
+  {
+    "corr": 579309,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32859545082,
+    "graph_us": 7227.005,
+    "before_validate_us": 869.504,
+    "draft_span_us": 842.784,
+    "head_us": [
+      172.8,
+      167.936
+    ],
+    "absorb_us": 97.088,
+    "target_and_commit_us": 6260.413
+  },
+  {
+    "corr": 579322,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32866785687,
+    "graph_us": 7302.3,
+    "before_validate_us": 896.159,
+    "draft_span_us": 868.991,
+    "head_us": [
+      176.576,
+      167.903
+    ],
+    "absorb_us": 99.136,
+    "target_and_commit_us": 6307.005
+  },
+  {
+    "corr": 582160,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32874102003,
+    "graph_us": 7264.797,
+    "before_validate_us": 890.656,
+    "draft_span_us": 863.744,
+    "head_us": [
+      176.704,
+      167.552
+    ],
+    "absorb_us": 96.48,
+    "target_and_commit_us": 6277.661
+  },
+  {
+    "corr": 586021,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32881378512,
+    "graph_us": 7239.133,
+    "before_validate_us": 892.992,
+    "draft_span_us": 866.272,
+    "head_us": [
+      176.512,
+      167.168
+    ],
+    "absorb_us": 95.84,
+    "target_and_commit_us": 6250.301
+  },
+  {
+    "corr": 589951,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32888627405,
+    "graph_us": 7225.564,
+    "before_validate_us": 891.071,
+    "draft_span_us": 864.575,
+    "head_us": [
+      176.319,
+      167.584
+    ],
+    "absorb_us": 97.664,
+    "target_and_commit_us": 6236.829
+  },
+  {
+    "corr": 593832,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32895869129,
+    "graph_us": 7278.813,
+    "before_validate_us": 888.544,
+    "draft_span_us": 861.824,
+    "head_us": [
+      176.352,
+      166.496
+    ],
+    "absorb_us": 96.64,
+    "target_and_commit_us": 6293.629
+  },
+  {
+    "corr": 597677,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32903158022,
+    "graph_us": 7292.508,
+    "before_validate_us": 889.599,
+    "draft_span_us": 862.623,
+    "head_us": [
+      176.192,
+      167.871
+    ],
+    "absorb_us": 95.04,
+    "target_and_commit_us": 6307.869
+  },
+  {
+    "corr": 601546,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32910462370,
+    "graph_us": 7296.765,
+    "before_validate_us": 893.888,
+    "draft_span_us": 867.168,
+    "head_us": [
+      176.352,
+      167.648
+    ],
+    "absorb_us": 95.744,
+    "target_and_commit_us": 6307.133
+  },
+  {
+    "corr": 605440,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32917772479,
+    "graph_us": 7258.109,
+    "before_validate_us": 891.04,
+    "draft_span_us": 864.224,
+    "head_us": [
+      176.864,
+      166.784
+    ],
+    "absorb_us": 97.056,
+    "target_and_commit_us": 6270.013
+  },
+  {
+    "corr": 609226,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32925043004,
+    "graph_us": 7272.092,
+    "before_validate_us": 895.231,
+    "draft_span_us": 868.479,
+    "head_us": [
+      176.256,
+      166.72
+    ],
+    "absorb_us": 95.072,
+    "target_and_commit_us": 6281.789
+  },
+  {
+    "corr": 613078,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32932328728,
+    "graph_us": 7278.749,
+    "before_validate_us": 898.112,
+    "draft_span_us": 871.168,
+    "head_us": [
+      176.416,
+      167.84
+    ],
+    "absorb_us": 96.928,
+    "target_and_commit_us": 6283.709
+  },
+  {
+    "corr": 616767,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32939617653,
+    "graph_us": 7293.98,
+    "before_validate_us": 900.319,
+    "draft_span_us": 873.663,
+    "head_us": [
+      176.128,
+      168.16
+    ],
+    "absorb_us": 97.984,
+    "target_and_commit_us": 6295.677
+  },
+  {
+    "corr": 620417,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32946923889,
+    "graph_us": 7230.013,
+    "before_validate_us": 887.904,
+    "draft_span_us": 861.184,
+    "head_us": [
+      176.416,
+      168.0
+    ],
+    "absorb_us": 96.544,
+    "target_and_commit_us": 6245.565
+  },
+  {
+    "corr": 624128,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32954163406,
+    "graph_us": 7251.293,
+    "before_validate_us": 890.176,
+    "draft_span_us": 863.296,
+    "head_us": [
+      176.288,
+      167.904
+    ],
+    "absorb_us": 97.568,
+    "target_and_commit_us": 6263.549
+  },
+  {
+    "corr": 627879,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32961428715,
+    "graph_us": 7241.212,
+    "before_validate_us": 895.551,
+    "draft_span_us": 869.023,
+    "head_us": [
+      175.968,
+      167.392
+    ],
+    "absorb_us": 98.336,
+    "target_and_commit_us": 6247.325
+  },
+  {
+    "corr": 631630,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32968686759,
+    "graph_us": 7274.685,
+    "before_validate_us": 886.912,
+    "draft_span_us": 860.384,
+    "head_us": [
+      176.16,
+      167.552
+    ],
+    "absorb_us": 96.864,
+    "target_and_commit_us": 6290.909
+  },
+  {
+    "corr": 635468,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32975970564,
+    "graph_us": 7199.388,
+    "before_validate_us": 889.407,
+    "draft_span_us": 862.239,
+    "head_us": [
+      176.608,
+      167.36
+    ],
+    "absorb_us": 96.448,
+    "target_and_commit_us": 6213.533
+  },
+  {
+    "corr": 639348,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32983184864,
+    "graph_us": 7254.397,
+    "before_validate_us": 886.144,
+    "draft_span_us": 859.456,
+    "head_us": [
+      176.352,
+      165.696
+    ],
+    "absorb_us": 94.976,
+    "target_and_commit_us": 6273.277
+  },
+  {
+    "corr": 643172,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32990455197,
+    "graph_us": 7275.389,
+    "before_validate_us": 888.448,
+    "draft_span_us": 861.824,
+    "head_us": [
+      176.064,
+      168.32
+    ],
+    "absorb_us": 97.856,
+    "target_and_commit_us": 6289.085
+  },
+  {
+    "corr": 646919,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 32997742778,
+    "graph_us": 7208.124,
+    "before_validate_us": 893.343,
+    "draft_span_us": 866.111,
+    "head_us": [
+      176.32,
+      167.68
+    ],
+    "absorb_us": 96.576,
+    "target_and_commit_us": 6218.205
+  },
+  {
+    "corr": 650624,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33004964214,
+    "graph_us": 7189.245,
+    "before_validate_us": 889.088,
+    "draft_span_us": 862.08,
+    "head_us": [
+      176.352,
+      166.944
+    ],
+    "absorb_us": 97.536,
+    "target_and_commit_us": 6202.621
+  },
+  {
+    "corr": 654337,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33012165843,
+    "graph_us": 7255.74,
+    "before_validate_us": 895.711,
+    "draft_span_us": 868.991,
+    "head_us": [
+      176.608,
+      167.808
+    ],
+    "absorb_us": 96.512,
+    "target_and_commit_us": 6263.517
+  },
+  {
+    "corr": 658037,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33019436207,
+    "graph_us": 7261.757,
+    "before_validate_us": 899.936,
+    "draft_span_us": 872.928,
+    "head_us": [
+      176.256,
+      167.552
+    ],
+    "absorb_us": 96.768,
+    "target_and_commit_us": 6265.053
+  },
+  {
+    "corr": 661805,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33026713772,
+    "graph_us": 7245.853,
+    "before_validate_us": 898.016,
+    "draft_span_us": 871.136,
+    "head_us": [
+      176.192,
+      167.168
+    ],
+    "absorb_us": 98.624,
+    "target_and_commit_us": 6249.213
+  },
+  {
+    "corr": 665562,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33033969833,
+    "graph_us": 7237.628,
+    "before_validate_us": 893.791,
+    "draft_span_us": 866.783,
+    "head_us": [
+      176.32,
+      167.744
+    ],
+    "absorb_us": 94.624,
+    "target_and_commit_us": 6249.213
+  },
+  {
+    "corr": 669219,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33041216869,
+    "graph_us": 7248.061,
+    "before_validate_us": 889.856,
+    "draft_span_us": 863.104,
+    "head_us": [
+      176.288,
+      166.016
+    ],
+    "absorb_us": 96.96,
+    "target_and_commit_us": 6261.245
+  },
+  {
+    "corr": 672903,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33048474786,
+    "graph_us": 7253.596,
+    "before_validate_us": 892.287,
+    "draft_span_us": 865.407,
+    "head_us": [
+      176.032,
+      167.936
+    ],
+    "absorb_us": 95.904,
+    "target_and_commit_us": 6265.405
+  },
+  {
+    "corr": 676548,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33055740126,
+    "graph_us": 7265.437,
+    "before_validate_us": 888.416,
+    "draft_span_us": 861.696,
+    "head_us": [
+      176.736,
+      166.976
+    ],
+    "absorb_us": 96.16,
+    "target_and_commit_us": 6280.861
+  },
+  {
+    "corr": 680285,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33063017723,
+    "graph_us": 7239.421,
+    "before_validate_us": 890.56,
+    "draft_span_us": 863.68,
+    "head_us": [
+      176.096,
+      167.552
+    ],
+    "absorb_us": 95.872,
+    "target_and_commit_us": 6252.989
+  },
+  {
+    "corr": 684059,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33070269656,
+    "graph_us": 7311.26,
+    "before_validate_us": 893.887,
+    "draft_span_us": 866.975,
+    "head_us": [
+      176.416,
+      167.456
+    ],
+    "absorb_us": 96.48,
+    "target_and_commit_us": 6320.893
+  },
+  {
+    "corr": 687851,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33077590228,
+    "graph_us": 7276.349,
+    "before_validate_us": 889.184,
+    "draft_span_us": 862.112,
+    "head_us": [
+      176.064,
+      166.304
+    ],
+    "absorb_us": 96.128,
+    "target_and_commit_us": 6291.037
+  },
+  {
+    "corr": 691685,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33084876945,
+    "graph_us": 7261.116,
+    "before_validate_us": 888.799,
+    "draft_span_us": 861.567,
+    "head_us": [
+      176.64,
+      167.072
+    ],
+    "absorb_us": 96.448,
+    "target_and_commit_us": 6275.869
+  },
+  {
+    "corr": 695548,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33092154573,
+    "graph_us": 7267.165,
+    "before_validate_us": 891.232,
+    "draft_span_us": 864.672,
+    "head_us": [
+      176.32,
+      167.136
+    ],
+    "absorb_us": 96.48,
+    "target_and_commit_us": 6279.453
+  },
+  {
+    "corr": 699445,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33099431082,
+    "graph_us": 7255.549,
+    "before_validate_us": 891.424,
+    "draft_span_us": 864.416,
+    "head_us": [
+      176.448,
+      167.68
+    ],
+    "absorb_us": 97.664,
+    "target_and_commit_us": 6266.461
+  },
+  {
+    "corr": 703331,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33106700423,
+    "graph_us": 7301.788,
+    "before_validate_us": 892.159,
+    "draft_span_us": 865.471,
+    "head_us": [
+      176.768,
+      167.904
+    ],
+    "absorb_us": 96.288,
+    "target_and_commit_us": 6313.341
+  },
+  {
+    "corr": 707064,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33114015907,
+    "graph_us": 7242.973,
+    "before_validate_us": 891.744,
+    "draft_span_us": 864.864,
+    "head_us": [
+      176.032,
+      167.744
+    ],
+    "absorb_us": 96.96,
+    "target_and_commit_us": 6254.269
+  },
+  {
+    "corr": 710861,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33121271040,
+    "graph_us": 7227.26,
+    "before_validate_us": 889.791,
+    "draft_span_us": 862.815,
+    "head_us": [
+      176.256,
+      167.648
+    ],
+    "absorb_us": 98.112,
+    "target_and_commit_us": 6239.357
+  },
+  {
+    "corr": 714528,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33128508604,
+    "graph_us": 7228.637,
+    "before_validate_us": 893.472,
+    "draft_span_us": 866.496,
+    "head_us": [
+      176.064,
+      167.584
+    ],
+    "absorb_us": 97.088,
+    "target_and_commit_us": 6238.077
+  },
+  {
+    "corr": 718187,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33135747225,
+    "graph_us": 7308.221,
+    "before_validate_us": 896.096,
+    "draft_span_us": 869.024,
+    "head_us": [
+      176.32,
+      167.968
+    ],
+    "absorb_us": 95.296,
+    "target_and_commit_us": 6316.829
+  },
+  {
+    "corr": 721849,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33143066710,
+    "graph_us": 7273.628,
+    "before_validate_us": 889.663,
+    "draft_span_us": 862.591,
+    "head_us": [
+      176.128,
+      167.36
+    ],
+    "absorb_us": 97.824,
+    "target_and_commit_us": 6286.141
+  },
+  {
+    "corr": 725549,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33150356562,
+    "graph_us": 7232.253,
+    "before_validate_us": 892.384,
+    "draft_span_us": 865.472,
+    "head_us": [
+      176.16,
+      170.08
+    ],
+    "absorb_us": 94.336,
+    "target_and_commit_us": 6245.533
+  },
+  {
+    "corr": 729229,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33157598319,
+    "graph_us": 7212.156,
+    "before_validate_us": 897.183,
+    "draft_span_us": 870.303,
+    "head_us": [
+      176.416,
+      166.944
+    ],
+    "absorb_us": 96.736,
+    "target_and_commit_us": 6218.237
+  },
+  {
+    "corr": 732895,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33164826731,
+    "graph_us": 7324.445,
+    "before_validate_us": 892.032,
+    "draft_span_us": 865.056,
+    "head_us": [
+      176.64,
+      167.904
+    ],
+    "absorb_us": 97.248,
+    "target_and_commit_us": 6335.165
+  },
+  {
+    "corr": 736539,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33172167784,
+    "graph_us": 7338.876,
+    "before_validate_us": 890.592,
+    "draft_span_us": 863.936,
+    "head_us": [
+      176.192,
+      167.584
+    ],
+    "absorb_us": 96.671,
+    "target_and_commit_us": 6351.613
+  },
+  {
+    "corr": 740290,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33179518340,
+    "graph_us": 7267.197,
+    "before_validate_us": 889.728,
+    "draft_span_us": 862.624,
+    "head_us": [
+      176.544,
+      168.064
+    ],
+    "absorb_us": 98.08,
+    "target_and_commit_us": 6279.389
+  },
+  {
+    "corr": 744084,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33186795649,
+    "graph_us": 7246.045,
+    "before_validate_us": 890.304,
+    "draft_span_us": 863.584,
+    "head_us": [
+      176.16,
+      166.944
+    ],
+    "absorb_us": 97.44,
+    "target_and_commit_us": 6258.301
+  },
+  {
+    "corr": 747855,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33194053726,
+    "graph_us": 7264.444,
+    "before_validate_us": 890.495,
+    "draft_span_us": 863.583,
+    "head_us": [
+      176.671,
+      168.352
+    ],
+    "absorb_us": 95.84,
+    "target_and_commit_us": 6278.109
+  },
+  {
+    "corr": 751647,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33201333466,
+    "graph_us": 7258.109,
+    "before_validate_us": 890.816,
+    "draft_span_us": 864.064,
+    "head_us": [
+      176.16,
+      167.296
+    ],
+    "absorb_us": 96.416,
+    "target_and_commit_us": 6270.877
+  },
+  {
+    "corr": 755509,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33208601719,
+    "graph_us": 7263.356,
+    "before_validate_us": 894.783,
+    "draft_span_us": 867.839,
+    "head_us": [
+      178.304,
+      168.575
+    ],
+    "absorb_us": 96.383,
+    "target_and_commit_us": 6272.19
+  },
+  {
+    "corr": 759328,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33215877203,
+    "graph_us": 7264.957,
+    "before_validate_us": 889.056,
+    "draft_span_us": 862.144,
+    "head_us": [
+      176.128,
+      167.008
+    ],
+    "absorb_us": 96.544,
+    "target_and_commit_us": 6279.357
+  },
+  {
+    "corr": 763235,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33223157968,
+    "graph_us": 7284.093,
+    "before_validate_us": 895.584,
+    "draft_span_us": 868.736,
+    "head_us": [
+      176.224,
+      167.296
+    ],
+    "absorb_us": 95.264,
+    "target_and_commit_us": 6293.245
+  },
+  {
+    "corr": 767128,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33230455885,
+    "graph_us": 7233.628,
+    "before_validate_us": 892.287,
+    "draft_span_us": 865.247,
+    "head_us": [
+      176.351,
+      167.808
+    ],
+    "absorb_us": 96.544,
+    "target_and_commit_us": 6244.797
+  },
+  {
+    "corr": 771038,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33237699657,
+    "graph_us": 7235.069,
+    "before_validate_us": 891.808,
+    "draft_span_us": 864.928,
+    "head_us": [
+      175.936,
+      167.936
+    ],
+    "absorb_us": 97.344,
+    "target_and_commit_us": 6245.917
+  },
+  {
+    "corr": 774926,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33244944390,
+    "graph_us": 7262.684,
+    "before_validate_us": 888.351,
+    "draft_span_us": 861.695,
+    "head_us": [
+      176.736,
+      167.583
+    ],
+    "absorb_us": 98.111,
+    "target_and_commit_us": 6276.222
+  },
+  {
+    "corr": 778840,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33252221058,
+    "graph_us": 7249.661,
+    "before_validate_us": 889.12,
+    "draft_span_us": 862.4,
+    "head_us": [
+      176.544,
+      167.232
+    ],
+    "absorb_us": 97.152,
+    "target_and_commit_us": 6263.389
+  },
+  {
+    "corr": 782759,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33259480127,
+    "graph_us": 7266.141,
+    "before_validate_us": 892.256,
+    "draft_span_us": 865.44,
+    "head_us": [
+      176.64,
+      166.272
+    ],
+    "absorb_us": 96.672,
+    "target_and_commit_us": 6277.213
+  },
+  {
+    "corr": 786668,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33266756668,
+    "graph_us": 7269.404,
+    "before_validate_us": 890.559,
+    "draft_span_us": 863.807,
+    "head_us": [
+      176.415,
+      168.832
+    ],
+    "absorb_us": 98.016,
+    "target_and_commit_us": 6280.829
+  },
+  {
+    "corr": 790555,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33274042424,
+    "graph_us": 7240.413,
+    "before_validate_us": 891.872,
+    "draft_span_us": 865.024,
+    "head_us": [
+      176.32,
+      167.84
+    ],
+    "absorb_us": 96.544,
+    "target_and_commit_us": 6251.997
+  },
+  {
+    "corr": 794482,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33281292405,
+    "graph_us": 7244.54,
+    "before_validate_us": 888.543,
+    "draft_span_us": 861.471,
+    "head_us": [
+      176.448,
+      166.879
+    ],
+    "absorb_us": 95.871,
+    "target_and_commit_us": 6260.126
+  },
+  {
+    "corr": 798332,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33288547377,
+    "graph_us": 7256.029,
+    "before_validate_us": 887.712,
+    "draft_span_us": 860.864,
+    "head_us": [
+      176.384,
+      167.904
+    ],
+    "absorb_us": 95.872,
+    "target_and_commit_us": 6272.445
+  },
+  {
+    "corr": 802149,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33295816750,
+    "graph_us": 7216.861,
+    "before_validate_us": 895.648,
+    "draft_span_us": 868.576,
+    "head_us": [
+      176.448,
+      167.232
+    ],
+    "absorb_us": 98.624,
+    "target_and_commit_us": 6222.589
+  },
+  {
+    "corr": 805867,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 33303046059,
+    "graph_us": 6340.957,
+    "before_validate_us": 458.655,
+    "draft_span_us": 433.087,
+    "head_us": [
+      176.383
+    ],
+    "absorb_us": 93.632,
+    "target_and_commit_us": 5788.67
+  },
+  {
+    "corr": 815388,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33808835582,
+    "graph_us": 7270.877,
+    "before_validate_us": 905.344,
+    "draft_span_us": 878.016,
+    "head_us": [
+      177.12,
+      166.944
+    ],
+    "absorb_us": 96.448,
+    "target_and_commit_us": 6269.085
+  },
+  {
+    "corr": 815401,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33816120059,
+    "graph_us": 7230.428,
+    "before_validate_us": 888.671,
+    "draft_span_us": 861.535,
+    "head_us": [
+      176.576,
+      167.68
+    ],
+    "absorb_us": 96.544,
+    "target_and_commit_us": 6245.213
+  },
+  {
+    "corr": 816573,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33823363255,
+    "graph_us": 7186.749,
+    "before_validate_us": 893.056,
+    "draft_span_us": 866.176,
+    "head_us": [
+      176.128,
+      166.88
+    ],
+    "absorb_us": 95.616,
+    "target_and_commit_us": 6198.077
+  },
+  {
+    "corr": 818665,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 33830565460,
+    "graph_us": 6297.95,
+    "before_validate_us": 454.88,
+    "draft_span_us": 429.248,
+    "head_us": [
+      176.096
+    ],
+    "absorb_us": 97.12,
+    "target_and_commit_us": 5745.95
+  },
+  {
+    "corr": 820562,
+    "graph": 71,
+    "width": 6,
+    "kernels": 1828,
+    "start_ns": 33836872402,
+    "graph_us": 9161.884,
+    "before_validate_us": 2191.135,
+    "draft_span_us": 2163.455,
+    "head_us": [
+      176.576,
+      168.992,
+      167.552,
+      168.032,
+      168.608
+    ],
+    "absorb_us": 100.992,
+    "target_and_commit_us": 6869.757
+  },
+  {
+    "corr": 821967,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 33846045294,
+    "graph_us": 6333.085,
+    "before_validate_us": 466.304,
+    "draft_span_us": 440.224,
+    "head_us": [
+      176.704
+    ],
+    "absorb_us": 97.888,
+    "target_and_commit_us": 5768.893
+  },
+  {
+    "corr": 824616,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33852393099,
+    "graph_us": 7249.245,
+    "before_validate_us": 906.336,
+    "draft_span_us": 879.648,
+    "head_us": [
+      176.288,
+      170.848
+    ],
+    "absorb_us": 95.392,
+    "target_and_commit_us": 6247.517
+  },
+  {
+    "corr": 826313,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33859653448,
+    "graph_us": 7217.981,
+    "before_validate_us": 896.256,
+    "draft_span_us": 869.44,
+    "head_us": [
+      176.448,
+      167.52
+    ],
+    "absorb_us": 96.256,
+    "target_and_commit_us": 6225.469
+  },
+  {
+    "corr": 828407,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33866881925,
+    "graph_us": 7282.205,
+    "before_validate_us": 890.24,
+    "draft_span_us": 863.648,
+    "head_us": [
+      175.936,
+      167.36
+    ],
+    "absorb_us": 97.088,
+    "target_and_commit_us": 6294.877
+  },
+  {
+    "corr": 830464,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33874175746,
+    "graph_us": 7197.277,
+    "before_validate_us": 883.392,
+    "draft_span_us": 856.448,
+    "head_us": [
+      176.16,
+      166.816
+    ],
+    "absorb_us": 96.416,
+    "target_and_commit_us": 6217.469
+  },
+  {
+    "corr": 832592,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33881388031,
+    "graph_us": 7231.901,
+    "before_validate_us": 885.472,
+    "draft_span_us": 858.656,
+    "head_us": [
+      176.096,
+      166.496
+    ],
+    "absorb_us": 97.312,
+    "target_and_commit_us": 6249.117
+  },
+  {
+    "corr": 834714,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33888629596,
+    "graph_us": 7261.053,
+    "before_validate_us": 886.368,
+    "draft_span_us": 859.392,
+    "head_us": [
+      176.32,
+      167.648
+    ],
+    "absorb_us": 97.344,
+    "target_and_commit_us": 6277.341
+  },
+  {
+    "corr": 836838,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33895905049,
+    "graph_us": 7249.373,
+    "before_validate_us": 887.488,
+    "draft_span_us": 860.544,
+    "head_us": [
+      176.032,
+      166.976
+    ],
+    "absorb_us": 95.488,
+    "target_and_commit_us": 6266.397
+  },
+  {
+    "corr": 838923,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33903168246,
+    "graph_us": 7211.357,
+    "before_validate_us": 887.456,
+    "draft_span_us": 860.224,
+    "head_us": [
+      176.48,
+      165.632
+    ],
+    "absorb_us": 95.968,
+    "target_and_commit_us": 6227.933
+  },
+  {
+    "corr": 841003,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33910395667,
+    "graph_us": 7248.605,
+    "before_validate_us": 886.656,
+    "draft_span_us": 859.968,
+    "head_us": [
+      176.48,
+      167.744
+    ],
+    "absorb_us": 96.672,
+    "target_and_commit_us": 6265.277
+  },
+  {
+    "corr": 843855,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33917656752,
+    "graph_us": 7230.301,
+    "before_validate_us": 887.264,
+    "draft_span_us": 860.64,
+    "head_us": [
+      176.448,
+      166.528
+    ],
+    "absorb_us": 96.447,
+    "target_and_commit_us": 6246.59
+  },
+  {
+    "corr": 847660,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33924900621,
+    "graph_us": 7216.445,
+    "before_validate_us": 889.696,
+    "draft_span_us": 863.008,
+    "head_us": [
+      176.192,
+      167.04
+    ],
+    "absorb_us": 96.639,
+    "target_and_commit_us": 6230.11
+  },
+  {
+    "corr": 851368,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33932131018,
+    "graph_us": 7234.526,
+    "before_validate_us": 888.896,
+    "draft_span_us": 861.856,
+    "head_us": [
+      176.128,
+      167.616
+    ],
+    "absorb_us": 96.672,
+    "target_and_commit_us": 6248.958
+  },
+  {
+    "corr": 855125,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33939374920,
+    "graph_us": 7220.285,
+    "before_validate_us": 889.375,
+    "draft_span_us": 862.399,
+    "head_us": [
+      176.576,
+      167.008
+    ],
+    "absorb_us": 97.696,
+    "target_and_commit_us": 6233.214
+  },
+  {
+    "corr": 858866,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33946605285,
+    "graph_us": 7203.805,
+    "before_validate_us": 886.687,
+    "draft_span_us": 859.743,
+    "head_us": [
+      176.224,
+      167.552
+    ],
+    "absorb_us": 96.064,
+    "target_and_commit_us": 6221.054
+  },
+  {
+    "corr": 862625,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33953818370,
+    "graph_us": 7212.285,
+    "before_validate_us": 895.679,
+    "draft_span_us": 868.895,
+    "head_us": [
+      176.096,
+      167.104
+    ],
+    "absorb_us": 98.176,
+    "target_and_commit_us": 6218.43
+  },
+  {
+    "corr": 866445,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33961040703,
+    "graph_us": 7203.773,
+    "before_validate_us": 890.527,
+    "draft_span_us": 863.871,
+    "head_us": [
+      176.447,
+      167.808
+    ],
+    "absorb_us": 95.68,
+    "target_and_commit_us": 6217.566
+  },
+  {
+    "corr": 870333,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33968258844,
+    "graph_us": 7213.277,
+    "before_validate_us": 885.439,
+    "draft_span_us": 858.815,
+    "head_us": [
+      175.999,
+      166.016
+    ],
+    "absorb_us": 97.408,
+    "target_and_commit_us": 6230.43
+  },
+  {
+    "corr": 874232,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33975482073,
+    "graph_us": 7204.637,
+    "before_validate_us": 887.263,
+    "draft_span_us": 860.287,
+    "head_us": [
+      176.064,
+      166.528
+    ],
+    "absorb_us": 96.96,
+    "target_and_commit_us": 6220.414
+  },
+  {
+    "corr": 878163,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33982696182,
+    "graph_us": 7202.749,
+    "before_validate_us": 889.023,
+    "draft_span_us": 862.207,
+    "head_us": [
+      176.16,
+      166.72
+    ],
+    "absorb_us": 97.408,
+    "target_and_commit_us": 6216.318
+  },
+  {
+    "corr": 881965,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33989909363,
+    "graph_us": 7259.869,
+    "before_validate_us": 886.495,
+    "draft_span_us": 859.647,
+    "head_us": [
+      176.32,
+      168.0
+    ],
+    "absorb_us": 95.488,
+    "target_and_commit_us": 6277.886
+  },
+  {
+    "corr": 885794,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 33997182672,
+    "graph_us": 7299.037,
+    "before_validate_us": 887.231,
+    "draft_span_us": 860.511,
+    "head_us": [
+      176.576,
+      168.319
+    ],
+    "absorb_us": 97.216,
+    "target_and_commit_us": 6314.59
+  },
+  {
+    "corr": 889642,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34004492013,
+    "graph_us": 7270.333,
+    "before_validate_us": 886.847,
+    "draft_span_us": 859.967,
+    "head_us": [
+      176.256,
+      167.967
+    ],
+    "absorb_us": 97.536,
+    "target_and_commit_us": 6285.95
+  },
+  {
+    "corr": 893569,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34011771594,
+    "graph_us": 7265.469,
+    "before_validate_us": 887.615,
+    "draft_span_us": 860.607,
+    "head_us": [
+      176.544,
+      166.879
+    ],
+    "absorb_us": 95.776,
+    "target_and_commit_us": 6282.078
+  },
+  {
+    "corr": 897386,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34019050183,
+    "graph_us": 7289.789,
+    "before_validate_us": 890.687,
+    "draft_span_us": 863.743,
+    "head_us": [
+      176.416,
+      167.871
+    ],
+    "absorb_us": 97.344,
+    "target_and_commit_us": 6301.758
+  },
+  {
+    "corr": 901190,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34026352516,
+    "graph_us": 7228.381,
+    "before_validate_us": 889.791,
+    "draft_span_us": 862.815,
+    "head_us": [
+      176.096,
+      167.263
+    ],
+    "absorb_us": 96.288,
+    "target_and_commit_us": 6242.302
+  },
+  {
+    "corr": 904976,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34033592033,
+    "graph_us": 7206.141,
+    "before_validate_us": 889.951,
+    "draft_span_us": 863.007,
+    "head_us": [
+      176.32,
+      167.423
+    ],
+    "absorb_us": 97.92,
+    "target_and_commit_us": 6218.27
+  },
+  {
+    "corr": 908719,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34040810334,
+    "graph_us": 7233.469,
+    "before_validate_us": 886.752,
+    "draft_span_us": 859.968,
+    "head_us": [
+      176.192,
+      167.744
+    ],
+    "absorb_us": 96.992,
+    "target_and_commit_us": 6249.725
+  },
+  {
+    "corr": 912407,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34048053979,
+    "graph_us": 7227.037,
+    "before_validate_us": 890.464,
+    "draft_span_us": 863.584,
+    "head_us": [
+      176.352,
+      167.52
+    ],
+    "absorb_us": 95.648,
+    "target_and_commit_us": 6240.925
+  },
+  {
+    "corr": 916160,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34055294744,
+    "graph_us": 7234.621,
+    "before_validate_us": 894.432,
+    "draft_span_us": 867.744,
+    "head_us": [
+      176.352,
+      167.392
+    ],
+    "absorb_us": 97.472,
+    "target_and_commit_us": 6242.717
+  },
+  {
+    "corr": 919838,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34062545589,
+    "graph_us": 7211.965,
+    "before_validate_us": 883.904,
+    "draft_span_us": 857.728,
+    "head_us": [
+      176.352,
+      167.104
+    ],
+    "absorb_us": 95.04,
+    "target_and_commit_us": 6233.021
+  },
+  {
+    "corr": 923559,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34069766834,
+    "graph_us": 7189.501,
+    "before_validate_us": 888.608,
+    "draft_span_us": 861.696,
+    "head_us": [
+      176.16,
+      168.032
+    ],
+    "absorb_us": 97.568,
+    "target_and_commit_us": 6203.325
+  },
+  {
+    "corr": 927238,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34076966607,
+    "graph_us": 7240.541,
+    "before_validate_us": 886.144,
+    "draft_span_us": 859.232,
+    "head_us": [
+      176.512,
+      167.008
+    ],
+    "absorb_us": 95.488,
+    "target_and_commit_us": 6258.909
+  },
+  {
+    "corr": 930936,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34084220588,
+    "graph_us": 7222.877,
+    "before_validate_us": 886.528,
+    "draft_span_us": 859.68,
+    "head_us": [
+      176.736,
+      167.552
+    ],
+    "absorb_us": 96.512,
+    "target_and_commit_us": 6239.837
+  },
+  {
+    "corr": 934695,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34091453065,
+    "graph_us": 7256.221,
+    "before_validate_us": 890.08,
+    "draft_span_us": 863.424,
+    "head_us": [
+      176.544,
+      167.52
+    ],
+    "absorb_us": 96.256,
+    "target_and_commit_us": 6269.885
+  },
+  {
+    "corr": 938501,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34098721510,
+    "graph_us": 7212.957,
+    "before_validate_us": 884.736,
+    "draft_span_us": 857.952,
+    "head_us": [
+      176.416,
+      166.528
+    ],
+    "absorb_us": 97.248,
+    "target_and_commit_us": 6230.973
+  },
+  {
+    "corr": 942308,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34105947779,
+    "graph_us": 7223.773,
+    "before_validate_us": 889.28,
+    "draft_span_us": 862.24,
+    "head_us": [
+      176.864,
+      166.688
+    ],
+    "absorb_us": 97.856,
+    "target_and_commit_us": 6236.637
+  },
+  {
+    "corr": 946192,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34113181440,
+    "graph_us": 7307.485,
+    "before_validate_us": 893.856,
+    "draft_span_us": 866.976,
+    "head_us": [
+      176.544,
+      166.688
+    ],
+    "absorb_us": 95.808,
+    "target_and_commit_us": 6317.821
+  },
+  {
+    "corr": 950084,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34120499869,
+    "graph_us": 7203.677,
+    "before_validate_us": 892.256,
+    "draft_span_us": 865.376,
+    "head_us": [
+      176.128,
+      167.392
+    ],
+    "absorb_us": 97.504,
+    "target_and_commit_us": 6213.917
+  },
+  {
+    "corr": 954024,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34127716026,
+    "graph_us": 7230.205,
+    "before_validate_us": 890.208,
+    "draft_span_us": 864.0,
+    "head_us": [
+      176.288,
+      167.072
+    ],
+    "absorb_us": 95.68,
+    "target_and_commit_us": 6244.317
+  },
+  {
+    "corr": 957923,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34134955671,
+    "graph_us": 7231.421,
+    "before_validate_us": 888.672,
+    "draft_span_us": 861.888,
+    "head_us": [
+      176.256,
+      167.84
+    ],
+    "absorb_us": 96.832,
+    "target_and_commit_us": 6245.917
+  },
+  {
+    "corr": 961868,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34142196372,
+    "graph_us": 7225.373,
+    "before_validate_us": 886.528,
+    "draft_span_us": 859.776,
+    "head_us": [
+      176.224,
+      166.368
+    ],
+    "absorb_us": 97.408,
+    "target_and_commit_us": 6241.437
+  },
+  {
+    "corr": 965771,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34149438161,
+    "graph_us": 7224.989,
+    "before_validate_us": 888.256,
+    "draft_span_us": 861.376,
+    "head_us": [
+      176.512,
+      167.488
+    ],
+    "absorb_us": 96.544,
+    "target_and_commit_us": 6240.189
+  },
+  {
+    "corr": 969693,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34156672718,
+    "graph_us": 7184.125,
+    "before_validate_us": 888.512,
+    "draft_span_us": 861.664,
+    "head_us": [
+      176.384,
+      165.856
+    ],
+    "absorb_us": 96.864,
+    "target_and_commit_us": 6198.749
+  },
+  {
+    "corr": 973626,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34163869227,
+    "graph_us": 6372.35,
+    "before_validate_us": 455.232,
+    "draft_span_us": 429.536,
+    "head_us": [
+      176.288
+    ],
+    "absorb_us": 95.136,
+    "target_and_commit_us": 5821.982
+  },
+  {
+    "corr": 977322,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34170252585,
+    "graph_us": 6385.181,
+    "before_validate_us": 451.84,
+    "draft_span_us": 426.816,
+    "head_us": [
+      176.608
+    ],
+    "absorb_us": 97.152,
+    "target_and_commit_us": 5836.189
+  },
+  {
+    "corr": 980503,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34176648870,
+    "graph_us": 6351.646,
+    "before_validate_us": 453.92,
+    "draft_span_us": 428.896,
+    "head_us": [
+      175.904
+    ],
+    "absorb_us": 96.416,
+    "target_and_commit_us": 5801.31
+  },
+  {
+    "corr": 983826,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34183012868,
+    "graph_us": 7227.133,
+    "before_validate_us": 898.335,
+    "draft_span_us": 871.455,
+    "head_us": [
+      176.448,
+      167.744
+    ],
+    "absorb_us": 95.84,
+    "target_and_commit_us": 6232.958
+  },
+  {
+    "corr": 987037,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34190249441,
+    "graph_us": 6416.221,
+    "before_validate_us": 452.191,
+    "draft_span_us": 426.143,
+    "head_us": [
+      176.416
+    ],
+    "absorb_us": 96.864,
+    "target_and_commit_us": 5867.166
+  },
+  {
+    "corr": 990871,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34196679326,
+    "graph_us": 6359.773,
+    "before_validate_us": 452.8,
+    "draft_span_us": 427.776,
+    "head_us": [
+      176.448
+    ],
+    "absorb_us": 95.904,
+    "target_and_commit_us": 5811.069
+  },
+  {
+    "corr": 994142,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34203049595,
+    "graph_us": 6396.254,
+    "before_validate_us": 450.048,
+    "draft_span_us": 424.992,
+    "head_us": [
+      175.936
+    ],
+    "absorb_us": 97.344,
+    "target_and_commit_us": 5848.862
+  },
+  {
+    "corr": 997407,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34209457017,
+    "graph_us": 6379.677,
+    "before_validate_us": 453.887,
+    "draft_span_us": 428.927,
+    "head_us": [
+      176.576
+    ],
+    "absorb_us": 96.16,
+    "target_and_commit_us": 5829.63
+  },
+  {
+    "corr": 1000501,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34215847414,
+    "graph_us": 7195.165,
+    "before_validate_us": 895.36,
+    "draft_span_us": 868.576,
+    "head_us": [
+      176.832,
+      168.512
+    ],
+    "absorb_us": 94.304,
+    "target_and_commit_us": 6205.501
+  },
+  {
+    "corr": 1003519,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34223056339,
+    "graph_us": 6435.773,
+    "before_validate_us": 453.376,
+    "draft_span_us": 427.52,
+    "head_us": [
+      176.608
+    ],
+    "absorb_us": 95.456,
+    "target_and_commit_us": 5886.941
+  },
+  {
+    "corr": 1007176,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34229502896,
+    "graph_us": 6350.878,
+    "before_validate_us": 451.872,
+    "draft_span_us": 426.752,
+    "head_us": [
+      176.544
+    ],
+    "absorb_us": 97.568,
+    "target_and_commit_us": 5801.438
+  },
+  {
+    "corr": 1010380,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34235864686,
+    "graph_us": 6399.005,
+    "before_validate_us": 452.16,
+    "draft_span_us": 427.104,
+    "head_us": [
+      176.416
+    ],
+    "absorb_us": 96.704,
+    "target_and_commit_us": 5850.141
+  },
+  {
+    "corr": 1013468,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34242273995,
+    "graph_us": 6385.822,
+    "before_validate_us": 453.472,
+    "draft_span_us": 428.32,
+    "head_us": [
+      176.512
+    ],
+    "absorb_us": 97.984,
+    "target_and_commit_us": 5834.366
+  },
+  {
+    "corr": 1016625,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34248670857,
+    "graph_us": 6275.293,
+    "before_validate_us": 451.327,
+    "draft_span_us": 426.271,
+    "head_us": [
+      176.096
+    ],
+    "absorb_us": 95.552,
+    "target_and_commit_us": 5728.414
+  },
+  {
+    "corr": 1019686,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34254957158,
+    "graph_us": 7185.725,
+    "before_validate_us": 890.496,
+    "draft_span_us": 864.0,
+    "head_us": [
+      176.256,
+      168.672
+    ],
+    "absorb_us": 97.056,
+    "target_and_commit_us": 6198.173
+  },
+  {
+    "corr": 1022655,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34262158947,
+    "graph_us": 7233.085,
+    "before_validate_us": 889.152,
+    "draft_span_us": 862.272,
+    "head_us": [
+      176.512,
+      166.848
+    ],
+    "absorb_us": 97.088,
+    "target_and_commit_us": 6246.845
+  },
+  {
+    "corr": 1026211,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34269401664,
+    "graph_us": 7249.949,
+    "before_validate_us": 889.44,
+    "draft_span_us": 862.784,
+    "head_us": [
+      176.352,
+      167.36
+    ],
+    "absorb_us": 96.672,
+    "target_and_commit_us": 6263.837
+  },
+  {
+    "corr": 1029837,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34276664925,
+    "graph_us": 7276.445,
+    "before_validate_us": 892.736,
+    "draft_span_us": 865.728,
+    "head_us": [
+      176.384,
+      167.52
+    ],
+    "absorb_us": 96.384,
+    "target_and_commit_us": 6287.325
+  },
+  {
+    "corr": 1033446,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34283955962,
+    "graph_us": 7214.877,
+    "before_validate_us": 888.768,
+    "draft_span_us": 862.016,
+    "head_us": [
+      176.224,
+      166.848
+    ],
+    "absorb_us": 95.744,
+    "target_and_commit_us": 6230.365
+  },
+  {
+    "corr": 1037104,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34291180311,
+    "graph_us": 7196.701,
+    "before_validate_us": 890.016,
+    "draft_span_us": 863.136,
+    "head_us": [
+      176.224,
+      166.08
+    ],
+    "absorb_us": 97.088,
+    "target_and_commit_us": 6209.597
+  },
+  {
+    "corr": 1040736,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34298389268,
+    "graph_us": 7243.549,
+    "before_validate_us": 894.048,
+    "draft_span_us": 867.04,
+    "head_us": [
+      176.512,
+      167.68
+    ],
+    "absorb_us": 96.256,
+    "target_and_commit_us": 6253.245
+  },
+  {
+    "corr": 1044335,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34305644177,
+    "graph_us": 7227.261,
+    "before_validate_us": 888.704,
+    "draft_span_us": 861.6,
+    "head_us": [
+      176.416,
+      166.752
+    ],
+    "absorb_us": 96.928,
+    "target_and_commit_us": 6241.629
+  },
+  {
+    "corr": 1047980,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34312881742,
+    "graph_us": 7221.085,
+    "before_validate_us": 890.24,
+    "draft_span_us": 863.616,
+    "head_us": [
+      176.768,
+      166.496
+    ],
+    "absorb_us": 97.376,
+    "target_and_commit_us": 6233.469
+  },
+  {
+    "corr": 1051650,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34320114347,
+    "graph_us": 7206.589,
+    "before_validate_us": 889.6,
+    "draft_span_us": 862.912,
+    "head_us": [
+      176.48,
+      167.52
+    ],
+    "absorb_us": 96.384,
+    "target_and_commit_us": 6220.605
+  },
+  {
+    "corr": 1055325,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34327331432,
+    "graph_us": 7220.765,
+    "before_validate_us": 889.824,
+    "draft_span_us": 862.88,
+    "head_us": [
+      176.64,
+      167.424
+    ],
+    "absorb_us": 96.608,
+    "target_and_commit_us": 6234.333
+  },
+  {
+    "corr": 1058986,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34334561861,
+    "graph_us": 7253.117,
+    "before_validate_us": 892.192,
+    "draft_span_us": 865.632,
+    "head_us": [
+      176.352,
+      168.064
+    ],
+    "absorb_us": 97.664,
+    "target_and_commit_us": 6263.261
+  },
+  {
+    "corr": 1062596,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34341828354,
+    "graph_us": 7230.493,
+    "before_validate_us": 894.304,
+    "draft_span_us": 867.456,
+    "head_us": [
+      176.256,
+      166.4
+    ],
+    "absorb_us": 95.968,
+    "target_and_commit_us": 6240.221
+  },
+  {
+    "corr": 1066231,
+    "graph": 77,
+    "width": 4,
+    "kernels": 1606,
+    "start_ns": 34349072735,
+    "graph_us": 7911.389,
+    "before_validate_us": 1334.208,
+    "draft_span_us": 1306.784,
+    "head_us": [
+      176.256,
+      169.44,
+      167.68
+    ],
+    "absorb_us": 97.952,
+    "target_and_commit_us": 6479.229
+  },
+  {
+    "corr": 1069719,
+    "graph": 83,
+    "width": 3,
+    "kernels": 1514,
+    "start_ns": 34356996732,
+    "graph_us": 7253.981,
+    "before_validate_us": 908.832,
+    "draft_span_us": 881.696,
+    "head_us": [
+      176.224,
+      168.512
+    ],
+    "absorb_us": 95.104,
+    "target_and_commit_us": 6250.045
+  },
+  {
+    "corr": 1073757,
+    "graph": 77,
+    "width": 4,
+    "kernels": 1606,
+    "start_ns": 34364262073,
+    "graph_us": 7906.205,
+    "before_validate_us": 1330.592,
+    "draft_span_us": 1303.104,
+    "head_us": [
+      176.064,
+      167.584,
+      168.512
+    ],
+    "absorb_us": 98.432,
+    "target_and_commit_us": 6477.181
+  },
+  {
+    "corr": 1077272,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34372180310,
+    "graph_us": 6360.253,
+    "before_validate_us": 463.104,
+    "draft_span_us": 437.024,
+    "head_us": [
+      176.224
+    ],
+    "absorb_us": 97.728,
+    "target_and_commit_us": 5799.421
+  },
+  {
+    "corr": 1081387,
+    "graph": 86,
+    "width": 2,
+    "kernels": 1423,
+    "start_ns": 34378549875,
+    "graph_us": 6330.622,
+    "before_validate_us": 454.08,
+    "draft_span_us": 428.672,
+    "head_us": [
+      176.576
+    ],
+    "absorb_us": 94.752,
+    "target_and_commit_us": 5781.79
+  }
+]

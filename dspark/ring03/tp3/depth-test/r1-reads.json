@@ -1,0 +1,722 @@
+[
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 56.649889,
+    "warm_ms": {
+      "1": 0.171087,
+      "0": 0.0448
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.86723,
+    "warm_ms": {
+      "0": 0.041184,
+      "1": 0.070895
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.532527,
+    "warm_ms": {
+      "0": 0.040432,
+      "1": 0.069808
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 65.994087,
+    "warm_ms": {
+      "1": 0.164671,
+      "0": 0.042368
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 61.262484,
+    "warm_ms": {
+      "1": 0.196368,
+      "0": 0.041504
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.87227,
+    "warm_ms": {
+      "0": 0.043472,
+      "1": 0.07056
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.848477,
+    "warm_ms": {
+      "0": 0.040272,
+      "1": 0.070112
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 76.31537,
+    "warm_ms": {
+      "1": 0.185632,
+      "0": 0.041359
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 70.509531,
+    "warm_ms": {
+      "1": 0.356495,
+      "0": 0.060752
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.83523,
+    "warm_ms": {
+      "0": 0.158255,
+      "1": 0.072992
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.62883,
+    "warm_ms": {
+      "0": 0.040384,
+      "1": 0.069728
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 24.048349,
+    "warm_ms": {
+      "1": 0.072991,
+      "0": 0.039936
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 25.962728,
+    "warm_ms": {
+      "1": 0.091216,
+      "0": 0.040784
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.600126,
+    "warm_ms": {
+      "0": 0.045632,
+      "1": 0.070192
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.647694,
+    "warm_ms": {
+      "0": 0.041648,
+      "1": 0.0704
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 25.06145,
+    "warm_ms": {
+      "1": 0.154768,
+      "0": 0.041856
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 27.030212,
+    "warm_ms": {
+      "1": 0.096528,
+      "0": 0.04152
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.41371,
+    "warm_ms": {
+      "0": 0.041424,
+      "1": 0.070016
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.64435,
+    "warm_ms": {
+      "0": 0.042144,
+      "1": 0.070656
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 25.149609,
+    "warm_ms": {
+      "1": 0.158112,
+      "0": 0.04048
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 29.330205,
+    "warm_ms": {
+      "1": 0.140464,
+      "0": 0.040688
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.55387,
+    "warm_ms": {
+      "0": 0.040448,
+      "1": 0.069776
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.552718,
+    "warm_ms": {
+      "0": 0.040272,
+      "1": 0.070048
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 34.555263,
+    "warm_ms": {
+      "1": 0.176191,
+      "0": 0.045456
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 30.104316,
+    "warm_ms": {
+      "1": 0.133888,
+      "0": 0.040863
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.461775,
+    "warm_ms": {
+      "0": 0.041072,
+      "1": 0.070096
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.636094,
+    "warm_ms": {
+      "0": 0.042672,
+      "1": 0.070335
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 24.166637,
+    "warm_ms": {
+      "1": 0.076368,
+      "0": 0.039903
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 23.254047,
+    "warm_ms": {
+      "1": 0.074864,
+      "0": 0.039696
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.480143,
+    "warm_ms": {
+      "0": 0.049776,
+      "1": 0.070256
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.450431,
+    "warm_ms": {
+      "0": 0.040512,
+      "1": 0.069936
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 24.839899,
+    "warm_ms": {
+      "1": 0.071536,
+      "0": 0.039728
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 24.966442,
+    "warm_ms": {
+      "1": 0.175935,
+      "0": 0.040672
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.517742,
+    "warm_ms": {
+      "0": 0.04024,
+      "1": 0.069728
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.357071,
+    "warm_ms": {
+      "0": 0.042288,
+      "1": 0.069936
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 24.048172,
+    "warm_ms": {
+      "1": 0.071936,
+      "0": 0.03984
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 25.965687,
+    "warm_ms": {
+      "1": 0.137136,
+      "0": 0.040592
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.458175,
+    "warm_ms": {
+      "0": 0.04512,
+      "1": 0.069408
+    }
+  },
+  {
+    "rows": 4,
+    "hints": true,
+    "initial_ms": 0.45347,
+    "warm_ms": {
+      "0": 0.041168,
+      "1": 0.070224
+    }
+  },
+  {
+    "rows": 4,
+    "hints": false,
+    "initial_ms": 25.157802,
+    "warm_ms": {
+      "1": 0.118767,
+      "0": 0.041488
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 48.268121,
+    "warm_ms": {
+      "1": 0.178256,
+      "0": 0.084224
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.760589,
+    "warm_ms": {
+      "0": 0.081264,
+      "1": 0.140832
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.63851,
+    "warm_ms": {
+      "0": 0.080528,
+      "1": 0.140143
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 48.800247,
+    "warm_ms": {
+      "1": 0.155024,
+      "0": 0.082288
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 50.076404,
+    "warm_ms": {
+      "1": 0.178512,
+      "0": 0.081488
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.844158,
+    "warm_ms": {
+      "0": 0.081104,
+      "1": 0.140383
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.82539,
+    "warm_ms": {
+      "0": 0.080512,
+      "1": 0.138495
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 55.126102,
+    "warm_ms": {
+      "1": 0.257455,
+      "0": 0.086416
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 52.259694,
+    "warm_ms": {
+      "1": 0.252799,
+      "0": 0.080496
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.807214,
+    "warm_ms": {
+      "0": 0.081599,
+      "1": 0.140256
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.786942,
+    "warm_ms": {
+      "0": 0.081712,
+      "1": 0.139936
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 51.818607,
+    "warm_ms": {
+      "1": 0.172383,
+      "0": 0.082688
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 67.766466,
+    "warm_ms": {
+      "1": 0.389903,
+      "0": 0.081712
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 1.347357,
+    "warm_ms": {
+      "0": 0.329839,
+      "1": 0.145375
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.956381,
+    "warm_ms": {
+      "0": 0.081632,
+      "1": 0.140896
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 84.176596,
+    "warm_ms": {
+      "1": 0.395039,
+      "0": 0.081439
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 72.090934,
+    "warm_ms": {
+      "1": 0.343711,
+      "0": 0.08056
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 1.083053,
+    "warm_ms": {
+      "0": 0.279279,
+      "1": 0.1504
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.939982,
+    "warm_ms": {
+      "0": 0.081456,
+      "1": 0.139663
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 63.118831,
+    "warm_ms": {
+      "1": 0.264207,
+      "0": 0.080864
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 89.132838,
+    "warm_ms": {
+      "1": 0.366335,
+      "0": 0.09
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.884397,
+    "warm_ms": {
+      "0": 0.09264,
+      "1": 0.141616
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.967133,
+    "warm_ms": {
+      "0": 0.264239,
+      "1": 0.144048
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 82.709529,
+    "warm_ms": {
+      "1": 0.369919,
+      "0": 0.081567
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 80.2348,
+    "warm_ms": {
+      "1": 0.327808,
+      "0": 0.082879
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.835598,
+    "warm_ms": {
+      "0": 0.083504,
+      "1": 0.140559
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.878206,
+    "warm_ms": {
+      "0": 0.081456,
+      "1": 0.139712
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 78.606292,
+    "warm_ms": {
+      "1": 0.294352,
+      "0": 0.085503
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 78.326901,
+    "warm_ms": {
+      "1": 0.377823,
+      "0": 0.08168
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.795934,
+    "warm_ms": {
+      "0": 0.082512,
+      "1": 0.143471
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 1.154045,
+    "warm_ms": {
+      "0": 0.083312,
+      "1": 0.139839
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 85.919392,
+    "warm_ms": {
+      "1": 0.347199,
+      "0": 0.081327
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 80.868638,
+    "warm_ms": {
+      "1": 0.390815,
+      "0": 0.081951
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.821054,
+    "warm_ms": {
+      "0": 0.087488,
+      "1": 0.142143
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.757998,
+    "warm_ms": {
+      "0": 0.090432,
+      "1": 0.146591
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 89.30295,
+    "warm_ms": {
+      "1": 0.397439,
+      "0": 0.081424
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 74.203809,
+    "warm_ms": {
+      "1": 0.337663,
+      "0": 0.081535
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 0.81331,
+    "warm_ms": {
+      "0": 0.083472,
+      "1": 0.140351
+    }
+  },
+  {
+    "rows": 8,
+    "hints": true,
+    "initial_ms": 1.008189,
+    "warm_ms": {
+      "0": 0.081616,
+      "1": 0.140032
+    }
+  },
+  {
+    "rows": 8,
+    "hints": false,
+    "initial_ms": 75.767404,
+    "warm_ms": {
+      "1": 0.352943,
+      "0": 0.081904
+    }
+  }
+]

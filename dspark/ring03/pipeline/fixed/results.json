@@ -1,0 +1,59 @@
+{
+  "unique_outputs": 1,
+  "local": {
+    "requests": 4,
+    "decode_tps": 149.15624010287513,
+    "min_tps": 146.1005955813523,
+    "max_tps": 151.21263770693318,
+    "wall_tps": 137.27738766763096,
+    "rounds": 256.0,
+    "accepted": 1279.0,
+    "acceptance": 0.99921875,
+    "decode_updates": 0,
+    "reused": 0,
+    "reply_ms": null,
+    "send_only_ms": null
+  },
+  "remote": {
+    "requests": 4,
+    "decode_tps": 141.42894562150656,
+    "min_tps": 140.67210524022772,
+    "max_tps": 143.02866746379672,
+    "wall_tps": 130.366970660361,
+    "rounds": 256.0,
+    "accepted": 1278.0,
+    "acceptance": 0.9984375,
+    "decode_updates": 260,
+    "reused": 0,
+    "reply_ms": 2.5380085,
+    "send_only_ms": null
+  },
+  "fast": {
+    "requests": 4,
+    "decode_tps": 140.47572978851449,
+    "min_tps": 136.8786251991443,
+    "max_tps": 142.95690208208518,
+    "wall_tps": 130.03961894145934,
+    "rounds": 256.0,
+    "accepted": 1278.0,
+    "acceptance": 0.9984375,
+    "decode_updates": 260,
+    "reused": 0,
+    "reply_ms": 2.5507365,
+    "send_only_ms": null
+  },
+  "ahead": {
+    "requests": 4,
+    "decode_tps": 116.70871822928596,
+    "min_tps": 113.85769598397071,
+    "max_tps": 119.78499873461307,
+    "wall_tps": 109.34212931327946,
+    "rounds": 317.0,
+    "accepted": 1227.0,
+    "acceptance": 0.7741324921135647,
+    "decode_updates": 321,
+    "reused": 84,
+    "reply_ms": 2.6066,
+    "send_only_ms": 0.034504
+  }
+}

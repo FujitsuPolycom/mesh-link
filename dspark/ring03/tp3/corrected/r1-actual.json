@@ -1,0 +1,550 @@
+{
+  "prompt": "The first ten powers of two, beginning with 1, are 1, 2, 4,",
+  "prompt_ids": [
+    671,
+    1257,
+    5147,
+    14589,
+    294,
+    1234,
+    14,
+    7407,
+    418,
+    223,
+    19,
+    14,
+    477,
+    223,
+    19,
+    14,
+    223,
+    20,
+    14,
+    223,
+    22,
+    14
+  ],
+  "runs": {
+    "remote": {
+      "first": 223,
+      "ids": [
+        223,
+        26,
+        14,
+        223,
+        926,
+        14,
+        223,
+        2111,
+        14,
+        223,
+        2892,
+        14,
+        223,
+        7833,
+        14,
+        223,
+        9636,
+        14,
+        223,
+        16006,
+        16,
+        1,
+        3,
+        342,
+        1309,
+        304,
+        1783,
+        270,
+        2595,
+        294,
+        270,
+        1257
+      ],
+      "steps": [
+        {
+          "position": 22,
+          "anchor": 223,
+          "offered": [
+            26,
+            14,
+            223,
+            926,
+            14,
+            223,
+            2111
+          ],
+          "accepted": 7,
+          "emitted": [
+            26,
+            14,
+            223,
+            926,
+            14,
+            223,
+            2111,
+            14
+          ]
+        },
+        {
+          "position": 30,
+          "anchor": 14,
+          "offered": [
+            223,
+            2892,
+            14,
+            223,
+            7833,
+            14,
+            223
+          ],
+          "accepted": 7,
+          "emitted": [
+            223,
+            2892,
+            14,
+            223,
+            7833,
+            14,
+            223,
+            9636
+          ]
+        },
+        {
+          "position": 38,
+          "anchor": 9636,
+          "offered": [
+            14,
+            223,
+            16006,
+            16,
+            455,
+            223,
+            19
+          ],
+          "accepted": 4,
+          "emitted": [
+            14,
+            223,
+            16006,
+            16,
+            1
+          ]
+        },
+        {
+          "position": 43,
+          "anchor": 1,
+          "offered": [
+            10257,
+            36315,
+            303,
+            2788,
+            2635,
+            1613,
+            455
+          ],
+          "accepted": 0,
+          "emitted": [
+            3
+          ]
+        },
+        {
+          "position": 44,
+          "anchor": 3,
+          "offered": [
+            37157,
+            14,
+            270,
+            1257,
+            223,
+            19,
+            16
+          ],
+          "accepted": 0,
+          "emitted": [
+            342
+          ]
+        },
+        {
+          "position": 45,
+          "anchor": 342,
+          "offered": [
+            5922,
+            9352,
+            270,
+            2595,
+            294,
+            270,
+            2894
+          ],
+          "accepted": 0,
+          "emitted": [
+            1309
+          ]
+        },
+        {
+          "position": 46,
+          "anchor": 1309,
+          "offered": [
+            304,
+            1783,
+            270,
+            2894,
+            304,
+            1783,
+            270
+          ],
+          "accepted": 3,
+          "emitted": [
+            304,
+            1783,
+            270,
+            2595
+          ]
+        },
+        {
+          "position": 50,
+          "anchor": 2595,
+          "offered": [
+            294,
+            270,
+            1257,
+            223,
+            553,
+            14589,
+            294
+          ],
+          "accepted": 3,
+          "emitted": [
+            294,
+            270,
+            1257,
+            5147
+          ]
+        }
+      ],
+      "text": " 8, 16, 32, 64, 128, 256, 512.! I need to find the sum of the first",
+      "seconds": 2.359987087082118
+    },
+    "target": {
+      "first": 223,
+      "ids": [
+        223,
+        26,
+        14,
+        223,
+        926,
+        14,
+        223,
+        2111,
+        14,
+        223,
+        2892,
+        14,
+        223,
+        7833,
+        14,
+        223,
+        9636,
+        14,
+        223,
+        16006,
+        16,
+        1,
+        3,
+        342,
+        1309,
+        304,
+        1783,
+        270,
+        2595,
+        294,
+        270,
+        1257
+      ],
+      "steps": [
+        {
+          "position": 22,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            26
+          ]
+        },
+        {
+          "position": 23,
+          "anchor": 26,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 24,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 25,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            926
+          ]
+        },
+        {
+          "position": 26,
+          "anchor": 926,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 27,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 28,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            2111
+          ]
+        },
+        {
+          "position": 29,
+          "anchor": 2111,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 30,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 31,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            2892
+          ]
+        },
+        {
+          "position": 32,
+          "anchor": 2892,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 33,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 34,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            7833
+          ]
+        },
+        {
+          "position": 35,
+          "anchor": 7833,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 36,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 37,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            9636
+          ]
+        },
+        {
+          "position": 38,
+          "anchor": 9636,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            14
+          ]
+        },
+        {
+          "position": 39,
+          "anchor": 14,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            223
+          ]
+        },
+        {
+          "position": 40,
+          "anchor": 223,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            16006
+          ]
+        },
+        {
+          "position": 41,
+          "anchor": 16006,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            16
+          ]
+        },
+        {
+          "position": 42,
+          "anchor": 16,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            1
+          ]
+        },
+        {
+          "position": 43,
+          "anchor": 1,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            3
+          ]
+        },
+        {
+          "position": 44,
+          "anchor": 3,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            342
+          ]
+        },
+        {
+          "position": 45,
+          "anchor": 342,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            1309
+          ]
+        },
+        {
+          "position": 46,
+          "anchor": 1309,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            304
+          ]
+        },
+        {
+          "position": 47,
+          "anchor": 304,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            1783
+          ]
+        },
+        {
+          "position": 48,
+          "anchor": 1783,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            270
+          ]
+        },
+        {
+          "position": 49,
+          "anchor": 270,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            2595
+          ]
+        },
+        {
+          "position": 50,
+          "anchor": 2595,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            294
+          ]
+        },
+        {
+          "position": 51,
+          "anchor": 294,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            270
+          ]
+        },
+        {
+          "position": 52,
+          "anchor": 270,
+          "offered": [],
+          "accepted": 0,
+          "emitted": [
+            1257
+          ]
+        }
+      ],
+      "text": " 8, 16, 32, 64, 128, 256, 512.! I need to find the sum of the first",
+      "seconds": 5.352876594988629
+    }
+  }
+}

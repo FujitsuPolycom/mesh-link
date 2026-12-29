@@ -1,0 +1,22 @@
+{
+  "deadline": 1797680700,
+  "archive": "/var/tmp/models/mesh-qwen4.oiaug4waMR",
+  "hosts": {
+    "rtx5090-host": [
+      "/var/tmp/nvme/dspark-test.mvh9DGxl9w",
+      "/var/tmp/nvme/dspark-test.mvh9DGxl9w/night.46Mt3o0RXU"
+    ],
+    "spark-0": [
+      "/var/tmp/dspark3.bp3GlqHZjR",
+      "/var/tmp/dspark3.bp3GlqHZjR/night.q8P4JBYLZ6"
+    ],
+    "spark-1": [
+      "/var/tmp/dspark3.mWqKwduyTQ",
+      "/var/tmp/dspark3.mWqKwduyTQ/night.UVXgsbcXvi"
+    ],
+    "spark-2": [
+      "/var/tmp/dspark3.vGVqyWALiz",
+      "/var/tmp/dspark3.vGVqyWALiz/night.SlC3JwEihh"
+    ]
+  }
+}

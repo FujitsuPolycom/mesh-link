@@ -1,0 +1,514 @@
+{
+  "preparation": {
+    "version": 1,
+    "recipe": "qwen4_35b",
+    "source_identity": "9c36db5e311970a6ada70b8c4ebe4bb83868289384ee674a6cc929ac6527fa2c",
+    "checkpoint_repository": "/data/models/Qwen4-35B-A3B-W4A16-test",
+    "checkpoint_revision": "",
+    "local_checkpoint": true,
+    "reproduction_args": [
+      "ignition",
+      "export",
+      "Qwen4-35B-A3B-W4A16-test",
+      "--gpus",
+      "0",
+      "--max-concurrency",
+      "4",
+      "--prefill-chunk-size",
+      "2048",
+      "--speculative-method",
+      "mtp",
+      "--mtp-draft-tokens",
+      "5",
+      "--speculative-token-capacity",
+      "128",
+      "--image-concurrency",
+      "4",
+      "--autotune-effort",
+      "off"
+    ],
+    "parameters": [
+      {
+        "key": "autotune_effort",
+        "scope": "deployment",
+        "value": "off"
+      },
+      {
+        "key": "compiled_forwards",
+        "scope": "deployment",
+        "value": true
+      },
+      {
+        "key": "force_moe_decode_a16",
+        "scope": "deployment",
+        "value": false
+      },
+      {
+        "key": "image_concurrency",
+        "scope": "deployment",
+        "value": 4
+      },
+      {
+        "key": "lock_gpu_clocks",
+        "scope": "deployment",
+        "value": false
+      },
+      {
+        "key": "max_concurrency",
+        "scope": "deployment",
+        "value": 4
+      },
+      {
+        "key": "mixed_prefill",
+        "scope": "deployment",
+        "value": false
+      },
+      {
+        "key": "native_dense_activations",
+        "scope": "deployment",
+        "value": false
+      },
+      {
+        "key": "offload_predictor",
+        "scope": "deployment",
+        "value": "none"
+      },
+      {
+        "key": "online_mxfp8",
+        "scope": "target_weight",
+        "value": false
+      },
+      {
+        "key": "online_mxfp8_scope",
+        "scope": "target_weight",
+        "value": "all"
+      },
+      {
+        "key": "prefill_chunk",
+        "scope": "deployment",
+        "value": 2048
+      },
+      {
+        "key": "prompt_logprobs",
+        "scope": "deployment",
+        "value": false
+      },
+      {
+        "key": "reserve_bytes",
+        "scope": "deployment",
+        "value": 0
+      },
+      {
+        "key": "roce_chain",
+        "scope": "deployment",
+        "value": false
+      },
+      {
+        "key": "roce_ring",
+        "scope": "deployment",
+        "value": false
+      },
+      {
+        "key": "shard_hyperconnections",
+        "scope": "deployment",
+        "value": false
+      },
+      {
+        "key": "speculation.adaptive",
+        "scope": "deployment",
+        "value": true
+      },
+      {
+        "key": "speculation.draft_prefix_selection",
+        "scope": "deployment",
+        "value": "cpu"
+      },
+      {
+        "key": "speculation.draft_tokens",
+        "scope": "deployment",
+        "value": 5
+      },
+      {
+        "key": "speculation.has_draft",
+        "scope": "draft_weight",
+        "value": true
+      },
+      {
+        "key": "speculation.method",
+        "scope": "draft_weight",
+        "value": "mtp"
+      },
+      {
+        "key": "speculation.mtp_only",
+        "scope": "deployment",
+        "value": false
+      },
+      {
+        "key": "speculation.packed_verification",
+        "scope": "deployment",
+        "value": false
+      },
+      {
+        "key": "speculation.token_capacity",
+        "scope": "deployment",
+        "value": 128
+      },
+      {
+        "key": "stream_overlap",
+        "scope": "deployment",
+        "value": true
+      },
+      {
+        "key": "tensor_parallel",
+        "scope": "deployment",
+        "value": 1
+      },
+      {
+        "key": "tiered_moe_offload",
+        "scope": "target_weight",
+        "value": false
+      }
+    ]
+  },
+  "rebuild": null,
+  "model": {
+    "model_id": "Qwen4-35B-A3B-W4A16-test",
+    "identity": "2cd45ab4e6683d5bd38f1bb090021bc24658a4a00433bab3faca9cd83897399b",
+    "served_names": [
+      "Qwen4-35B-A3B"
+    ],
+    "vocabulary": 248320,
+    "input_vocabulary": 248320,
+    "max_sequence_tokens": 1048576,
+    "prefill_chunk_size": 2048,
+    "max_active": 4,
+    "max_new_tokens": null,
+    "decode_weight_bytes": null,
+    "reserve_bytes": 0,
+    "queue_capacity": 16,
+    "frontend_workers": 4,
+    "max_body_bytes": 167772160,
+    "context_hint": "context is limited by the checkpoint and available cache capacity",
+    "capacity_hint": "--max-concurrency sets the request limit; a lower [memory] reserve leaves more KV pages"
+  },
+  "cache": {
+    "page_tokens": 64,
+    "pages": 40,
+    "state_rows": 36,
+    "snapshots": 32,
+    "history_kinds": [
+      "CONTINUATION_STATE",
+      "PAGED_KEY_VALUE"
+    ],
+    "kv_page_bytes": 765952,
+    "state_row_bytes": 69005312,
+    "max_pages": 133218
+  },
+  "speculation": {
+    "widths": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6
+    ],
+    "fixed_width": null,
+    "token_capacity": 128
+  },
+  "sampling_defaults": {
+    "seed": 0,
+    "temperature": 1.0,
+    "top_k": 20,
+    "top_p": 0.949999988079071,
+    "min_p": 0.0,
+    "repetition_penalty": 1.0,
+    "presence_penalty": 0.0,
+    "frequency_penalty": 0.0,
+    "ranges": {
+      "temperature": {
+        "min": 0.699999988079071,
+        "max": 1.0
+      },
+      "top_k": null,
+      "top_p": {
+        "min": 0.800000011920929,
+        "max": 0.949999988079071
+      },
+      "min_p": null,
+      "repetition_penalty": null,
+      "presence_penalty": {
+        "min": 0.0,
+        "max": 2.0
+      },
+      "frequency_penalty": null
+    }
+  },
+  "ranks": [
+    {
+      "rank": 0,
+      "architecture": [
+        12,
+        0
+      ],
+      "device_bytes": 24779948032,
+      "mapped_host_bytes": 532480,
+      "peer_bytes": 0,
+      "allocations": 58,
+      "persistent_workers": [],
+      "modules": 3033,
+      "functions": 3057,
+      "graphs": 71,
+      "events": 1,
+      "abi_version": 6,
+      "max_active": 4,
+      "external_extents": [],
+      "roce": null,
+      "rebuild_weights": {
+        "version": 1,
+        "tensors": 2168,
+        "unavailable": 401
+      },
+      "device_pools": [],
+      "async_transfers": [],
+      "tuning_graphs": []
+    }
+  ],
+  "external_repositories": [],
+  "core": {
+    "signatures_verified": true,
+    "format": "payload",
+    "format_version": 2,
+    "core_id": "e721fed7a7066cd7d0fe5cce91c7c6d9cc871816b68eb9920f54a1b2039c21c2",
+    "envelope_sha256": "0205ded126509c606a882e699ef8f0809d53d6fce007622aa5f10f960aa8e39a",
+    "bytes": 14854135,
+    "companions": [
+      {
+        "name": "deployments/gb202-tp1/rank-0/graphs.safetensors",
+        "bytes": 1273779
+      },
+      {
+        "name": "deployments/gb202-tp1/rank-0/initial-state-globals.safetensors",
+        "bytes": 539903
+      },
+      {
+        "name": "deployments/gb202-tp1/rank-0/initial-state.safetensors",
+        "bytes": 282593380
+      },
+      {
+        "name": "deployments/gb202-tp1/rank-0/kernels.safetensors",
+        "bytes": 18448687
+      },
+      {
+        "name": "weights/engram-0-scales.safetensors",
+        "bytes": 1280032768
+      },
+      {
+        "name": "weights/engram-0-weights.safetensors",
+        "bytes": 10240233472
+      },
+      {
+        "name": "weights/layer-000.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-001.safetensors",
+        "bytes": 552246656
+      },
+      {
+        "name": "weights/layer-002.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-003.safetensors",
+        "bytes": 504689152
+      },
+      {
+        "name": "weights/layer-004.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-005.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-006.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-007.safetensors",
+        "bytes": 504689152
+      },
+      {
+        "name": "weights/layer-008.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-009.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-010.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-011.safetensors",
+        "bytes": 504689152
+      },
+      {
+        "name": "weights/layer-012.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-013.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-014.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-015.safetensors",
+        "bytes": 504689152
+      },
+      {
+        "name": "weights/layer-016.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-017.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-018.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-019.safetensors",
+        "bytes": 504689152
+      },
+      {
+        "name": "weights/layer-020.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-021.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-022.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-023.safetensors",
+        "bytes": 504689152
+      },
+      {
+        "name": "weights/layer-024.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-025.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-026.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-027.safetensors",
+        "bytes": 504689152
+      },
+      {
+        "name": "weights/layer-028.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-029.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-030.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-031.safetensors",
+        "bytes": 504689152
+      },
+      {
+        "name": "weights/layer-032.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-033.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-034.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-035.safetensors",
+        "bytes": 504689152
+      },
+      {
+        "name": "weights/layer-036.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-037.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-038.safetensors",
+        "bytes": 510188928
+      },
+      {
+        "name": "weights/layer-039.safetensors",
+        "bytes": 504689152
+      },
+      {
+        "name": "weights/misc.safetensors",
+        "bytes": 3219072196
+      }
+    ],
+    "external_repositories": [],
+    "ranks": 1,
+    "tensor_parallel": 1,
+    "cluster": null,
+    "publisher": {
+      "name": "Local Inference Lab, Inc.",
+      "namespace": "local-inference-lab",
+      "fingerprint": "937c0143f6856d3ee8ad164f62e3d804bd825d7a8750d0accb9a5849f703a8c1",
+      "development": false
+    },
+    "official_source": "https://huggingface.co/local-inference-lab/Qwen4-35B-A3B-FLARE",
+    "license": null,
+    "path": "/var/tmp/nvme/mesh-qwen4-cli/core/model.safetensors"
+  },
+  "model_identity": "Qwen4-35B-A3B-W4A16-test",
+  "hardware_identity": "gb202",
+  "deployments": [
+    {
+      "id": "gb202-tp1",
+      "tensor_parallel": 1,
+      "architecture": [
+        12,
+        0
+      ],
+      "ranks": [
+        0
+      ],
+      "selected": true
+    }
+  ],
+  "payloads": {
+    "count": 49,
+    "bytes": 35449935393,
+    "assets": [
+      "tokenizer",
+      "chat_template"
+    ]
+  },
+  "engram_tables": 1
+}

@@ -1,0 +1,51 @@
+{
+  "ttft_ms": 235.89471285231411,
+  "seconds": 0.4707688798662275,
+  "first_batch": 1,
+  "decode_tps": 97.95668524190508,
+  "end_to_end_tps": 50.98043015676775,
+  "usage": {
+    "prompt_tokens": 22,
+    "total_tokens": 46,
+    "completion_tokens": 24,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "ids": [
+    223,
+    26,
+    14,
+    223,
+    926,
+    14,
+    223,
+    2111,
+    14,
+    223,
+    2892,
+    14,
+    223,
+    7833,
+    14,
+    223,
+    9636,
+    14,
+    305,
+    223,
+    16006,
+    16,
+    1999,
+    344
+  ],
+  "text": " 8, 16, 32, 64, 128, 256, and 512. What is",
+  "metrics": {
+    "vllm:spec_decode_num_drafts_total": 5.0,
+    "vllm:spec_decode_num_draft_tokens_total": 35.0,
+    "vllm:spec_decode_num_accepted_tokens_total": 23.0,
+    "vllm:spec_decode_num_accepted_tokens_per_pos_total": 23.0,
+    "vllm:spec_decode_num_draft_tokens_per_pos_total": 35.0
+  },
+  "mode": "direct",
+  "topic": "smoke"
+}

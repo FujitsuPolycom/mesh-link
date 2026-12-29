@@ -1,0 +1,140 @@
+{
+  "decode_tokens": 637,
+  "totals": {
+    "offered": {
+      "rounds": 188,
+      "observed_starts": 188,
+      "better_starts": 0,
+      "extra_at_fixed_starts": 0,
+      "no_root": 37
+    },
+    "untrimmed": {
+      "rounds": 183,
+      "observed_starts": 188,
+      "better_starts": 12,
+      "extra_at_fixed_starts": 17,
+      "no_root": 33
+    },
+    "plus_second_guess": {
+      "rounds": 178,
+      "observed_starts": 200,
+      "better_starts": 36,
+      "extra_at_fixed_starts": 41,
+      "no_root": 33
+    },
+    "all_recorded_eight_row": {
+      "rounds": 167,
+      "observed_starts": 385,
+      "better_starts": 44,
+      "extra_at_fixed_starts": 57,
+      "no_root": 27
+    }
+  },
+  "topics": [
+    {
+      "topic": "prose",
+      "decode": 191,
+      "actual": 99,
+      "oracle": {
+        "offered": {
+          "rounds": 99,
+          "observed_starts": 99,
+          "better_starts": 0,
+          "extra_at_fixed_starts": 0,
+          "no_root": 31
+        },
+        "untrimmed": {
+          "rounds": 96,
+          "observed_starts": 99,
+          "better_starts": 6,
+          "extra_at_fixed_starts": 8,
+          "no_root": 29
+        },
+        "plus_second_guess": {
+          "rounds": 91,
+          "observed_starts": 109,
+          "better_starts": 20,
+          "extra_at_fixed_starts": 22,
+          "no_root": 29
+        },
+        "all_recorded_eight_row": {
+          "rounds": 85,
+          "observed_starts": 157,
+          "better_starts": 26,
+          "extra_at_fixed_starts": 31,
+          "no_root": 24
+        }
+      }
+    },
+    {
+      "topic": "code",
+      "decode": 191,
+      "actual": 34,
+      "oracle": {
+        "offered": {
+          "rounds": 34,
+          "observed_starts": 34,
+          "better_starts": 0,
+          "extra_at_fixed_starts": 0,
+          "no_root": 3
+        },
+        "untrimmed": {
+          "rounds": 34,
+          "observed_starts": 34,
+          "better_starts": 2,
+          "extra_at_fixed_starts": 3,
+          "no_root": 2
+        },
+        "plus_second_guess": {
+          "rounds": 34,
+          "observed_starts": 34,
+          "better_starts": 6,
+          "extra_at_fixed_starts": 7,
+          "no_root": 2
+        },
+        "all_recorded_eight_row": {
+          "rounds": 32,
+          "observed_starts": 86,
+          "better_starts": 7,
+          "extra_at_fixed_starts": 10,
+          "no_root": 1
+        }
+      }
+    },
+    {
+      "topic": "report",
+      "decode": 255,
+      "actual": 55,
+      "oracle": {
+        "offered": {
+          "rounds": 55,
+          "observed_starts": 55,
+          "better_starts": 0,
+          "extra_at_fixed_starts": 0,
+          "no_root": 3
+        },
+        "untrimmed": {
+          "rounds": 53,
+          "observed_starts": 55,
+          "better_starts": 4,
+          "extra_at_fixed_starts": 6,
+          "no_root": 2
+        },
+        "plus_second_guess": {
+          "rounds": 53,
+          "observed_starts": 57,
+          "better_starts": 10,
+          "extra_at_fixed_starts": 12,
+          "no_root": 2
+        },
+        "all_recorded_eight_row": {
+          "rounds": 50,
+          "observed_starts": 142,
+          "better_starts": 11,
+          "extra_at_fixed_starts": 16,
+          "no_root": 2
+        }
+      }
+    }
+  ]
+}

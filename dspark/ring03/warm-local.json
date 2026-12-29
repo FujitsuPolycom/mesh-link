@@ -1,0 +1,59 @@
+{
+  "ttft_ms": 242.03599896281958,
+  "seconds": 0.48878295603208244,
+  "first_batch": 1,
+  "decode_tps": 125.77054485688507,
+  "end_to_end_tps": 65.46873127445876,
+  "usage": {
+    "prompt_tokens": 22,
+    "total_tokens": 54,
+    "completion_tokens": 32,
+    "prompt_tokens_details": {
+      "cached_tokens": 0
+    }
+  },
+  "ids": [
+    223,
+    26,
+    14,
+    223,
+    926,
+    14,
+    223,
+    2111,
+    14,
+    223,
+    2892,
+    14,
+    223,
+    7833,
+    14,
+    223,
+    9636,
+    14,
+    223,
+    16006,
+    16,
+    455,
+    2595,
+    294,
+    270,
+    1257,
+    5147,
+    14589,
+    294,
+    1234,
+    344,
+    223
+  ],
+  "text": " 8, 16, 32, 64, 128, 256, 512. The sum of the first ten powers of two is ",
+  "metrics": {
+    "vllm:spec_decode_num_drafts_total": 6.0,
+    "vllm:spec_decode_num_draft_tokens_total": 30.0,
+    "vllm:spec_decode_num_accepted_tokens_total": 26.0,
+    "vllm:spec_decode_num_accepted_tokens_per_pos_total": 26.0,
+    "vllm:spec_decode_num_draft_tokens_per_pos_total": 30.0
+  },
+  "mode": "local",
+  "topic": "smoke"
+}

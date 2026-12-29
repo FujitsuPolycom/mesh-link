@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qwen4 · Local chat</title>
+<style>
+:root{color-scheme:light;--paper:#f7f7f2;--ink:#192925;--sub:#536861;--line:#d9e0d9;--tint:#e6eee6;--card:#fff;--accent:#17594b;--on:#fff;--orange:#e86a37}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--paper:#131b19;--ink:#edf3ec;--sub:#a5b9af;--line:#344440;--tint:#253831;--card:#1a2623;--accent:#9bdabc;--on:#102c24;--orange:#ff976a}}
+*{box-sizing:border-box}body{margin:0;font:15px/1.55 system-ui,sans-serif;background:var(--paper);color:var(--ink)}
+header,footer,.line,.tools,.brand{display:flex;align-items:center;gap:12px}header{position:sticky;top:0;z-index:1;padding:16px clamp(16px,4vw,60px);justify-content:space-between;background:var(--paper);border-bottom:1px solid var(--line)}
+.brand{font-weight:650;font-size:16px;letter-spacing:-.4px}.logo{width:27px;height:29px;fill:var(--orange)}small,.sub,footer{font-size:12px;color:var(--sub)}.dot{display:inline-block;background:var(--orange);width:7px;height:7px;border-radius:50%;margin-right:6px}.dot.ready{background:#36a16d}
+button,select,textarea{font:inherit;color:inherit}button,select{cursor:pointer;border:1px solid var(--line);border-radius:10px;padding:7px 12px;background:var(--card);font-weight:550;font-size:13px}button:hover{border-color:var(--accent)}button:disabled{opacity:.55;cursor:default}
+main,.dock{width:min(820px,100%);padding-inline:20px;margin:auto}main{padding-block:25px 18px}
+#empty{margin:clamp(38px,12vh,150px) auto 40px}h1{margin:10px 0;font:normal clamp(36px,6vw,54px)/1.1 Georgia,serif;letter-spacing:-1.6px}.eyebrow{font-size:11px;letter-spacing:2px;font-weight:650;color:var(--sub)}.ideas{margin-top:28px;display:flex;gap:8px;flex-wrap:wrap}.ideas button{padding:9px 14px;font-weight:450}
+#thread{display:flex;flex-direction:column;gap:24px}.message{overflow-wrap:anywhere}.body{white-space:pre-wrap;font-size:16px;line-height:1.65}.user{align-self:flex-end;max-width:90%;background:var(--tint);padding:13px 19px;border-radius:18px 18px 3px 18px}.assistant{width:100%}.assistant strong{font-size:13px;letter-spacing:.1px}.assistant .line{margin-bottom:6px}.copy{margin-left:auto;border:none;background:none;color:var(--sub);padding:4px;font-size:12px}.detail{margin-top:10px;color:var(--sub);font:12px/1.6 ui-monospace,monospace}
+.dock{position:sticky;bottom:0;padding-top:12px;background:var(--paper)}form{border-radius:19px;border:1px solid var(--line);background:var(--card);padding:13px 15px;box-shadow:0 4px 18px #0b332709}form:focus-within{border-color:var(--accent)}textarea{resize:none;background:none;display:block;padding:4px;width:100%;border:none;outline:0;max-height:200px;min-height:65px}.tools{justify-content:space-between;flex-wrap:wrap}select{padding:6px;font-size:12px}#go{background:var(--accent);color:var(--on);border:none;padding:9px 21px;border-radius:12px}footer{padding:10px 2px 15px;justify-content:space-between;flex-wrap:wrap;gap:3px}#err{color:var(--orange);padding-bottom:6px;font-size:13px}
+@media(max-width:560px){.desktop{display:none}header{gap:6px}.brand{gap:7px}main,.dock{padding-inline:12px}.tools{gap:5px}.line{gap:7px}#go{padding-inline:14px}}
+.body pre{padding:14px 16px;overflow:auto;white-space:pre;background:var(--card);border:1px solid var(--line);border-radius:12px;font:13px/1.6 ui-monospace,Consolas,monospace;margin:.7em 0}
+.body code{font: .9em ui-monospace,Consolas,monospace;background:var(--tint);padding:.08em .26em;border-radius:4px}.body .title{font-weight:650;font-size:1.1em}
+</style></head><body>
+<header><div class="brand"><svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><path d="M10 2h8L8 19H0zm12 0h8L14 30H6zm3 14h7l-8 14h-7z"/></svg>Qwen4 <span class="sub desktop">35B-A3B</span></div><div class="line"><small><span class="dot" id="dot"></span><span id="status">Connecting</span></small><button id="clear">New chat</button></div></header>
+<main><div id="empty"><div class="eyebrow">RTX5090_HOST &nbsp; / &nbsp; RTX 5090</div><h1>What are we working on?</h1><div class="sub">Hyperflare · W4A16 · 5-token MTP · 65K context</div>
+<div class="ideas"><button>Explain a concept</button><button>Review some code</button><button>Plan an experiment</button></div></div>
+<div id="thread" aria-live="polite"></div></main>
+<div class="dock"><div id="err" role="alert"></div><form><textarea id="input" placeholder="Message Qwen4" aria-label="Message Qwen4" autofocus rows="2"></textarea>
+<div class="tools"><div class="line"><label class="sub" for="think">Thinking</label><select id="think"><option value="off">Off</option><option value="high">High</option></select>
+<label class="sub desktop" for="limit">Reply limit</label><select id="limit" aria-label="Reply limit"><option value="512">512 tokens</option><option value="2048" selected>2K tokens</option><option value="8192">8K tokens</option></select></div>
+<button id="go" type="submit">Send ↑</button></div></form><footer><span>History stays in this tab until cleared or reloaded.</span><span class="desktop">Shift + Enter for a new line</span></footer></div>
+<script>
+const $=id=>document.getElementById(id),input=$('input'),thread=$('thread'),model='qwen4-35b-a3b';
+let historyRows=[],active=null;
+function make(tag,cls,text){const n=document.createElement(tag);n.className=cls;n.textContent=text;return n}
+function formatReply(node,source){
+ const re=/^```[^\n]*\n([\s\S]*?)^```[ \t]*$|\*\*([^\n]+?)\*\*|`([^`\n]+)`|^#{1,5} (.+)$/gm;
+ const content=document.createDocumentFragment();let end=0;
+ for(const hit of source.matchAll(re)){
+  content.append(source.slice(end,hit.index));
+  if(hit[1]!==undefined)content.append(make('pre','',hit[1].trimEnd()));
+  else if(hit[2])content.append(make('b','',hit[2]));
+  else if(hit[3])content.append(make('code','',hit[3]));
+  else content.append(make('span','title',hit[4]));
+  end=hit.index+hit[0].length;
+ }
+ content.append(source.slice(end));node.replaceChildren(content);
+}
+function bottom(){window.scrollTo(0,document.body.scrollHeight)}
+function resize(){input.style.height='auto';input.style.height=Math.min(200,input.scrollHeight)+'px'}
+input.oninput=resize;
+document.querySelectorAll('.ideas button').forEach((b,i)=>b.onclick=()=>{input.value=['Explain this using a concrete example: ','Review the following code for correctness and performance:\n','Design a controlled experiment to test whether '][i];input.focus();resize()});
+async function health(){
+ try{const r=await fetch('/health');if(!r.ok)throw Error();$('status').textContent='Connected';$('dot').classList.add('ready')}
+ catch{$('status').textContent='Reconnecting';$('dot').classList.remove('ready')}
+}
+health();setInterval(health,20000);
+$('clear').onclick=()=>{if(!active){historyRows=[];thread.replaceChildren();$('empty').hidden=false;$('err').textContent='';input.value='';resize();input.focus()}};
+input.onkeydown=e=>{if(e.key==='Enter'&&!e.shiftKey&&!e.isComposing){e.preventDefault();if(!active)document.querySelector('form').requestSubmit()}};
+document.querySelector('form').onsubmit=async e=>{
+ e.preventDefault();if(active){active.abort();return}
+ const prompt=input.value.trim();if(!prompt)return;
+ active=new AbortController();$('go').textContent='Stop';$('clear').disabled=true;$('err').textContent='';$('empty').hidden=true;
+ const user={role:'user',content:prompt},q=make('div','message user','');q.append(make('div','body',prompt));thread.append(q);
+ const box=make('div','message assistant',''),head=make('div','line',''),copy=make('button','copy','Copy'),body=make('div','body',''),detail=make('div','detail','Waiting for first token…');
+ head.append(make('strong','','Qwen4'),copy);copy.onclick=async()=>{await navigator.clipboard.writeText(body.textContent);copy.textContent='Copied';setTimeout(()=>copy.textContent='Copy',1200)};
+ const reason=make('details','sub','');reason.hidden=true;const thoughts=make('div','body','');reason.append(make('summary','','Reasoning'),thoughts);
+ box.append(head,reason,body,detail);thread.append(box);input.value='';resize();bottom();
+ const start=performance.now();let first=0,usage,timings,finish,done=false;
+ try{
+ const r=await fetch('/v1/chat/completions',{method:'POST',headers:{'Content-Type':'application/json'},signal:active.signal,body:JSON.stringify({model,messages:[...historyRows,user],stream:true,stream_options:{include_usage:true},max_tokens:Number($('limit').value),reasoning_effort:$('think').value})});
+ if(!r.ok){const msg=await r.text();let why;try{why=JSON.parse(msg).error?.message}catch{}throw Error(why||msg.slice(0,300))}
+ const reader=r.body.pipeThrough(new TextDecoderStream()).getReader();let buf='';
+ while(!done){
+ const chunk=await reader.read();if(chunk.done)break;
+ buf+=chunk.value;const lines=buf.split('\n');buf=lines.pop();
+ const stick=document.documentElement.scrollHeight-scrollY-innerHeight<130;
+ for(const raw of lines){
+ if(!raw.startsWith('data:'))continue;
+ const payload=raw.slice(5).trim();if(payload==='[DONE]'){done=true;break}
+ const data=JSON.parse(payload);if(data.error)throw Error(data.error.message);
+ if(data.usage)usage=data.usage;if(data.timings)timings=data.timings;const c=data.choices?.[0],d=c?.delta;if(c?.finish_reason)finish=c.finish_reason;
+ const thought=d?.reasoning_content||d?.reasoning;
+ if(d?.content||thought){if(!first){first=performance.now();detail.textContent='Generating…'}
+ if(thought){reason.hidden=false;thoughts.append(document.createTextNode(thought))}
+ if(d?.content)body.append(document.createTextNode(d.content))}
+ }
+ if(stick)bottom()
+ }
+ if(!done||!first)throw Error('Generation ended before a complete reply arrived.');
+ if(body.textContent){
+  const original=body.textContent;
+  historyRows.push(user,{role:'assistant',content:original});
+  formatReply(body,original);
+  copy.onclick=async()=>{await navigator.clipboard.writeText(original);copy.textContent='Copied';setTimeout(()=>copy.textContent='Copy',1200)};
+ }
+ const count=usage?.completion_tokens,parts=[Math.round(first-start)+' ms to first token'];
+ if(count)parts.push(count+' output tokens');
+ if(timings?.prompt_per_second>0)parts.push(Math.round(timings.prompt_per_second).toLocaleString()+' prefill tok/s');
+ if(timings?.predicted_per_second>0)parts.push(timings.predicted_per_second.toFixed(1)+' decode tok/s');
+ if(timings?.draft_n>0)parts.push(timings.draft_n_accepted+'/'+timings.draft_n+' drafts accepted');
+ if(timings?.cache_n>0)parts.push(timings.cache_n.toLocaleString()+' cached');
+ if(finish==='length')parts.push('Reply limit reached');detail.textContent=parts.join(' · ');
+ }catch(ex){
+ detail.textContent='Excluded from history';$('err').textContent=ex.name==='AbortError'?'Generation stopped.':ex.message;
+ if(!input.value)input.value=prompt;resize();
+ }finally{active=null;$('go').textContent='Send ↑';$('clear').disabled=false;input.focus({preventScroll:true})}
+};
+</script></body></html>

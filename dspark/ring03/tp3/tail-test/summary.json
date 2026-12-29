@@ -1,0 +1,303 @@
+{
+  "report": {
+    "0.confidence": {
+      "requests": 16,
+      "tps": 52.521232824247136,
+      "passes": [
+        52.40097965905874,
+        52.64203918847111
+      ],
+      "rounds": 306,
+      "tokens_per_round": 3.2941176470588234,
+      "primary_hits": 186,
+      "any_hits": 228,
+      "triple_wins": 42,
+      "pairs": 0,
+      "alternate_wins": 0,
+      "short_lines": 0,
+      "line_mismatches_by_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "live_rows": 2448,
+      "by_topic": {
+        "island": 33.36329555808801,
+        "warehouse": 36.669950855011244,
+        "intervals": 88.97894694715237,
+        "queue": 100.51740584861996,
+        "sensors": 50.9179472594354,
+        "notes": 30.555173958261513,
+        "pairs": 86.62643835774661,
+        "letters": 100.22123829416927
+      }
+    },
+    "0.trim": {
+      "requests": 16,
+      "tps": 54.25095156582655,
+      "passes": [
+        53.80884150966746,
+        54.700386833645915
+      ],
+      "rounds": 306,
+      "tokens_per_round": 3.2941176470588234,
+      "primary_hits": 186,
+      "any_hits": 228,
+      "triple_wins": 42,
+      "pairs": 0,
+      "alternate_wins": 0,
+      "short_lines": 46,
+      "line_mismatches_by_depth": [
+        10,
+        10,
+        8,
+        8,
+        0
+      ],
+      "live_rows": 2310,
+      "by_topic": {
+        "island": 34.59649365794058,
+        "warehouse": 39.92584385357899,
+        "intervals": 87.82069367768183,
+        "queue": 105.46986896272797,
+        "sensors": 52.00158026046471,
+        "notes": 30.847233669069045,
+        "pairs": 93.48822630592879,
+        "letters": 97.09681666243064
+      }
+    },
+    "0.reinvest": {
+      "requests": 16,
+      "tps": 53.08038270542848,
+      "passes": [
+        52.62553960386846,
+        53.54315678207246
+      ],
+      "rounds": 304,
+      "tokens_per_round": 3.3157894736842106,
+      "primary_hits": 184,
+      "any_hits": 230,
+      "triple_wins": 42,
+      "pairs": 46,
+      "alternate_wins": 4,
+      "short_lines": 0,
+      "line_mismatches_by_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "live_rows": 2426,
+      "by_topic": {
+        "island": 33.08919052749852,
+        "warehouse": 39.14392382933609,
+        "intervals": 85.65589689164625,
+        "queue": 103.34453789428566,
+        "sensors": 52.74779291541762,
+        "notes": 29.892009918363392,
+        "pairs": 86.96443682775283,
+        "letters": 103.25376195011077
+      }
+    },
+    "0.target": {
+      "requests": 4,
+      "tps": 23.68933904768649,
+      "passes": [
+        23.68933904768649
+      ],
+      "rounds": 252,
+      "tokens_per_round": 1.0,
+      "primary_hits": 0,
+      "any_hits": 0,
+      "triple_wins": 0,
+      "pairs": 0,
+      "alternate_wins": 0,
+      "short_lines": 248,
+      "line_mismatches_by_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "live_rows": 252,
+      "by_topic": {
+        "island": 23.718170442448884,
+        "intervals": 23.71693697517737,
+        "sensors": 23.611923632928352,
+        "pairs": 23.710665301397242
+      }
+    },
+    "1.uncoupled": {
+      "requests": 16,
+      "tps": 39.79516312467432,
+      "passes": [
+        37.364275047379806,
+        42.56436462399075
+      ],
+      "rounds": 405,
+      "tokens_per_round": 2.488888888888889,
+      "primary_hits": 221,
+      "any_hits": 263,
+      "triple_wins": 42,
+      "pairs": 0,
+      "alternate_wins": 0,
+      "short_lines": 0,
+      "line_mismatches_by_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "live_rows": 3240,
+      "by_topic": {
+        "island": 28.24798076754963,
+        "warehouse": 29.573612271308363,
+        "intervals": 61.997214435478824,
+        "queue": 72.65589359543822,
+        "sensors": 38.141069718496986,
+        "notes": 30.390341293960304,
+        "pairs": 49.05347768689441,
+        "letters": 44.619075179086494
+      }
+    },
+    "1.confidence": {
+      "requests": 16,
+      "tps": 44.8093200140066,
+      "passes": [
+        44.56345233921278,
+        45.05791576678419
+      ],
+      "rounds": 357,
+      "tokens_per_round": 2.823529411764706,
+      "primary_hits": 220,
+      "any_hits": 267,
+      "triple_wins": 47,
+      "pairs": 0,
+      "alternate_wins": 0,
+      "short_lines": 0,
+      "line_mismatches_by_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "live_rows": 2856,
+      "by_topic": {
+        "island": 35.80504360560234,
+        "warehouse": 33.67014940370865,
+        "intervals": 58.77557142113358,
+        "queue": 75.28797713269485,
+        "sensors": 41.08536627408737,
+        "notes": 32.319547607425925,
+        "pairs": 55.62812011006815,
+        "letters": 57.63009410495441
+      }
+    },
+    "1.trim": {
+      "requests": 16,
+      "tps": 47.342861876077095,
+      "passes": [
+        46.67599502757642,
+        48.02906016645593
+      ],
+      "rounds": 357,
+      "tokens_per_round": 2.823529411764706,
+      "primary_hits": 220,
+      "any_hits": 267,
+      "triple_wins": 47,
+      "pairs": 0,
+      "alternate_wins": 0,
+      "short_lines": 67,
+      "line_mismatches_by_depth": [
+        14,
+        9,
+        20,
+        14,
+        3
+      ],
+      "live_rows": 2646,
+      "by_topic": {
+        "island": 38.28042242390701,
+        "warehouse": 35.34070923319937,
+        "intervals": 61.434914922854006,
+        "queue": 74.95608380318805,
+        "sensors": 45.70910064275778,
+        "notes": 34.917204043100455,
+        "pairs": 58.615517860816375,
+        "letters": 57.58526874826586
+      }
+    },
+    "1.reinvest": {
+      "requests": 16,
+      "tps": 45.409765113331794,
+      "passes": [
+        44.30090642964109,
+        46.575558702615695
+      ],
+      "rounds": 357,
+      "tokens_per_round": 2.823529411764706,
+      "primary_hits": 219,
+      "any_hits": 267,
+      "triple_wins": 46,
+      "pairs": 71,
+      "alternate_wins": 2,
+      "short_lines": 0,
+      "line_mismatches_by_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "live_rows": 2850,
+      "by_topic": {
+        "island": 36.45406733214978,
+        "warehouse": 33.48948673831528,
+        "intervals": 59.966088346054484,
+        "queue": 73.25006152922755,
+        "sensors": 42.029740539363225,
+        "notes": 33.36090570044502,
+        "pairs": 57.556611679732875,
+        "letters": 57.43289497933499
+      }
+    },
+    "1.target": {
+      "requests": 4,
+      "tps": 23.551141026723325,
+      "passes": [
+        23.551141026723325
+      ],
+      "rounds": 252,
+      "tokens_per_round": 1.0,
+      "primary_hits": 0,
+      "any_hits": 0,
+      "triple_wins": 0,
+      "pairs": 0,
+      "alternate_wins": 0,
+      "short_lines": 248,
+      "line_mismatches_by_depth": [
+        0,
+        0,
+        0,
+        0,
+        0
+      ],
+      "live_rows": 252,
+      "by_topic": {
+        "island": 23.601958153939457,
+        "intervals": 23.372694892264484,
+        "sensors": 23.573235188772,
+        "pairs": 23.65865699906766
+      }
+    }
+  },
+  "exchanges": 3036,
+  "differences": [],
+  "control_pairs": 28
+}

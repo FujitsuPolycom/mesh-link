@@ -1,0 +1,190 @@
+{
+  "ranks": [
+    {
+      "rss_kib": 3150412,
+      "swap_kib": 0,
+      "min_free": 5055447040
+    },
+    {
+      "rss_kib": 3149144,
+      "swap_kib": 0,
+      "min_free": 5888483328
+    },
+    {
+      "rss_kib": 3162528,
+      "swap_kib": 0,
+      "min_free": 5705613312
+    }
+  ],
+  "frames": 1526,
+  "results": {
+    "all": {
+      "base": {
+        "rounds": 752,
+        "tps": 45.89819891253452,
+        "after_first": 2040,
+        "passes": [
+          45.405013681722124,
+          46.40221566280541
+        ],
+        "second_offers": 0,
+        "second_wins": 0,
+        "fork_wins": 102,
+        "rpc_ms": 3.806244985323139
+      },
+      "second": {
+        "rounds": 738,
+        "tps": 45.58474602984481,
+        "after_first": 2040,
+        "passes": [
+          44.524588816428846,
+          46.6966206257598
+        ],
+        "second_offers": 230,
+        "second_wins": 34,
+        "fork_wins": 128,
+        "rpc_ms": 3.812063998887188
+      }
+    },
+    "original": {
+      "base": {
+        "rounds": 376,
+        "tps": 55.892254216551756,
+        "after_first": 1274,
+        "passes": [
+          55.28865804157085,
+          56.50917499353606
+        ],
+        "second_offers": 0,
+        "second_wins": 0,
+        "fork_wins": 42,
+        "rpc_ms": 3.8749936131156377
+      },
+      "second": {
+        "rounds": 374,
+        "tps": 54.95384989427705,
+        "after_first": 1274,
+        "passes": [
+          53.59066480801761,
+          56.388195740707204
+        ],
+        "second_offers": 88,
+        "second_wins": 16,
+        "fork_wins": 58,
+        "rpc_ms": 3.89724758291698
+      }
+    },
+    "prose": {
+      "base": {
+        "rounds": 198,
+        "tps": 33.576892676463316,
+        "after_first": 382,
+        "passes": [
+          33.036564788219614,
+          34.13518905919531
+        ],
+        "second_offers": 0,
+        "second_wins": 0,
+        "fork_wins": 40,
+        "rpc_ms": 3.831495760170249
+      },
+      "second": {
+        "rounds": 196,
+        "tps": 32.55546381890377,
+        "after_first": 382,
+        "passes": [
+          31.236977174982304,
+          33.99016000410502
+        ],
+        "second_offers": 70,
+        "second_wins": 12,
+        "fork_wins": 52,
+        "rpc_ms": 3.859750146391926
+      }
+    },
+    "code": {
+      "base": {
+        "rounds": 68,
+        "tps": 86.1985197619135,
+        "after_first": 382,
+        "passes": [
+          84.68596844124515,
+          87.76608412826059
+        ],
+        "second_offers": 0,
+        "second_wins": 0,
+        "fork_wins": 0,
+        "rpc_ms": 3.9768815746135786
+      },
+      "second": {
+        "rounds": 68,
+        "tps": 87.89840800016064,
+        "after_first": 382,
+        "passes": [
+          87.45633727395712,
+          88.34497055361778
+        ],
+        "second_offers": 2,
+        "second_wins": 0,
+        "fork_wins": 0,
+        "rpc_ms": 3.883166161055366
+      }
+    },
+    "report": {
+      "base": {
+        "rounds": 110,
+        "tps": 73.0099027065368,
+        "after_first": 510,
+        "passes": [
+          73.18152023823797,
+          72.83908821007263
+        ],
+        "second_offers": 0,
+        "second_wins": 0,
+        "fork_wins": 2,
+        "rpc_ms": 3.8916692956937133
+      },
+      "second": {
+        "rounds": 110,
+        "tps": 71.79719671621459,
+        "after_first": 510,
+        "passes": [
+          71.07214590753578,
+          72.53719337800722
+        ],
+        "second_offers": 16,
+        "second_wins": 4,
+        "fork_wins": 6,
+        "rpc_ms": 3.973209402627415
+      }
+    },
+    "repair": {
+      "base": {
+        "rounds": 376,
+        "tps": 35.377251122430366,
+        "after_first": 766,
+        "passes": [
+          34.99912997660095,
+          35.76363173878084
+        ],
+        "second_offers": 0,
+        "second_wins": 0,
+        "fork_wins": 60,
+        "rpc_ms": 3.7382316369722712
+      },
+      "second": {
+        "rounds": 364,
+        "tps": 35.51438777213916,
+        "after_first": 766,
+        "passes": [
+          34.74776578375468,
+          36.315600077825124
+        ],
+        "second_offers": 142,
+        "second_wins": 18,
+        "fork_wins": 70,
+        "rpc_ms": 3.7254685322491667
+      }
+    }
+  }
+}

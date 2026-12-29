@@ -1,0 +1,205 @@
+diff --git a/docs/TODO.txt b/docs/TODO.txt
+index da7398ab047e9cf3b287f6e8c4d55204a3792666..a1761c4d8f9a037629a3dd23ff161e06255e5657 100644
+--- a/docs/TODO.txt
++++ b/docs/TODO.txt
+@@ -1,3 +1,9 @@
++[ ] Qualify the DeepSeek V4.1 DSpark prompt-window handoff beyond the
++    single-request TP3 GB10 diagnostic. Compare the retained feedback with
++    the recipe's committed draft window at partial and full boundaries, on
++    restored prefixes, and after slot reuse. Require a separate native
++    contract review before enabling any external proposal transport.
++
+ [ ] Qualify `qwen35_08b` (`Qwen/Qwen3.5-0.8B`, text + vision) on SM120 and
+     SM103 GPUs with full numerical parity checks (GB10 SM121 smoke export and
+     live `flare run` serving passed), and add `qwen38_dense/chat_template.qwen35.patch.json`
+diff --git a/qualify/deepseek41_remote.py b/qualify/deepseek41_remote.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..ea3bd5de6d31774e25449793d739d3a823a70365
+--- /dev/null
++++ b/qualify/deepseek41_remote.py
+@@ -0,0 +1,132 @@
++# SPDX-License-Identifier: Apache-2.0
++"""Single-request DSpark handoff for the DeepSeek V4.1 recipe qualification driver.
++
++The target executes ordinary prefill and owns continuation state. Only the last
++128 committed positions can contribute to the drafter's attention window.
++The diagnostic caller supplies staging, transport and target sampling.
++"""
++
++from dataclasses import dataclass
++
++import torch
++
++
++WINDOW = 128
++
++
++class FeedbackWindow:
++    """Retain a chronological suffix across replays whose outputs alias scratch."""
++
++    def __init__(self, length, device):
++        if length < 1:
++            raise ValueError("remote drafting needs a nonempty prompt")
++        self.length = length
++        self.start = max(length - WINDOW, 0)
++        self.next = 0
++        self.rows = torch.zeros((WINDOW, 15360), dtype=torch.bfloat16, device=device)
++
++    def append(self, position, count, auxiliary):
++        if (
++            position != self.next
++            or not 1 <= count <= WINDOW
++            or position + count > self.length
++        ):
++            raise ValueError("noncontiguous or out-of-range prefill")
++        if auxiliary.shape != self.rows.shape or auxiliary.dtype != self.rows.dtype:
++            raise ValueError(
++                "expected BF16 feedback from the three DSpark target layers"
++            )
++        first = max(self.start, position)
++        end = position + count
++        if end > first:
++            self.rows[first - self.start : end - self.start].copy_(
++                auxiliary[first - position : count]
++            )
++        self.next = end
++
++    def finish(self, project):
++        if self.next != self.length:
++            raise ValueError("prefill has not reached the last input")
++        kv = project(self.rows)[: self.length - self.start]
++        if kv.shape != (self.length - self.start, 1536) or kv.dtype != torch.bfloat16:
++            raise ValueError("expected three projected DSpark KV rows per position")
++        if not bool(kv.isfinite().all()):
++            raise ValueError("nonfinite DSpark feedback")
++        return self.start, kv
++
++
++def set_chunk(metadata, start, ids):
++    """Pack one request. Reserve state row zero and score the last live position."""
++    device = metadata.token_ids.device
++    if (
++        not 1 <= len(ids) <= WINDOW
++        or start < 0
++        or start + len(ids) > 128 * metadata.page_table.shape[1]
++    ):
++        raise ValueError("prefill exceeds prepared capacity")
++    metadata.set(
++        torch.tensor([start], device=device),
++        torch.tensor([len(ids)], device=device, dtype=torch.int32),
++        torch.tensor([1], device=device),
++        torch.arange(
++            metadata.page_table.shape[1], device=device, dtype=torch.int32
++        ).view(1, -1),
++        torch.tensor([ids + [0] * (WINDOW - len(ids))], device=device),
++        torch.ones(1, device=device, dtype=torch.int32),
++    )
++    metadata.sample_indices.fill_(len(ids) - 1)
++
++
++def prepare(weights, tables, pool, runtime, coordinator, session, workspace, pages):
++    """Declare the same single-request prefill decoder as recipe preparation."""
++    from hyperflare_recipes.components.paged_batch import Metadata
++    from hyperflare_recipes.recipes.deepseek41.decoder import PreparedDecoder, Scratch
++
++    device = weights.head.device
++    metadata = Metadata.allocate(WINDOW, 1, pages, device, samples=1)
++    set_chunk(metadata, 0, list(range(1, WINDOW + 1)))
++    scratch = Scratch.allocate(
++        WINDOW, 1, weights.shard.world_size, device, engram_full_projection=False
++    )
++    decoder = PreparedDecoder(
++        weights,
++        tables,
++        scratch,
++        metadata,
++        pool,
++        mode="prefill",
++        runtime=runtime,
++        vocabulary_runtime=runtime,
++        coordinator=coordinator,
++        session=session,
++        name="prefill128",
++        workspace=workspace,
++        vocabulary_parallel=True,
++        mla_compute_mode="auto",
++    )
++    return metadata, decoder
++
++
++@dataclass
++class RemotePrefill:
++    metadata: object
++    stage: object
++    replay: object
++    project: object
++
++    def run(self, prompt, *, draft):
++        m = self.metadata
++        if not prompt or len(prompt) > 128 * m.page_table.shape[1]:
++            raise ValueError("invalid prompt length")
++        feedback = FeedbackWindow(len(prompt), m.token_ids.device) if draft else None
++        for pos in range(0, len(prompt), WINDOW):
++            chunk = prompt[pos : pos + WINDOW]
++            set_chunk(m, pos, chunk)
++            history = self.replay.table_requests(m)
++            self.stage(prefetch=True)
++            _, logits, aux, _ = self.replay(m, prepublished_raw_history=history)
++            # The prefill decoder commits its own history. Verification's
++            # explicit prefix commit would advance it twice.
++            if feedback is not None:
++                feedback.append(pos, len(chunk), aux)
++        return logits, feedback
+diff --git a/tests/reference/test_deepseek41_remote.py b/tests/reference/test_deepseek41_remote.py
+new file mode 100644
+index 0000000000000000000000000000000000000000..04eccae67286c9230b0a887a8fe1b04abf81811c
+--- /dev/null
++++ b/tests/reference/test_deepseek41_remote.py
+@@ -0,0 +1,47 @@
++# SPDX-License-Identifier: Apache-2.0
++"""Check that the drafter sees exactly the final committed prompt window."""
++
++import pytest
++import torch
++
++from qualify.deepseek41_remote import FeedbackWindow
++
++
++@pytest.mark.parametrize("length", [1, 17, 127, 128, 129, 255, 256, 257, 417, 4097])
++def test_suffix_survives_reused_scratch(length):
++    window = FeedbackWindow(length, "cpu")
++    scratch = torch.empty_like(window.rows)
++    # Encode position in two exact BF16 digits and poison inactive rows.
++    for start in range(0, length, 128):
++        n = min(128, length - start)
++        pos = torch.arange(start, start + n)
++        scratch.fill_(float("nan"))
++        scratch[:n].zero_()
++        scratch[:n, 0] = pos // 128
++        scratch[:n, 1] = pos % 128
++        window.append(start, n, scratch)
++        scratch.fill_(float("nan"))
++    offset, kv = window.finish(lambda rows: rows[:, :1536])
++    assert offset == max(0, length - 128)
++    assert len(kv) == min(length, 128)
++    assert torch.equal(
++        kv[:, 0].long() * 128 + kv[:, 1].long(), torch.arange(offset, length)
++    )
++
++
++def test_reject_gap_duplicate_incomplete_and_invalid_precision():
++    window = FeedbackWindow(129, "cpu")
++    rows = torch.zeros_like(window.rows)
++    with pytest.raises(ValueError, match="BF16"):
++        window.append(0, 128, rows.float())
++    window.append(0, 128, rows)
++    for position in (0, 127, 129):
++        with pytest.raises(ValueError, match="noncontiguous"):
++            window.append(position, 1, rows)
++    with pytest.raises(ValueError, match="last input"):
++        window.finish(lambda x: x)
++    window.append(128, 1, rows)
++    with pytest.raises(ValueError, match="projected"):
++        window.finish(lambda x: x[:, :1536].float())
++    with pytest.raises(ValueError, match="nonfinite"):
++        window.finish(lambda x: x[:, :1536] + float("nan"))

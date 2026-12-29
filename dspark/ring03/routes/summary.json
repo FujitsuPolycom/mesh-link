@@ -1,0 +1,104 @@
+{
+  "fixed": {
+    "sequences": 1,
+    "local": {
+      "tps": 165.64789400676858,
+      "rate_range": [
+        164.04052202603904,
+        167.2316071285836
+      ],
+      "wall_tps": 150.9501849599324,
+      "rounds": 318.0,
+      "ms_per_round": 43.62515525880662,
+      "accepted": 2001.0,
+      "acceptance": 0.898921832884097
+    },
+    "remote": {
+      "tps": 157.1077952203142,
+      "rate_range": [
+        154.12256100575527,
+        163.69439913844747
+      ],
+      "wall_tps": 143.74431036556032,
+      "rounds": 315.0,
+      "ms_per_round": 46.43460297439661,
+      "accepted": 2000.0,
+      "acceptance": 0.9070294784580499,
+      "updates": 321,
+      "full": 126,
+      "median_full_ms": 2.758392,
+      "worker_full_ms": 2.1224285,
+      "median_full_outside_worker_ms": 0.6134999999999999
+    },
+    "direct": {
+      "tps": 157.34951304065416,
+      "rate_range": [
+        156.58801425532485,
+        158.34774888954053
+      ],
+      "wall_tps": 143.61934014092466,
+      "rounds": 318.0,
+      "ms_per_round": 45.925881527657126,
+      "accepted": 2007.0,
+      "acceptance": 0.9016172506738545,
+      "updates": 324,
+      "full": 120,
+      "median_full_ms": 2.5138689999999997,
+      "worker_full_ms": 2.12241,
+      "median_full_outside_worker_ms": 0.3938774999999999
+    },
+    "direct_vs_lan_pct": 0.1538547594032602,
+    "direct_vs_local_pct": -5.009650750993155
+  },
+  "mix": {
+    "sequences": 18,
+    "local": {
+      "tps": 66.77735423640797,
+      "rate_range": [
+        44.180562031871965,
+        114.24354688094076
+      ],
+      "wall_tps": 60.56268493587644,
+      "rounds": 373.0,
+      "ms_per_round": 46.009400853233025,
+      "accepted": 788.0,
+      "acceptance": 0.3018000765990042
+    },
+    "remote": {
+      "tps": 60.644033593601215,
+      "rate_range": [
+        41.995185741462116,
+        106.22734679171039
+      ],
+      "wall_tps": 55.512623534602454,
+      "rounds": 386.0,
+      "ms_per_round": 48.95637280650321,
+      "accepted": 763.0,
+      "acceptance": 0.2823834196891192,
+      "updates": 391,
+      "full": 33,
+      "median_full_ms": 2.785111,
+      "worker_full_ms": 2.166498,
+      "median_full_outside_worker_ms": 0.6125970000000001
+    },
+    "direct": {
+      "tps": 60.043663194462845,
+      "rate_range": [
+        40.25487085288354,
+        104.58307682922364
+      ],
+      "wall_tps": 55.038666016135124,
+      "rounds": 391.0,
+      "ms_per_round": 48.81358224376941,
+      "accepted": 759.0,
+      "acceptance": 0.2773109243697479,
+      "updates": 396,
+      "full": 40,
+      "median_full_ms": 2.6167805,
+      "worker_full_ms": 2.212482,
+      "median_full_outside_worker_ms": 0.393651
+    },
+    "direct_vs_lan_pct": -0.9899908755438003,
+    "direct_vs_local_pct": -10.083794302640737
+  }
+}

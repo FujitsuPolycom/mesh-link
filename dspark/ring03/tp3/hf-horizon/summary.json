@@ -1,0 +1,1831 @@
+{
+  "ranks": [
+    {
+      "exit": 1,
+      "rss_kib": 3328312,
+      "swap_kib": 0,
+      "min_free": 1273475072
+    },
+    {
+      "exit": 1,
+      "rss_kib": 3318592,
+      "swap_kib": 0,
+      "min_free": 2337292288
+    },
+    {
+      "exit": 1,
+      "rss_kib": 3331960,
+      "swap_kib": 0,
+      "min_free": 1283588096
+    }
+  ],
+  "exchanges": 3430,
+  "results": {
+    "all": {
+      "base": {
+        "matches": 6,
+        "runs": 6,
+        "tokens": 1274,
+        "rounds": 376,
+        "output_per_round": 3.3882978723404253,
+        "seconds": 23.33272989629768,
+        "tps": 54.60141207918204,
+        "without_exchange_estimate": 58.04722257907581,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 62.05513270291936,
+        "rpc_ms": 3.743464982363622,
+        "reply_ms": 2.59076,
+        "hit_reply_ms": null,
+        "background_ms": 0.000607,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 370,
+        "rows": {
+          "8": 376
+        },
+        "committed": {
+          "2": 118,
+          "1": 74,
+          "3": 68,
+          "4": 26,
+          "8": 62,
+          "5": 14,
+          "6": 8,
+          "7": 6
+        },
+        "first_misses": 116,
+        "root_rank": {
+          "1": 260,
+          "other": 66,
+          "2": 32,
+          "3": 18
+        },
+        "forks": 214,
+        "side_wins": 42,
+        "side_extra_tokens": 58,
+        "primary_first_miss": {
+          "2": 92,
+          "1": 116,
+          "full": 102,
+          "3": 18,
+          "4": 24,
+          "5": 10,
+          "6": 8,
+          "7": 6
+        },
+        "primary_misses": {
+          "depth_1_3": 226,
+          "deeper": 48
+        },
+        "passes": [
+          53.27520595819138,
+          55.99533163761577
+        ]
+      },
+      "overlap": {
+        "matches": 6,
+        "runs": 6,
+        "tokens": 1274,
+        "rounds": 594,
+        "output_per_round": 2.144781144781145,
+        "seconds": 35.37428179872222,
+        "tps": 36.01486546777097,
+        "without_exchange_estimate": 37.27875805185465,
+        "forecast_branches": 3732,
+        "forecast_min_margin_ms": 36.531383946264626,
+        "forecast_median_margin_ms": 44.43346352131152,
+        "ms_per_round": 59.55266296081182,
+        "rpc_ms": 2.0396659007378326,
+        "reply_ms": 0.996618,
+        "hit_reply_ms": 0.996618,
+        "background_ms": 10.823516,
+        "background_p95_ms": 15.433465,
+        "hits": 588,
+        "frames": 588,
+        "rows": {
+          "8": 594
+        },
+        "committed": {
+          "2": 174,
+          "1": 242,
+          "3": 102,
+          "4": 28,
+          "5": 30,
+          "7": 4,
+          "6": 12,
+          "8": 2
+        },
+        "first_misses": 296,
+        "root_rank": {
+          "1": 298,
+          "other": 202,
+          "2": 62,
+          "3": 32
+        },
+        "forks": 334,
+        "side_wins": 54,
+        "side_extra_tokens": 72,
+        "primary_first_miss": {
+          "2": 138,
+          "1": 296,
+          "full": 30,
+          "4": 26,
+          "5": 28,
+          "3": 60,
+          "7": 4,
+          "6": 12
+        },
+        "primary_misses": {
+          "depth_1_3": 494,
+          "deeper": 70
+        },
+        "passes": [
+          35.10555877977521,
+          36.9725305928618
+        ]
+      },
+      "wide8": {
+        "matches": 6,
+        "runs": 6,
+        "tokens": 1274,
+        "rounds": 450,
+        "output_per_round": 2.831111111111111,
+        "seconds": 29.688176759751514,
+        "tps": 42.91270596741971,
+        "without_exchange_estimate": 46.08170914600704,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 65.97372613278114,
+        "rpc_ms": 4.598271956998721,
+        "reply_ms": 3.4863585,
+        "hit_reply_ms": null,
+        "background_ms": 0.0005955,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 444,
+        "rows": {
+          "8": 450
+        },
+        "committed": {
+          "1": 146,
+          "2": 120,
+          "3": 50,
+          "4": 34,
+          "5": 42,
+          "6": 26,
+          "7": 20,
+          "8": 12
+        },
+        "first_misses": 190,
+        "root_rank": {
+          "other": 110,
+          "2": 54,
+          "3": 26,
+          "1": 260
+        },
+        "forks": 226,
+        "side_wins": 44,
+        "side_extra_tokens": 52,
+        "primary_first_miss": {
+          "1": 190,
+          "2": 84,
+          "3": 42,
+          "4": 32,
+          "5": 38,
+          "6": 26,
+          "7": 20,
+          "full": 18
+        },
+        "primary_misses": {
+          "depth_1_3": 316,
+          "deeper": 116
+        },
+        "passes": [
+          41.92181513502639,
+          43.95157346579113
+        ]
+      },
+      "wide12": {
+        "matches": 0,
+        "runs": 6,
+        "tokens": 1274,
+        "rounds": 524,
+        "output_per_round": 2.431297709923664,
+        "seconds": 42.72028749156743,
+        "tps": 29.82189668670828,
+        "without_exchange_estimate": 31.572494289185286,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 81.52726620528136,
+        "rpc_ms": 4.572796165173636,
+        "reply_ms": 3.4995995,
+        "hit_reply_ms": null,
+        "background_ms": 0.000587,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 518,
+        "rows": {
+          "12": 524
+        },
+        "committed": {
+          "1": 202,
+          "2": 144,
+          "3": 82,
+          "4": 24,
+          "5": 24,
+          "6": 24,
+          "7": 16,
+          "8": 6,
+          "9": 2
+        },
+        "first_misses": 254,
+        "root_rank": {
+          "other": 158,
+          "2": 60,
+          "3": 36,
+          "1": 270
+        },
+        "forks": 320,
+        "side_wins": 54,
+        "side_extra_tokens": 74,
+        "primary_first_miss": {
+          "1": 254,
+          "2": 114,
+          "3": 60,
+          "4": 24,
+          "5": 24,
+          "6": 24,
+          "7": 16,
+          "8": 6,
+          "9": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 428,
+          "deeper": 96
+        },
+        "passes": [
+          29.666606724667883,
+          29.978820935182217
+        ]
+      },
+      "wide16": {
+        "matches": 0,
+        "runs": 6,
+        "tokens": 1274,
+        "rounds": 528,
+        "output_per_round": 2.412878787878788,
+        "seconds": 49.0995678328909,
+        "tps": 25.94727522523265,
+        "without_exchange_estimate": 27.2778832253689,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 92.99160574411155,
+        "rpc_ms": 4.5882453267744445,
+        "reply_ms": 3.524571,
+        "hit_reply_ms": null,
+        "background_ms": 0.0006195,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 522,
+        "rows": {
+          "16": 528
+        },
+        "committed": {
+          "1": 186,
+          "2": 154,
+          "3": 90,
+          "4": 38,
+          "6": 16,
+          "7": 12,
+          "8": 6,
+          "5": 26
+        },
+        "first_misses": 238,
+        "root_rank": {
+          "other": 136,
+          "2": 58,
+          "3": 44,
+          "1": 290
+        },
+        "forks": 332,
+        "side_wins": 54,
+        "side_extra_tokens": 72,
+        "primary_first_miss": {
+          "1": 238,
+          "2": 120,
+          "3": 70,
+          "4": 40,
+          "6": 16,
+          "7": 12,
+          "8": 6,
+          "5": 26
+        },
+        "primary_misses": {
+          "depth_1_3": 428,
+          "deeper": 100
+        },
+        "passes": [
+          26.112733684205548,
+          25.783900357208214
+        ]
+      },
+      "adaptive": {
+        "matches": 2,
+        "runs": 6,
+        "tokens": 1274,
+        "rounds": 434,
+        "output_per_round": 2.935483870967742,
+        "seconds": 29.413812502054498,
+        "tps": 43.31298433044046,
+        "without_exchange_estimate": 46.38269589456158,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 67.77376152547119,
+        "rpc_ms": 4.548300324752057,
+        "reply_ms": 3.487568,
+        "hit_reply_ms": null,
+        "background_ms": 0.000611,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 428,
+        "rows": {
+          "8": 360,
+          "12": 64,
+          "16": 10
+        },
+        "committed": {
+          "1": 140,
+          "2": 108,
+          "3": 56,
+          "4": 28,
+          "5": 30,
+          "6": 34,
+          "7": 22,
+          "8": 14,
+          "9": 2
+        },
+        "first_misses": 178,
+        "root_rank": {
+          "other": 106,
+          "2": 48,
+          "3": 24,
+          "1": 256
+        },
+        "forks": 226,
+        "side_wins": 40,
+        "side_extra_tokens": 50,
+        "primary_first_miss": {
+          "1": 178,
+          "2": 78,
+          "3": 46,
+          "4": 28,
+          "5": 28,
+          "6": 34,
+          "7": 22,
+          "8": 12,
+          "full": 6,
+          "9": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 302,
+          "deeper": 126
+        },
+        "passes": [
+          42.94123042018453,
+          43.69123120143355
+        ]
+      },
+      "guarded": {
+        "matches": 6,
+        "runs": 6,
+        "tokens": 1274,
+        "rounds": 394,
+        "output_per_round": 3.233502538071066,
+        "seconds": 24.2717183905188,
+        "tps": 52.489073064462524,
+        "without_exchange_estimate": 55.462547727900755,
+        "forecast_branches": 388,
+        "forecast_min_margin_ms": 46.36311875993776,
+        "forecast_median_margin_ms": 54.06039485274208,
+        "ms_per_round": 61.60334616882944,
+        "rpc_ms": 3.353769616127859,
+        "reply_ms": 2.598699,
+        "hit_reply_ms": 0.98963,
+        "background_ms": 1.7999845,
+        "background_p95_ms": 1.940323,
+        "hits": 102,
+        "frames": 388,
+        "rows": {
+          "8": 394
+        },
+        "committed": {
+          "2": 114,
+          "1": 104,
+          "3": 54,
+          "4": 34,
+          "8": 64,
+          "5": 14,
+          "6": 8,
+          "7": 2
+        },
+        "first_misses": 148,
+        "root_rank": {
+          "1": 246,
+          "other": 90,
+          "3": 24,
+          "2": 34
+        },
+        "forks": 234,
+        "side_wins": 44,
+        "side_extra_tokens": 58,
+        "primary_first_miss": {
+          "2": 84,
+          "1": 148,
+          "full": 100,
+          "3": 14,
+          "4": 28,
+          "5": 10,
+          "6": 8,
+          "7": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 246,
+          "deeper": 48
+        },
+        "passes": [
+          51.83983379245656,
+          53.15478065984951
+        ]
+      }
+    },
+    "prose": {
+      "base": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 198,
+        "output_per_round": 1.9292929292929293,
+        "seconds": 11.737504200078547,
+        "tps": 32.54524927006575,
+        "without_exchange_estimate": 34.67046025845517,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 59.280324242820946,
+        "rpc_ms": 3.67081193467222,
+        "reply_ms": 2.55108,
+        "hit_reply_ms": null,
+        "background_ms": 0.0005855,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 196,
+        "rows": {
+          "8": 198
+        },
+        "committed": {
+          "2": 90,
+          "1": 62,
+          "3": 44,
+          "4": 2
+        },
+        "first_misses": 102,
+        "root_rank": {
+          "1": 96,
+          "other": 58,
+          "2": 28,
+          "3": 16
+        },
+        "forks": 170,
+        "side_wins": 40,
+        "side_extra_tokens": 54,
+        "primary_first_miss": {
+          "2": 64,
+          "1": 102,
+          "full": 24,
+          "3": 6,
+          "4": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 172,
+          "deeper": 2
+        },
+        "passes": [
+          31.818099601463246,
+          33.306411835777574
+        ]
+      },
+      "overlap": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 240,
+        "output_per_round": 1.5916666666666666,
+        "seconds": 13.771859041880816,
+        "tps": 27.737722179578046,
+        "without_exchange_estimate": 28.746065665784936,
+        "forecast_branches": 1432,
+        "forecast_min_margin_ms": 39.7522239157331,
+        "forecast_median_margin_ms": 43.623661106294755,
+        "ms_per_round": 57.38274600783674,
+        "rpc_ms": 2.029764701753166,
+        "reply_ms": 0.995011,
+        "hit_reply_ms": 0.995011,
+        "background_ms": 10.43981,
+        "background_p95_ms": 12.310461,
+        "hits": 238,
+        "frames": 238,
+        "rows": {
+          "8": 240
+        },
+        "committed": {
+          "2": 86,
+          "1": 128,
+          "3": 22,
+          "4": 4
+        },
+        "first_misses": 160,
+        "root_rank": {
+          "1": 80,
+          "other": 122,
+          "2": 24,
+          "3": 14
+        },
+        "forks": 224,
+        "side_wins": 32,
+        "side_extra_tokens": 40,
+        "primary_first_miss": {
+          "2": 62,
+          "1": 160,
+          "full": 14,
+          "4": 4
+        },
+        "primary_misses": {
+          "depth_1_3": 222,
+          "deeper": 4
+        },
+        "passes": [
+          27.168806523497004,
+          28.330973651572577
+        ]
+      },
+      "wide8": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 230,
+        "output_per_round": 1.6608695652173913,
+        "seconds": 14.624242394929752,
+        "tps": 26.12101124174747,
+        "without_exchange_estimate": 28.08523011151317,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 63.583662586651094,
+        "rpc_ms": 4.485908615925725,
+        "reply_ms": 3.4338555,
+        "hit_reply_ms": null,
+        "background_ms": 0.00059,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 228,
+        "rows": {
+          "8": 230
+        },
+        "committed": {
+          "1": 116,
+          "2": 86,
+          "3": 20,
+          "4": 6,
+          "5": 2
+        },
+        "first_misses": 150,
+        "root_rank": {
+          "other": 94,
+          "2": 34,
+          "3": 22,
+          "1": 80
+        },
+        "forks": 182,
+        "side_wins": 34,
+        "side_extra_tokens": 40,
+        "primary_first_miss": {
+          "1": 150,
+          "2": 58,
+          "3": 14,
+          "4": 6,
+          "5": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 222,
+          "deeper": 8
+        },
+        "passes": [
+          25.709997003557884,
+          26.545380380848396
+        ]
+      },
+      "wide12": {
+        "matches": 0,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 226,
+        "output_per_round": 1.6902654867256637,
+        "seconds": 18.09332403796725,
+        "tps": 21.11275955697287,
+        "without_exchange_estimate": 22.348684352759232,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 80.05895592020907,
+        "rpc_ms": 4.466943162177423,
+        "reply_ms": 3.4538465,
+        "hit_reply_ms": null,
+        "background_ms": 0.000575,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 224,
+        "rows": {
+          "12": 226
+        },
+        "committed": {
+          "1": 118,
+          "2": 68,
+          "3": 34,
+          "4": 4,
+          "5": 2
+        },
+        "first_misses": 154,
+        "root_rank": {
+          "other": 102,
+          "2": 38,
+          "3": 14,
+          "1": 72
+        },
+        "forks": 192,
+        "side_wins": 36,
+        "side_extra_tokens": 52,
+        "primary_first_miss": {
+          "1": 154,
+          "2": 48,
+          "3": 18,
+          "4": 4,
+          "5": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 220,
+          "deeper": 6
+        },
+        "passes": [
+          20.960200488650617,
+          21.267555713954735
+        ]
+      },
+      "wide16": {
+        "matches": 0,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 234,
+        "output_per_round": 1.6324786324786325,
+        "seconds": 21.610020159045234,
+        "tps": 17.67698489814261,
+        "without_exchange_estimate": 18.573514765039434,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 92.35051350019332,
+        "rpc_ms": 4.496119586261118,
+        "reply_ms": 3.4730785,
+        "hit_reply_ms": null,
+        "background_ms": 0.000594,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 232,
+        "rows": {
+          "16": 234
+        },
+        "committed": {
+          "1": 126,
+          "2": 72,
+          "3": 32,
+          "4": 4
+        },
+        "first_misses": 146,
+        "root_rank": {
+          "other": 104,
+          "2": 20,
+          "3": 22,
+          "1": 88
+        },
+        "forks": 206,
+        "side_wins": 20,
+        "side_extra_tokens": 28,
+        "primary_first_miss": {
+          "1": 146,
+          "2": 58,
+          "3": 26,
+          "4": 4
+        },
+        "primary_misses": {
+          "depth_1_3": 230,
+          "deeper": 4
+        },
+        "passes": [
+          17.69806848926365,
+          17.655951480733332
+        ]
+      },
+      "adaptive": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 230,
+        "output_per_round": 1.6608695652173913,
+        "seconds": 14.249295406974852,
+        "tps": 26.808343085723084,
+        "without_exchange_estimate": 28.834843302774075,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 61.95345829119501,
+        "rpc_ms": 4.392255567373676,
+        "reply_ms": 3.414234,
+        "hit_reply_ms": null,
+        "background_ms": 0.000587,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 228,
+        "rows": {
+          "8": 230
+        },
+        "committed": {
+          "1": 116,
+          "2": 86,
+          "3": 20,
+          "4": 6,
+          "5": 2
+        },
+        "first_misses": 150,
+        "root_rank": {
+          "other": 94,
+          "2": 34,
+          "3": 22,
+          "1": 80
+        },
+        "forks": 182,
+        "side_wins": 34,
+        "side_extra_tokens": 40,
+        "primary_first_miss": {
+          "1": 150,
+          "2": 58,
+          "3": 14,
+          "4": 6,
+          "5": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 222,
+          "deeper": 8
+        },
+        "passes": [
+          26.533293330913526,
+          27.089155020885762
+        ]
+      },
+      "guarded": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 212,
+        "output_per_round": 1.8018867924528301,
+        "seconds": 12.310042864875868,
+        "tps": 31.0315735040986,
+        "without_exchange_estimate": 32.7581628565412,
+        "forecast_branches": 210,
+        "forecast_min_margin_ms": 46.36311875993776,
+        "forecast_median_margin_ms": 52.50613659852266,
+        "ms_per_round": 58.066239928659755,
+        "rpc_ms": 3.089653603023007,
+        "reply_ms": 2.545062,
+        "hit_reply_ms": 0.9902145,
+        "background_ms": 1.7666085,
+        "background_p95_ms": 1.822666,
+        "hits": 84,
+        "frames": 210,
+        "rows": {
+          "8": 212
+        },
+        "committed": {
+          "2": 86,
+          "1": 86,
+          "3": 36,
+          "4": 4
+        },
+        "first_misses": 126,
+        "root_rank": {
+          "1": 86,
+          "other": 80,
+          "3": 20,
+          "2": 26
+        },
+        "forks": 188,
+        "side_wins": 40,
+        "side_extra_tokens": 52,
+        "primary_first_miss": {
+          "2": 58,
+          "1": 126,
+          "full": 20,
+          "3": 4,
+          "4": 4
+        },
+        "primary_misses": {
+          "depth_1_3": 188,
+          "deeper": 4
+        },
+        "passes": [
+          30.764981351399477,
+          31.302826321032654
+        ]
+      }
+    },
+    "code": {
+      "base": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 68,
+        "output_per_round": 5.617647058823529,
+        "seconds": 4.501411689212546,
+        "tps": 84.86226685629484,
+        "without_exchange_estimate": 89.88971188621623,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 66.19723072371391,
+        "rpc_ms": 3.814539716889461,
+        "reply_ms": 2.652856,
+        "hit_reply_ms": null,
+        "background_ms": 0.0006785,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 66,
+        "rows": {
+          "8": 68
+        },
+        "committed": {
+          "1": 6,
+          "2": 6,
+          "3": 10,
+          "8": 30,
+          "5": 6,
+          "6": 6,
+          "7": 4
+        },
+        "first_misses": 6,
+        "root_rank": {
+          "other": 4,
+          "1": 62,
+          "3": 2
+        },
+        "forks": 8,
+        "side_wins": 0,
+        "side_extra_tokens": 0,
+        "primary_first_miss": {
+          "1": 6,
+          "2": 6,
+          "3": 6,
+          "full": 34,
+          "5": 6,
+          "6": 6,
+          "7": 4
+        },
+        "primary_misses": {
+          "depth_1_3": 18,
+          "deeper": 16
+        },
+        "passes": [
+          81.84040172222632,
+          88.11584572887678
+        ]
+      },
+      "overlap": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 136,
+        "output_per_round": 2.8088235294117645,
+        "seconds": 8.319141311803833,
+        "tps": 45.918200651068304,
+        "without_exchange_estimate": 47.48636003745432,
+        "forecast_branches": 890,
+        "forecast_min_margin_ms": 36.531383946264626,
+        "forecast_median_margin_ms": 45.56774787931967,
+        "ms_per_round": 61.17015670443995,
+        "rpc_ms": 2.050194310705497,
+        "reply_ms": 0.9884835,
+        "hit_reply_ms": 0.9884835,
+        "background_ms": 13.0655545,
+        "background_p95_ms": 15.491027,
+        "hits": 134,
+        "frames": 134,
+        "rows": {
+          "8": 136
+        },
+        "committed": {
+          "1": 52,
+          "2": 20,
+          "5": 20,
+          "4": 14,
+          "3": 18,
+          "7": 4,
+          "6": 6,
+          "8": 2
+        },
+        "first_misses": 56,
+        "root_rank": {
+          "other": 34,
+          "3": 14,
+          "1": 80,
+          "2": 8
+        },
+        "forks": 24,
+        "side_wins": 4,
+        "side_extra_tokens": 4,
+        "primary_first_miss": {
+          "1": 56,
+          "2": 16,
+          "5": 18,
+          "4": 12,
+          "3": 18,
+          "7": 4,
+          "6": 6,
+          "full": 6
+        },
+        "primary_misses": {
+          "depth_1_3": 90,
+          "deeper": 40
+        },
+        "passes": [
+          44.40067882888026,
+          47.5431246629066
+        ]
+      },
+      "wide8": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 90,
+        "output_per_round": 4.2444444444444445,
+        "seconds": 6.136500209802762,
+        "tps": 62.25046637980612,
+        "without_exchange_estimate": 66.79947616315796,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 68.18333566447512,
+        "rpc_ms": 4.748778306582773,
+        "reply_ms": 3.5769395,
+        "hit_reply_ms": null,
+        "background_ms": 0.0006255,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 88,
+        "rows": {
+          "8": 90
+        },
+        "committed": {
+          "1": 20,
+          "2": 12,
+          "6": 16,
+          "4": 8,
+          "7": 10,
+          "8": 8,
+          "5": 14,
+          "3": 2
+        },
+        "first_misses": 22,
+        "root_rank": {
+          "other": 8,
+          "1": 68,
+          "3": 4,
+          "2": 10
+        },
+        "forks": 12,
+        "side_wins": 2,
+        "side_extra_tokens": 2,
+        "primary_first_miss": {
+          "1": 22,
+          "2": 10,
+          "6": 16,
+          "4": 8,
+          "7": 10,
+          "full": 10,
+          "5": 12,
+          "3": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 34,
+          "deeper": 46
+        },
+        "passes": [
+          59.680359059527305,
+          65.05189649893757
+        ]
+      },
+      "wide12": {
+        "matches": 0,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 94,
+        "output_per_round": 4.0638297872340425,
+        "seconds": 7.742323700804263,
+        "tps": 49.33919256828777,
+        "without_exchange_estimate": 52.26435414945678,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 82.36514575323685,
+        "rpc_ms": 4.710074433166048,
+        "reply_ms": 3.5660205,
+        "hit_reply_ms": null,
+        "background_ms": 0.000628,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 92,
+        "rows": {
+          "12": 94
+        },
+        "committed": {
+          "1": 14,
+          "2": 18,
+          "6": 12,
+          "7": 8,
+          "3": 14,
+          "8": 6,
+          "5": 16,
+          "4": 4,
+          "9": 2
+        },
+        "first_misses": 16,
+        "root_rank": {
+          "other": 10,
+          "1": 78,
+          "2": 6
+        },
+        "forks": 18,
+        "side_wins": 4,
+        "side_extra_tokens": 4,
+        "primary_first_miss": {
+          "1": 16,
+          "2": 18,
+          "6": 12,
+          "7": 8,
+          "3": 12,
+          "8": 6,
+          "5": 16,
+          "4": 4,
+          "9": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 46,
+          "deeper": 48
+        },
+        "passes": [
+          48.06635421630765,
+          50.68127630353719
+        ]
+      },
+      "wide16": {
+        "matches": 0,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 100,
+        "output_per_round": 3.82,
+        "seconds": 9.286893525859341,
+        "tps": 41.13323781911805,
+        "without_exchange_estimate": 43.26556300955286,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 92.86893525859341,
+        "rpc_ms": 4.670414959593695,
+        "reply_ms": 3.5584365,
+        "hit_reply_ms": null,
+        "background_ms": 0.0006355,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 98,
+        "rows": {
+          "16": 100
+        },
+        "committed": {
+          "1": 16,
+          "2": 20,
+          "6": 10,
+          "7": 8,
+          "3": 14,
+          "8": 6,
+          "5": 16,
+          "4": 10
+        },
+        "first_misses": 26,
+        "root_rank": {
+          "other": 8,
+          "1": 74,
+          "2": 16,
+          "3": 2
+        },
+        "forks": 26,
+        "side_wins": 12,
+        "side_extra_tokens": 14,
+        "primary_first_miss": {
+          "1": 26,
+          "2": 14,
+          "6": 10,
+          "7": 8,
+          "3": 10,
+          "8": 6,
+          "5": 16,
+          "4": 10
+        },
+        "primary_misses": {
+          "depth_1_3": 50,
+          "deeper": 50
+        },
+        "passes": [
+          40.94131924643484,
+          41.32696416015769
+        ]
+      },
+      "adaptive": {
+        "matches": 0,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 84,
+        "output_per_round": 4.5476190476190474,
+        "seconds": 6.2453940499108285,
+        "tps": 61.16507572575892,
+        "without_exchange_estimate": 65.15425736982448,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 74.3499291656051,
+        "rpc_ms": 4.66323181952736,
+        "reply_ms": 3.5493375,
+        "hit_reply_ms": null,
+        "background_ms": 0.000604,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 82,
+        "rows": {
+          "8": 56,
+          "12": 22,
+          "16": 6
+        },
+        "committed": {
+          "1": 12,
+          "2": 8,
+          "6": 20,
+          "4": 4,
+          "7": 10,
+          "8": 6,
+          "5": 14,
+          "3": 10
+        },
+        "first_misses": 12,
+        "root_rank": {
+          "other": 4,
+          "1": 72,
+          "3": 2,
+          "2": 6
+        },
+        "forks": 14,
+        "side_wins": 0,
+        "side_extra_tokens": 0,
+        "primary_first_miss": {
+          "1": 12,
+          "2": 8,
+          "6": 20,
+          "4": 4,
+          "7": 10,
+          "8": 6,
+          "5": 12,
+          "full": 2,
+          "3": 10
+        },
+        "primary_misses": {
+          "depth_1_3": 30,
+          "deeper": 52
+        },
+        "passes": [
+          60.76634086817162,
+          61.5690779609072
+        ]
+      },
+      "guarded": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 382,
+        "rounds": 72,
+        "output_per_round": 5.305555555555555,
+        "seconds": 4.762470499845222,
+        "tps": 80.21047059764777,
+        "without_exchange_estimate": 84.548477699321,
+        "forecast_branches": 70,
+        "forecast_min_margin_ms": 49.008441804434895,
+        "forecast_median_margin_ms": 60.34714753026396,
+        "ms_per_round": 66.14542360896141,
+        "rpc_ms": 3.4907498230625476,
+        "reply_ms": 2.6200895,
+        "hit_reply_ms": 0.974169,
+        "background_ms": 1.8745445,
+        "background_p95_ms": 1.964838,
+        "hits": 12,
+        "frames": 70,
+        "rows": {
+          "8": 72
+        },
+        "committed": {
+          "1": 12,
+          "2": 6,
+          "3": 4,
+          "8": 32,
+          "5": 6,
+          "6": 6,
+          "4": 6
+        },
+        "first_misses": 14,
+        "root_rank": {
+          "other": 6,
+          "3": 4,
+          "1": 58,
+          "2": 4
+        },
+        "forks": 10,
+        "side_wins": 2,
+        "side_extra_tokens": 2,
+        "primary_first_miss": {
+          "1": 14,
+          "2": 4,
+          "3": 4,
+          "full": 36,
+          "5": 6,
+          "6": 6,
+          "4": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 22,
+          "deeper": 14
+        },
+        "passes": [
+          79.67792560603968,
+          80.75018225308095
+        ]
+      }
+    },
+    "report": {
+      "base": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 510,
+        "rounds": 110,
+        "output_per_round": 4.636363636363637,
+        "seconds": 7.093814007006586,
+        "tps": 71.8936244305632,
+        "without_exchange_estimate": 76.34763999255438,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 64.48921824551441,
+        "rpc_ms": 3.8318822496674128,
+        "reply_ms": 2.6631255,
+        "hit_reply_ms": null,
+        "background_ms": 0.0006365,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 108,
+        "rows": {
+          "8": 110
+        },
+        "committed": {
+          "1": 6,
+          "4": 24,
+          "2": 22,
+          "3": 14,
+          "5": 8,
+          "8": 32,
+          "6": 2,
+          "7": 2
+        },
+        "first_misses": 8,
+        "root_rank": {
+          "other": 4,
+          "1": 102,
+          "2": 4
+        },
+        "forks": 36,
+        "side_wins": 2,
+        "side_extra_tokens": 4,
+        "primary_first_miss": {
+          "1": 8,
+          "4": 22,
+          "2": 22,
+          "full": 44,
+          "5": 4,
+          "3": 6,
+          "6": 2,
+          "7": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 36,
+          "deeper": 30
+        },
+        "passes": [
+          70.44007683197275,
+          73.40842458511916
+        ]
+      },
+      "overlap": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 510,
+        "rounds": 218,
+        "output_per_round": 2.3394495412844036,
+        "seconds": 13.283281445037574,
+        "tps": 38.39412739316218,
+        "without_exchange_estimate": 39.714157949151385,
+        "forecast_branches": 1410,
+        "forecast_min_margin_ms": 40.88170414807391,
+        "forecast_median_margin_ms": 45.891345418076156,
+        "ms_per_round": 60.9324836928329,
+        "rpc_ms": 2.0440440415835903,
+        "reply_ms": 1.004001,
+        "hit_reply_ms": 1.004001,
+        "background_ms": 11.3575445,
+        "background_p95_ms": 15.472999,
+        "hits": 216,
+        "frames": 216,
+        "rows": {
+          "8": 218
+        },
+        "committed": {
+          "1": 62,
+          "2": 68,
+          "3": 62,
+          "4": 10,
+          "6": 6,
+          "5": 10
+        },
+        "first_misses": 80,
+        "root_rank": {
+          "other": 46,
+          "1": 138,
+          "2": 30,
+          "3": 4
+        },
+        "forks": 86,
+        "side_wins": 18,
+        "side_extra_tokens": 28,
+        "primary_first_miss": {
+          "1": 80,
+          "2": 60,
+          "3": 42,
+          "full": 10,
+          "6": 6,
+          "5": 10,
+          "4": 10
+        },
+        "primary_misses": {
+          "depth_1_3": 182,
+          "deeper": 26
+        },
+        "passes": [
+          37.42615296034141,
+          39.41350178837478
+        ]
+      },
+      "wide8": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 510,
+        "rounds": 130,
+        "output_per_round": 3.923076923076923,
+        "seconds": 8.927434155019,
+        "tps": 57.12727656616523,
+        "without_exchange_estimate": 61.25036449753024,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 68.67257042322308,
+        "rpc_ms": 4.694946042945958,
+        "reply_ms": 3.522859,
+        "hit_reply_ms": null,
+        "background_ms": 0.0005925,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 128,
+        "rows": {
+          "8": 130
+        },
+        "committed": {
+          "1": 10,
+          "3": 28,
+          "6": 10,
+          "2": 22,
+          "5": 26,
+          "4": 20,
+          "8": 4,
+          "7": 10
+        },
+        "first_misses": 18,
+        "root_rank": {
+          "other": 8,
+          "1": 112,
+          "2": 10
+        },
+        "forks": 32,
+        "side_wins": 8,
+        "side_extra_tokens": 10,
+        "primary_first_miss": {
+          "1": 18,
+          "3": 26,
+          "6": 10,
+          "2": 16,
+          "5": 24,
+          "4": 18,
+          "full": 8,
+          "7": 10
+        },
+        "primary_misses": {
+          "depth_1_3": 60,
+          "deeper": 62
+        },
+        "passes": [
+          55.853036334528674,
+          58.46101566123806
+        ]
+      },
+      "wide12": {
+        "matches": 0,
+        "runs": 2,
+        "tokens": 510,
+        "rounds": 204,
+        "output_per_round": 2.5,
+        "seconds": 16.88463975279592,
+        "tps": 30.204967797168983,
+        "without_exchange_estimate": 31.97521541032431,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 82.7678419254702,
+        "rpc_ms": 4.627654937529328,
+        "reply_ms": 3.522936,
+        "hit_reply_ms": null,
+        "background_ms": 0.000586,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 202,
+        "rows": {
+          "12": 204
+        },
+        "committed": {
+          "1": 70,
+          "3": 34,
+          "2": 58,
+          "5": 6,
+          "4": 16,
+          "6": 12,
+          "7": 8
+        },
+        "first_misses": 84,
+        "root_rank": {
+          "other": 46,
+          "1": 120,
+          "2": 16,
+          "3": 22
+        },
+        "forks": 110,
+        "side_wins": 14,
+        "side_extra_tokens": 18,
+        "primary_first_miss": {
+          "1": 84,
+          "3": 30,
+          "2": 48,
+          "5": 6,
+          "4": 16,
+          "6": 12,
+          "7": 8
+        },
+        "primary_misses": {
+          "depth_1_3": 162,
+          "deeper": 42
+        },
+        "passes": [
+          30.408650408392866,
+          30.003995636408867
+        ]
+      },
+      "wide16": {
+        "matches": 0,
+        "runs": 2,
+        "tokens": 510,
+        "rounds": 194,
+        "output_per_round": 2.6288659793814433,
+        "seconds": 18.202654147986323,
+        "tps": 28.017892108136273,
+        "without_exchange_estimate": 29.465478033602206,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 93.82811416487795,
+        "rpc_ms": 4.657623179809889,
+        "reply_ms": 3.5644685,
+        "hit_reply_ms": null,
+        "background_ms": 0.0006525,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 192,
+        "rows": {
+          "16": 194
+        },
+        "committed": {
+          "1": 44,
+          "3": 44,
+          "2": 62,
+          "5": 10,
+          "4": 24,
+          "7": 4,
+          "6": 6
+        },
+        "first_misses": 66,
+        "root_rank": {
+          "other": 24,
+          "1": 128,
+          "2": 22,
+          "3": 20
+        },
+        "forks": 100,
+        "side_wins": 22,
+        "side_extra_tokens": 30,
+        "primary_first_miss": {
+          "1": 66,
+          "3": 34,
+          "2": 48,
+          "5": 10,
+          "4": 26,
+          "7": 4,
+          "6": 6
+        },
+        "primary_misses": {
+          "depth_1_3": 148,
+          "deeper": 46
+        },
+        "passes": [
+          28.53345737214511,
+          27.52062746269088
+        ]
+      },
+      "adaptive": {
+        "matches": 0,
+        "runs": 2,
+        "tokens": 510,
+        "rounds": 120,
+        "output_per_round": 4.25,
+        "seconds": 8.919123045168817,
+        "tps": 57.18050949821233,
+        "without_exchange_estimate": 61.03201705281327,
+        "forecast_branches": 0,
+        "forecast_min_margin_ms": null,
+        "forecast_median_margin_ms": null,
+        "ms_per_round": 74.3260253764068,
+        "rpc_ms": 4.769942885012192,
+        "reply_ms": 3.560911,
+        "hit_reply_ms": null,
+        "background_ms": 0.000662,
+        "background_p95_ms": null,
+        "hits": 0,
+        "frames": 118,
+        "rows": {
+          "8": 74,
+          "12": 42,
+          "16": 4
+        },
+        "committed": {
+          "1": 12,
+          "3": 26,
+          "6": 14,
+          "2": 14,
+          "5": 14,
+          "4": 18,
+          "8": 8,
+          "7": 12,
+          "9": 2
+        },
+        "first_misses": 16,
+        "root_rank": {
+          "other": 8,
+          "1": 104,
+          "2": 8
+        },
+        "forks": 30,
+        "side_wins": 6,
+        "side_extra_tokens": 10,
+        "primary_first_miss": {
+          "1": 16,
+          "3": 22,
+          "6": 14,
+          "2": 12,
+          "5": 14,
+          "4": 18,
+          "full": 4,
+          "8": 6,
+          "7": 12,
+          "9": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 50,
+          "deeper": 66
+        },
+        "passes": [
+          56.76079911383665,
+          57.60647310952151
+        ]
+      },
+      "guarded": {
+        "matches": 2,
+        "runs": 2,
+        "tokens": 510,
+        "rounds": 110,
+        "output_per_round": 4.636363636363637,
+        "seconds": 7.19920502579771,
+        "tps": 70.84115512371997,
+        "without_exchange_estimate": 75.09804536867598,
+        "forecast_branches": 108,
+        "forecast_min_margin_ms": 47.161106238179805,
+        "forecast_median_margin_ms": 60.1353860119623,
+        "ms_per_round": 65.44731841634281,
+        "rpc_ms": 3.7785450630407365,
+        "reply_ms": 2.7143085,
+        "hit_reply_ms": 1.0571595,
+        "background_ms": 1.8477555,
+        "background_p95_ms": 1.965224,
+        "hits": 6,
+        "frames": 108,
+        "rows": {
+          "8": 110
+        },
+        "committed": {
+          "1": 6,
+          "2": 22,
+          "4": 24,
+          "3": 14,
+          "5": 8,
+          "8": 32,
+          "6": 2,
+          "7": 2
+        },
+        "first_misses": 8,
+        "root_rank": {
+          "other": 4,
+          "1": 102,
+          "2": 4
+        },
+        "forks": 36,
+        "side_wins": 2,
+        "side_extra_tokens": 4,
+        "primary_first_miss": {
+          "1": 8,
+          "2": 22,
+          "4": 22,
+          "full": 44,
+          "5": 4,
+          "3": 6,
+          "6": 2,
+          "7": 2
+        },
+        "primary_misses": {
+          "depth_1_3": 36,
+          "deeper": 30
+        },
+        "passes": [
+          69.24944716758536,
+          72.50775574541363
+        ]
+      }
+    }
+  },
+  "mismatches": [
+    [
+      "warm",
+      "wide12",
+      0,
+      4
+    ],
+    [
+      "warm",
+      "wide16",
+      0,
+      4
+    ],
+    [
+      "prose",
+      "wide16",
+      0,
+      18
+    ],
+    [
+      "prose",
+      "wide12",
+      0,
+      18
+    ],
+    [
+      "prose",
+      "wide12",
+      1,
+      18
+    ],
+    [
+      "prose",
+      "wide16",
+      1,
+      18
+    ],
+    [
+      "code",
+      "wide12",
+      0,
+      155
+    ],
+    [
+      "code",
+      "wide16",
+      0,
+      127
+    ],
+    [
+      "code",
+      "adaptive",
+      0,
+      143
+    ],
+    [
+      "code",
+      "adaptive",
+      1,
+      143
+    ],
+    [
+      "code",
+      "wide16",
+      1,
+      127
+    ],
+    [
+      "code",
+      "wide12",
+      1,
+      155
+    ],
+    [
+      "report",
+      "adaptive",
+      0,
+      189
+    ],
+    [
+      "report",
+      "wide16",
+      0,
+      5
+    ],
+    [
+      "report",
+      "wide12",
+      0,
+      5
+    ],
+    [
+      "report",
+      "wide12",
+      1,
+      5
+    ],
+    [
+      "report",
+      "wide16",
+      1,
+      5
+    ],
+    [
+      "report",
+      "adaptive",
+      1,
+      189
+    ]
+  ]
+}

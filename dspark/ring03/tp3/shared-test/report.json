@@ -1,0 +1,487 @@
+{
+  "transactions": 1294,
+  "prefill_control": true,
+  "island": {
+    "linear": {
+      "tps": 20.411264663749787,
+      "rounds": 74,
+      "forks": 0,
+      "rates": [
+        20.266944164441774,
+        20.557655311251903
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "confidence": {
+      "tps": 25.906666574869327,
+      "rounds": 64,
+      "forks": 58,
+      "rates": [
+        26.32174267341805,
+        25.5044781851431
+      ],
+      "median_fork_ms": 75.33717551268637,
+      "alt_wins": 16,
+      "extra_slots_used": 0,
+      "alt_even": 4,
+      "alt_odd": 12,
+      "matches": 2
+    },
+    "shared": {
+      "tps": 25.009291071642835,
+      "rounds": 62,
+      "forks": 56,
+      "rates": [
+        25.282728120404517,
+        24.74170527788288
+      ],
+      "median_fork_ms": 80.92841389589012,
+      "alt_wins": 16,
+      "extra_slots_used": 4,
+      "alt_even": 4,
+      "alt_odd": 12,
+      "matches": 2
+    },
+    "vs_linear": 22.52690601802396,
+    "vs_confidence": -3.4638786917379316
+  },
+  "warehouse": {
+    "linear": {
+      "tps": 23.26313930502518,
+      "rounds": 70,
+      "forks": 0,
+      "rates": [
+        22.701410596256434,
+        23.85337241090845
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "confidence": {
+      "tps": 29.666226066433854,
+      "rounds": 56,
+      "forks": 42,
+      "rates": [
+        28.12255899731106,
+        31.38920143981044
+      ],
+      "median_fork_ms": 75.4311908967793,
+      "alt_wins": 18,
+      "extra_slots_used": 0,
+      "alt_even": 8,
+      "alt_odd": 10,
+      "matches": 2
+    },
+    "shared": {
+      "tps": 26.997012961831405,
+      "rounds": 56,
+      "forks": 42,
+      "rates": [
+        26.26013445459504,
+        27.776440110631906
+      ],
+      "median_fork_ms": 81.85534738004208,
+      "alt_wins": 14,
+      "extra_slots_used": 4,
+      "alt_even": 6,
+      "alt_odd": 8,
+      "matches": 2
+    },
+    "vs_linear": 16.05060094361235,
+    "vs_confidence": -8.997481171434064
+  },
+  "intervals": {
+    "linear": {
+      "tps": 66.50163367397276,
+      "rounds": 22,
+      "forks": 0,
+      "rates": [
+        65.9498053310028,
+        67.0627746756557
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "confidence": {
+      "tps": 67.42864344684617,
+      "rounds": 22,
+      "forks": 2,
+      "rates": [
+        66.84513405031353,
+        68.02242977871266
+      ],
+      "median_fork_ms": 81.82264305651188,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "shared": {
+      "tps": 67.06370448732139,
+      "rounds": 22,
+      "forks": 2,
+      "rates": [
+        65.82179138445645,
+        68.35338318517064
+      ],
+      "median_fork_ms": 89.12389259785414,
+      "alt_wins": 0,
+      "extra_slots_used": 2,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "vs_linear": 0.8451985046024735,
+    "vs_confidence": -0.5412224551313405
+  },
+  "queue": {
+    "linear": {
+      "tps": 84.86834885069449,
+      "rounds": 18,
+      "forks": 0,
+      "rates": [
+        89.60761212481621,
+        80.60521403947025
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "confidence": {
+      "tps": 85.19649717226686,
+      "rounds": 18,
+      "forks": 0,
+      "rates": [
+        84.10536092274218,
+        86.31631714002692
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "shared": {
+      "tps": 85.65681918721612,
+      "rounds": 18,
+      "forks": 0,
+      "rates": [
+        83.414902842544,
+        88.0225744865296
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "vs_linear": 0.9290511093938525,
+    "vs_confidence": 0.5403062687172389
+  },
+  "sensors": {
+    "linear": {
+      "tps": 38.59715382838416,
+      "rounds": 40,
+      "forks": 0,
+      "rates": [
+        40.99780352752309,
+        36.46209511461404
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "confidence": {
+      "tps": 40.746229720535915,
+      "rounds": 38,
+      "forks": 16,
+      "rates": [
+        41.34710557481308,
+        40.16256812925559
+      ],
+      "median_fork_ms": 78.14246299676597,
+      "alt_wins": 6,
+      "extra_slots_used": 0,
+      "alt_even": 2,
+      "alt_odd": 4,
+      "matches": 2
+    },
+    "shared": {
+      "tps": 38.84789443381743,
+      "rounds": 38,
+      "forks": 16,
+      "rates": [
+        37.658033825345825,
+        40.11539908873869
+      ],
+      "median_fork_ms": 85.76525549869984,
+      "alt_wins": 6,
+      "extra_slots_used": 0,
+      "alt_even": 2,
+      "alt_odd": 4,
+      "matches": 2
+    },
+    "vs_linear": 0.6496349615522146,
+    "vs_confidence": -4.658922554892808
+  },
+  "notes": {
+    "linear": {
+      "tps": 23.54118529816199,
+      "rounds": 66,
+      "forks": 0,
+      "rates": [
+        24.455243382196848,
+        22.692994394751054
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "confidence": {
+      "tps": 23.623283698306256,
+      "rounds": 66,
+      "forks": 26,
+      "rates": [
+        23.89754431870787,
+        23.35524676604813
+      ],
+      "median_fork_ms": 77.53450458403677,
+      "alt_wins": 2,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 2,
+      "matches": 2
+    },
+    "shared": {
+      "tps": 23.171767076943755,
+      "rounds": 64,
+      "forks": 24,
+      "rates": [
+        22.718010336378047,
+        23.644019400909354
+      ],
+      "median_fork_ms": 84.73139454144984,
+      "alt_wins": 2,
+      "extra_slots_used": 2,
+      "alt_even": 0,
+      "alt_odd": 2,
+      "matches": 2
+    },
+    "vs_linear": -1.5692422303267728,
+    "vs_confidence": -1.9113203190921024
+  },
+  "pairs": {
+    "linear": {
+      "tps": 74.31575160475154,
+      "rounds": 22,
+      "forks": 0,
+      "rates": [
+        69.58225864302118,
+        79.74026637340013
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "confidence": {
+      "tps": 72.85841408144609,
+      "rounds": 22,
+      "forks": 0,
+      "rates": [
+        69.95841764146115,
+        76.00923597187392
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "shared": {
+      "tps": 69.7053988102112,
+      "rounds": 22,
+      "forks": 0,
+      "rates": [
+        69.1040247066602,
+        70.31733165300038
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "vs_linear": -6.203735675123778,
+    "vs_confidence": -4.32759251074315
+  },
+  "letters": {
+    "linear": {
+      "tps": 79.78131445345697,
+      "rounds": 20,
+      "forks": 0,
+      "rates": [
+        76.5511371014867,
+        83.29610471177291
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "confidence": {
+      "tps": 79.48708518472893,
+      "rounds": 20,
+      "forks": 0,
+      "rates": [
+        75.88527646408495,
+        83.44784254093511
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "shared": {
+      "tps": 80.27464494710466,
+      "rounds": 20,
+      "forks": 0,
+      "rates": [
+        76.7623141427945,
+        84.12380771004888
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 2
+    },
+    "vs_linear": 0.6183534290294057,
+    "vs_confidence": 0.9908021668494138
+  },
+  "pooled": {
+    "linear": {
+      "tps": 37.527510074879274,
+      "rounds": 332,
+      "forks": 0,
+      "rates": [
+        20.266944164441774,
+        22.701410596256434,
+        65.9498053310028,
+        89.60761212481621,
+        40.99780352752309,
+        24.455243382196848,
+        69.58225864302118,
+        76.5511371014867,
+        20.557655311251903,
+        23.85337241090845,
+        67.0627746756557,
+        80.60521403947025,
+        36.46209511461404,
+        22.692994394751054,
+        79.74026637340013,
+        83.29610471177291
+      ],
+      "median_fork_ms": null,
+      "alt_wins": 0,
+      "extra_slots_used": 0,
+      "alt_even": 0,
+      "alt_odd": 0,
+      "matches": 16
+    },
+    "confidence": {
+      "tps": 41.65458040557711,
+      "rounds": 306,
+      "forks": 144,
+      "rates": [
+        26.32174267341805,
+        28.12255899731106,
+        66.84513405031353,
+        84.10536092274218,
+        41.34710557481308,
+        23.89754431870787,
+        69.95841764146115,
+        75.88527646408495,
+        25.5044781851431,
+        31.38920143981044,
+        68.02242977871266,
+        86.31631714002692,
+        40.16256812925559,
+        23.35524676604813,
+        76.00923597187392,
+        83.44784254093511
+      ],
+      "median_fork_ms": 75.87587751913816,
+      "alt_wins": 42,
+      "extra_slots_used": 0,
+      "alt_even": 14,
+      "alt_odd": 28,
+      "matches": 16
+    },
+    "shared": {
+      "tps": 40.13793890679029,
+      "rounds": 302,
+      "forks": 140,
+      "rates": [
+        25.282728120404517,
+        26.26013445459504,
+        65.82179138445645,
+        83.414902842544,
+        37.658033825345825,
+        22.718010336378047,
+        69.1040247066602,
+        76.7623141427945,
+        24.74170527788288,
+        27.776440110631906,
+        68.35338318517064,
+        88.0225744865296,
+        40.11539908873869,
+        23.644019400909354,
+        70.31733165300038,
+        84.12380771004888
+      ],
+      "median_fork_ms": 82.23088993690908,
+      "alt_wins": 38,
+      "extra_slots_used": 12,
+      "alt_even": 12,
+      "alt_odd": 26,
+      "matches": 16
+    },
+    "vs_linear": 6.956040586498768,
+    "vs_confidence": -3.64099574169221
+  }
+}

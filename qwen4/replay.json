@@ -1,0 +1,515 @@
+{
+  "model": "https://huggingface.co/local-inference-lab/Qwen4-35B-A3B-NVFP4/resolve/79ff2f57e1debb9133b79db88fccacb63019268c/model-00008-of-00009.safetensors",
+  "torch": "2.15.0+cu132",
+  "python": "3.13.5 (main, Aug 10 2026, 12:06:59) [GCC 14.2.0]",
+  "device": "NVIDIA GeForce RTX 5090",
+  "cuda": "13.2",
+  "paths": [
+    "/var/tmp/models/mesh-qwen4.oiaug4waMR/fi/flashinfer/experimental/b12x/_api.py",
+    "/var/tmp/models/mesh-qwen4.oiaug4waMR/recipes/hyperflare_recipes/recipes/qwen38/staged.py",
+    "/var/tmp/models/mesh-qwen4.oiaug4waMR/recipes/hyperflare_recipes/components/hyperconnection_combine.py",
+    "/var/tmp/models/mesh-qwen4.oiaug4waMR/recipes/hyperflare_recipes/components/hyperconnection_decode_pdl.py"
+  ],
+  "results": [
+    {
+      "rows": 1,
+      "kind": "mix",
+      "full_bytes": 20488,
+      "residual_bytes": 16384,
+      "serialization_saved_us": 32.832,
+      "rebuild_us": [
+        6.2937599420547485,
+        6.253439784049988,
+        6.272640228271484,
+        6.234880089759827,
+        6.6681599617004395
+      ],
+      "median_us": 6.272640228271484,
+      "cases": [
+        {
+          "seed": 41,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 283
+        },
+        {
+          "seed": 92,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 260
+        },
+        {
+          "seed": 165,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 246
+        }
+      ]
+    },
+    {
+      "rows": 4,
+      "kind": "mix",
+      "full_bytes": 81952,
+      "residual_bytes": 65536,
+      "serialization_saved_us": 131.328,
+      "rebuild_us": [
+        8.191999793052673,
+        8.275840282440186,
+        8.267520070075989,
+        8.257920145988464,
+        8.272640109062195
+      ],
+      "median_us": 8.267520070075989,
+      "cases": [
+        {
+          "seed": 41,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 285
+        },
+        {
+          "seed": 92,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 261
+        },
+        {
+          "seed": 165,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 245
+        }
+      ]
+    },
+    {
+      "rows": 8,
+      "kind": "mix",
+      "full_bytes": 163904,
+      "residual_bytes": 131072,
+      "serialization_saved_us": 262.656,
+      "rebuild_us": [
+        8.191999793052673,
+        8.280320167541504,
+        8.268799781799316,
+        8.259199857711792,
+        8.267520070075989
+      ],
+      "median_us": 8.267520070075989,
+      "cases": [
+        {
+          "seed": 41,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 283
+        },
+        {
+          "seed": 92,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 258
+        },
+        {
+          "seed": 165,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 254
+        }
+      ]
+    },
+    {
+      "rows": 16,
+      "kind": "mix",
+      "full_bytes": 327808,
+      "residual_bytes": 262144,
+      "serialization_saved_us": 525.312,
+      "rebuild_us": [
+        8.232960104942322,
+        8.359040021896362,
+        8.305919766426086,
+        8.316799998283386,
+        8.277119994163513
+      ],
+      "median_us": 8.305919766426086,
+      "cases": [
+        {
+          "seed": 41,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 285
+        },
+        {
+          "seed": 92,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 261
+        },
+        {
+          "seed": 165,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 245
+        }
+      ]
+    },
+    {
+      "rows": 32,
+      "kind": "mix",
+      "full_bytes": 655616,
+      "residual_bytes": 524288,
+      "serialization_saved_us": 1050.624,
+      "rebuild_us": [
+        14.320000410079956,
+        14.431359767913818,
+        14.415359497070312,
+        14.41215991973877,
+        14.465279579162598
+      ],
+      "median_us": 14.415359497070312,
+      "cases": [
+        {
+          "seed": 41,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 283
+        },
+        {
+          "seed": 92,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 260
+        },
+        {
+          "seed": 165,
+          "mismatch_bytes": [
+            0,
+            0,
+            0,
+            0,
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 246
+        }
+      ]
+    },
+    {
+      "rows": 64,
+      "kind": "norm",
+      "full_bytes": 2097152,
+      "residual_bytes": 1048576,
+      "serialization_saved_us": 8388.608,
+      "rebuild_us": [
+        3.8182398676872253,
+        3.688960075378418,
+        3.692159950733185,
+        3.8329601287841797,
+        3.6480000615119934
+      ],
+      "median_us": 3.692159950733185,
+      "cases": [
+        {
+          "seed": 41,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 307
+        },
+        {
+          "seed": 92,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 309
+        },
+        {
+          "seed": 165,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 259
+        }
+      ]
+    },
+    {
+      "rows": 128,
+      "kind": "norm",
+      "full_bytes": 4194304,
+      "residual_bytes": 2097152,
+      "serialization_saved_us": 16777.216,
+      "rebuild_us": [
+        3.8182398676872253,
+        3.766399919986725,
+        4.074240028858185,
+        3.7856000661849976,
+        3.7164801359176636
+      ],
+      "median_us": 3.7856000661849976,
+      "cases": [
+        {
+          "seed": 41,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 298
+        },
+        {
+          "seed": 92,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 313
+        },
+        {
+          "seed": 165,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 255
+        }
+      ]
+    },
+    {
+      "rows": 512,
+      "kind": "norm",
+      "full_bytes": 16777216,
+      "residual_bytes": 8388608,
+      "serialization_saved_us": 67108.864,
+      "rebuild_us": [
+        8.232960104942322,
+        8.299520015716553,
+        8.309119939804077,
+        8.302080035209656,
+        8.268799781799316
+      ],
+      "median_us": 8.299520015716553,
+      "cases": [
+        {
+          "seed": 41,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 314
+        },
+        {
+          "seed": 92,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 315
+        },
+        {
+          "seed": 165,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 255
+        }
+      ]
+    },
+    {
+      "rows": 2048,
+      "kind": "norm",
+      "full_bytes": 67108864,
+      "residual_bytes": 33554432,
+      "serialization_saved_us": 268435.456,
+      "rebuild_us": [
+        43.43808174133301,
+        43.291521072387695,
+        43.203840255737305,
+        43.352317810058594,
+        43.415679931640625
+      ],
+      "median_us": 43.352317810058594,
+      "cases": [
+        {
+          "seed": 41,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 313
+        },
+        {
+          "seed": 92,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 307
+        },
+        {
+          "seed": 165,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 253
+        }
+      ]
+    },
+    {
+      "rows": 4096,
+      "kind": "norm",
+      "full_bytes": 134217728,
+      "residual_bytes": 67108864,
+      "serialization_saved_us": 536870.912,
+      "rebuild_us": [
+        136.19263648986816,
+        136.40447616577148,
+        136.51071548461914,
+        136.36608123779297,
+        136.35583877563477
+      ],
+      "median_us": 136.36608123779297,
+      "cases": [
+        {
+          "seed": 41,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 293
+        },
+        {
+          "seed": 92,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 309
+        },
+        {
+          "seed": 165,
+          "mismatch_bytes": [
+            0,
+            0,
+            0
+          ],
+          "corrupt_projection_bytes": 253
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "multi": {
+    "tokens": 4,
+    "finish": "stop",
+    "rounds": 1,
+    "exchanges": 1,
+    "ttft_s": 0.2804,
+    "decode_tps": 37.48
+  },
+  "stream": {
+    "tokens": 256,
+    "finish": "length",
+    "rounds": 51,
+    "exchanges": 51,
+    "ttft_s": 0.2592,
+    "decode_tps": 72.88,
+    "chunks": 256,
+    "usage": {
+      "completion_tokens": 256,
+      "prompt_tokens": 26,
+      "total_tokens": 282,
+      "completion_tokens_details": null,
+      "prompt_tokens_details": null
+    }
+  },
+  "oversize": {
+    "error": {
+      "message": "Requested 7 input and 1048576 output tokens. The combined limit is 1048576.",
+      "type": "context_length_exceeded",
+      "code": "context_length_exceeded",
+      "param": null
+    }
+  },
+  "abort": {
+    "tokens": 13,
+    "finish": "cancelled",
+    "rounds": 4,
+    "exchanges": 4,
+    "ttft_s": 0.2476,
+    "decode_tps": 45.66
+  },
+  "stop": {
+    "tokens": 5,
+    "finish": "stop",
+    "rounds": 1,
+    "exchanges": 1,
+    "ttft_s": 0.2301,
+    "decode_tps": 49.52
+  }
+}

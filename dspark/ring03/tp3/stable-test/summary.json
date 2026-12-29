@@ -1,0 +1,150 @@
+{
+  "original": [
+    {
+      "below": {
+        "comparisons": 25,
+        "changed": 0,
+        "first_observed": {
+          "same": 25
+        },
+        "logits": 0,
+        "feedback": 0
+      },
+      "above": {
+        "comparisons": 65,
+        "changed": 65,
+        "first_observed": {
+          "20.selected": 63,
+          "28.source": 1,
+          "24.source": 1
+        },
+        "logits": 65,
+        "feedback": 65
+      }
+    },
+    {
+      "below": {
+        "comparisons": 25,
+        "changed": 0,
+        "first_observed": {
+          "same": 25
+        },
+        "logits": 0,
+        "feedback": 0
+      },
+      "above": {
+        "comparisons": 65,
+        "changed": 65,
+        "first_observed": {
+          "24.source": 5,
+          "24.selected": 1,
+          "20.selected": 59
+        },
+        "logits": 65,
+        "feedback": 65
+      }
+    },
+    {
+      "below": {
+        "comparisons": 25,
+        "changed": 0,
+        "first_observed": {
+          "same": 25
+        },
+        "logits": 0,
+        "feedback": 0
+      },
+      "above": {
+        "comparisons": 65,
+        "changed": 65,
+        "first_observed": {
+          "24.source": 3,
+          "20.selected": 61,
+          "24.selected": 1
+        },
+        "logits": 65,
+        "feedback": 65
+      }
+    }
+  ],
+  "stable": [
+    {
+      "below": {
+        "comparisons": 25,
+        "changed": 0,
+        "first_observed": {
+          "same": 25
+        },
+        "logits": 0,
+        "feedback": 0
+      },
+      "above": {
+        "comparisons": 65,
+        "changed": 0,
+        "first_observed": {
+          "same": 65
+        },
+        "logits": 0,
+        "feedback": 0
+      },
+      "index": {
+        "active": 5760,
+        "invalid": 0,
+        "score_changes": 0,
+        "tied_rows": 1296
+      }
+    },
+    {
+      "below": {
+        "comparisons": 25,
+        "changed": 0,
+        "first_observed": {
+          "same": 25
+        },
+        "logits": 0,
+        "feedback": 0
+      },
+      "above": {
+        "comparisons": 65,
+        "changed": 0,
+        "first_observed": {
+          "same": 65
+        },
+        "logits": 0,
+        "feedback": 0
+      },
+      "index": {
+        "active": 5760,
+        "invalid": 0,
+        "score_changes": 0,
+        "tied_rows": 1309
+      }
+    },
+    {
+      "below": {
+        "comparisons": 25,
+        "changed": 0,
+        "first_observed": {
+          "same": 25
+        },
+        "logits": 0,
+        "feedback": 0
+      },
+      "above": {
+        "comparisons": 65,
+        "changed": 0,
+        "first_observed": {
+          "same": 65
+        },
+        "logits": 0,
+        "feedback": 0
+      },
+      "index": {
+        "active": 5760,
+        "invalid": 0,
+        "score_changes": 0,
+        "tied_rows": 1332
+      }
+    }
+  ]
+}

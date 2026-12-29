@@ -1,0 +1,30 @@
+{
+  "before_used_free_mib": "25236, 6876",
+  "asleep_used_free_mib": "588, 31524",
+  "after_used_free_mib": "25236, 6876",
+  "sleep": {
+    "is_sleeping": true,
+    "level": 1,
+    "reclaimed_bytes": 25845301248,
+    "kept_mapped_bytes": 0,
+    "host_backup_bytes": 23926407168,
+    "evicted_checkpoints": 5,
+    "evicted_pages": 2,
+    "elapsed_ms": 19409
+  },
+  "wake_request_wall_s": 9.014999999955762,
+  "timings": {
+    "cache_n": 0,
+    "prompt_n": 40,
+    "prompt_ms": 63.433262,
+    "prompt_per_token_ms": 1.58583155,
+    "prompt_per_second": 630.5839986598829,
+    "predicted_n": 16,
+    "predicted_ms": 41.705829,
+    "predicted_per_token_ms": 2.7803886,
+    "predicted_per_second": 359.66195516698633,
+    "draft_n": 12,
+    "draft_n_accepted": 10
+  },
+  "content": "1. Mercury\n2. Venus\n3. Earth\n4. Mars"
+}

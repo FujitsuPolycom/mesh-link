@@ -1,0 +1,28 @@
+Prepare a long field engineering report for the following maintenance logs. Compare each turbine with its neighbors, give specific numerical evidence, and finish with a proposed inspection plan. Include one substantial numbered section per turbine.
+
+Turbine 1: 12 hours, bearing 45 C, output 780 kWh, vibration 2 mm/s, oil stable.
+Turbine 2: 13 hours, bearing 46 C, output 789 kWh, vibration 2 mm/s, oil stable.
+Turbine 3: 14 hours, bearing 47 C, output 798 kWh, vibration 2 mm/s, oil stable.
+Turbine 4: 15 hours, bearing 45 C, output 807 kWh, vibration 2 mm/s, oil stable.
+Turbine 5: 12 hours, bearing 46 C, output 816 kWh, vibration 2 mm/s, oil stable.
+Turbine 6: 13 hours, bearing 47 C, output 825 kWh, vibration 2 mm/s, oil stable.
+Turbine 7: 14 hours, bearing 45 C, output 834 kWh, vibration 2 mm/s, oil stable.
+Turbine 8: 15 hours, bearing 46 C, output 780 kWh, vibration 2 mm/s, oil stable.
+Turbine 9: 12 hours, bearing 47 C, output 789 kWh, vibration 2 mm/s, oil stable.
+Turbine 10: 13 hours, bearing 45 C, output 798 kWh, vibration 2 mm/s, oil stable.
+Turbine 11: 14 hours, bearing 46 C, output 807 kWh, vibration 2 mm/s, oil stable.
+Turbine 12: 15 hours, bearing 47 C, output 816 kWh, vibration 2 mm/s, oil stable.
+Turbine 13: 12 hours, bearing 45 C, output 825 kWh, vibration 2 mm/s, oil stable.
+Turbine 14: 13 hours, bearing 46 C, output 834 kWh, vibration 2 mm/s, oil stable.
+Turbine 15: 14 hours, bearing 47 C, output 780 kWh, vibration 2 mm/s, oil stable.
+Turbine 16: 15 hours, bearing 68 C, output 789 kWh, vibration 8 mm/s, oil stable.
+Turbine 17: 12 hours, bearing 46 C, output 798 kWh, vibration 2 mm/s, oil stable.
+Turbine 18: 13 hours, bearing 47 C, output 807 kWh, vibration 2 mm/s, oil stable.
+Turbine 19: 14 hours, bearing 45 C, output 816 kWh, vibration 2 mm/s, oil stable.
+Turbine 20: 15 hours, bearing 46 C, output 825 kWh, vibration 2 mm/s, oil stable.
+Turbine 21: 12 hours, bearing 47 C, output 834 kWh, vibration 2 mm/s, oil stable.
+Turbine 22: 13 hours, bearing 45 C, output 780 kWh, vibration 2 mm/s, oil stable.
+Turbine 23: 14 hours, bearing 46 C, output 789 kWh, vibration 2 mm/s, oil stable.
+Turbine 24: 15 hours, bearing 47 C, output 798 kWh, vibration 2 mm/s, oil stable.
+
+Field engineering report

@@ -1,0 +1,30 @@
+{
+  "rank": 1,
+  "host": "spark-1",
+  "free": 111409061888,
+  "total": 130663235584,
+  "planned_weights": 95147805464,
+  "fixed": 103765134616,
+  "supply": 109798449152,
+  "headroom": 1610612736,
+  "revision": "8108c1f477ea07125394e8be834696f6f9b13cfe",
+  "seconds": 51.47301825112663,
+  "layers": 40,
+  "draft_layers": 3,
+  "allocated": 103222390784,
+  "reserved": 103257473024,
+  "peak": 103226134528,
+  "free_after": 4882866176,
+  "head_shape": [
+    43136,
+    5120
+  ],
+  "system": [
+    "MemAvailable:   17722060 kB",
+    "SwapFree:       16617016 kB"
+  ],
+  "memory": [
+    "VmRSS:\t 1913432 kB",
+    "VmSwap:\t       0 kB"
+  ]
+}

@@ -1,0 +1,233 @@
+{
+  "exchanges": 408,
+  "ranks": [
+    {
+      "active": 93714,
+      "tied": 29680,
+      "rss_kib": 3215216,
+      "swap_kib": 0,
+      "min_free_bytes": 1403588608
+    },
+    {
+      "active": 93714,
+      "tied": 29825,
+      "rss_kib": 3204496,
+      "swap_kib": 0,
+      "min_free_bytes": 2253438976
+    },
+    {
+      "active": 93714,
+      "tied": 29838,
+      "rss_kib": 3218340,
+      "swap_kib": 0,
+      "min_free_bytes": 1350873088
+    }
+  ],
+  "cases": [
+    {
+      "topic": "edge",
+      "seed": 721,
+      "prompt": 513,
+      "output": 32,
+      "prompt_blocks": 5,
+      "feedback_rows": 128,
+      "feedback_start": 385,
+      "rounds": 6,
+      "accepted_in_budget": 25,
+      "first_s": 0.9745574239641428,
+      "prefill_tps": 501.55901599347476,
+      "decode_tps": 64.86090599138939,
+      "quarters": [
+        {
+          "tokens": 8,
+          "rounds": 2,
+          "tps": 48.62248014572013,
+          "yield_per_round": 4
+        },
+        {
+          "tokens": 13,
+          "rounds": 2,
+          "tps": 85.55683990832043,
+          "yield_per_round": 6.5
+        },
+        {
+          "tokens": 8,
+          "rounds": 1,
+          "tps": 109.84373560417912,
+          "yield_per_round": 8
+        },
+        {
+          "tokens": 2,
+          "rounds": 1,
+          "tps": 22.582257932302614,
+          "yield_per_round": 2
+        }
+      ],
+      "first_eos": null
+    },
+    {
+      "topic": "dispatch",
+      "seed": 4702,
+      "prompt": 417,
+      "output": 384,
+      "prompt_blocks": 4,
+      "feedback_rows": 128,
+      "feedback_start": 289,
+      "rounds": 104,
+      "accepted_in_budget": 279,
+      "first_s": 0.8409471639897674,
+      "prefill_tps": 477.3739979119789,
+      "decode_tps": 52.50776679547503,
+      "quarters": [
+        {
+          "tokens": 100,
+          "rounds": 41,
+          "tps": 36.778817393148564,
+          "yield_per_round": 2.4390243902439024
+        },
+        {
+          "tokens": 92,
+          "rounds": 20,
+          "tps": 60.83112185494617,
+          "yield_per_round": 4.6
+        },
+        {
+          "tokens": 100,
+          "rounds": 15,
+          "tps": 85.3867944891783,
+          "yield_per_round": 6.666666666666667
+        },
+        {
+          "tokens": 91,
+          "rounds": 28,
+          "tps": 48.130781857530636,
+          "yield_per_round": 3.25
+        }
+      ],
+      "first_eos": null
+    },
+    {
+      "topic": "maintenance",
+      "seed": 7138,
+      "prompt": 740,
+      "output": 1024,
+      "prompt_blocks": 6,
+      "feedback_rows": 128,
+      "feedback_start": 612,
+      "rounds": 257,
+      "accepted_in_budget": 766,
+      "first_s": 1.3519878580700606,
+      "prefill_tps": 535.5132818937842,
+      "decode_tps": 56.42788272248179,
+      "quarters": [
+        {
+          "tokens": 257,
+          "rounds": 81,
+          "tps": 46.76638630832856,
+          "yield_per_round": 3.1728395061728394
+        },
+        {
+          "tokens": 256,
+          "rounds": 66,
+          "tps": 54.81107332977116,
+          "yield_per_round": 3.878787878787879
+        },
+        {
+          "tokens": 260,
+          "rounds": 57,
+          "tps": 63.169438621240936,
+          "yield_per_round": 4.56140350877193
+        },
+        {
+          "tokens": 250,
+          "rounds": 53,
+          "tps": 65.01065476740119,
+          "yield_per_round": 4.716981132075472
+        }
+      ],
+      "first_eos": null
+    },
+    {
+      "topic": "limit",
+      "seed": 724,
+      "prompt": 1903,
+      "output": 128,
+      "prompt_blocks": 15,
+      "feedback_rows": 128,
+      "feedback_start": 1775,
+      "rounds": 18,
+      "accepted_in_budget": 109,
+      "first_s": 3.4169943800661713,
+      "prefill_tps": 553.568066018579,
+      "decode_tps": 89.50926871026525,
+      "quarters": [
+        {
+          "tokens": 36,
+          "rounds": 5,
+          "tps": 88.16980233639039,
+          "yield_per_round": 7.2
+        },
+        {
+          "tokens": 34,
+          "rounds": 5,
+          "tps": 88.17437764344002,
+          "yield_per_round": 6.8
+        },
+        {
+          "tokens": 31,
+          "rounds": 4,
+          "tps": 99.34597918201298,
+          "yield_per_round": 7.75
+        },
+        {
+          "tokens": 26,
+          "rounds": 4,
+          "tps": 83.12852727059844,
+          "yield_per_round": 6.5
+        }
+      ],
+      "first_eos": null
+    },
+    {
+      "topic": "reset",
+      "seed": 725,
+      "prompt": 17,
+      "output": 32,
+      "prompt_blocks": 1,
+      "feedback_rows": 17,
+      "feedback_start": 0,
+      "rounds": 18,
+      "accepted_in_budget": 13,
+      "first_s": 0.13943779398687184,
+      "prefill_tps": 106.11101441384977,
+      "decode_tps": 27.94040538391371,
+      "quarters": [
+        {
+          "tokens": 9,
+          "rounds": 5,
+          "tps": 29.197794840959858,
+          "yield_per_round": 1.8
+        },
+        {
+          "tokens": 8,
+          "rounds": 5,
+          "tps": 25.767728713690552,
+          "yield_per_round": 1.6
+        },
+        {
+          "tokens": 8,
+          "rounds": 5,
+          "tps": 25.589031858068164,
+          "yield_per_round": 1.6
+        },
+        {
+          "tokens": 6,
+          "rounds": 3,
+          "tps": 33.70599372182698,
+          "yield_per_round": 2
+        }
+      ],
+      "first_eos": null
+    }
+  ]
+}

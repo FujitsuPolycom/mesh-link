@@ -1,0 +1,14 @@
+{
+  "traced_five": 932,
+  "traced_seven": 837,
+  "matches": 24,
+  "total": 24,
+  "remote_seven_vs_five_pct": 10.383,
+  "local_seven_vs_five_pct": 12.359,
+  "offload_vs_local_seven_pct": -6.849,
+  "offload_vs_local_mixed_seven_pct": -8.595,
+  "local_5_ms_per_round": 40.121519527929195,
+  "remote_5_ms_per_round": 42.31365067244042,
+  "local_7_ms_per_round": 43.323204807295255,
+  "remote_7_ms_per_round": 46.5103905923698
+}

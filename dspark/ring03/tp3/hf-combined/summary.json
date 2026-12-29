@@ -1,0 +1,36 @@
+{
+  "calls": 343,
+  "matched": 1024,
+  "cases": [
+    {
+      "prompt": 740,
+      "output": 512,
+      "first_s": 0.5017732670530677,
+      "prefill_tps": 1358.3762547105714,
+      "tps": 45.28770762277908,
+      "rounds": 177,
+      "baseline_rounds": 511,
+      "encoder_calls": 0,
+      "feedback": 128,
+      "feedback_start": 612,
+      "pairs": 19,
+      "eos": null
+    },
+    {
+      "prompt": 1331,
+      "output": 512,
+      "first_s": 0.895528260152787,
+      "prefill_tps": 1438.0575781025314,
+      "tps": 48.924754532275976,
+      "rounds": 164,
+      "baseline_rounds": 511,
+      "encoder_calls": 1,
+      "feedback": 128,
+      "feedback_start": 1203,
+      "pairs": 19,
+      "eos": null,
+      "label": true,
+      "vessel": true
+    }
+  ]
+}

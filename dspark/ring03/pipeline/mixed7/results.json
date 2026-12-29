@@ -1,0 +1,31 @@
+{
+  "unique_outputs": 13,
+  "local": {
+    "requests": 8,
+    "decode_tps": 79.52550910861264,
+    "min_tps": 44.21033146500229,
+    "max_tps": 169.7323827256711,
+    "wall_tps": 72.71443686437443,
+    "rounds": 564.0,
+    "accepted": 1487.0,
+    "acceptance": 0.37664640324214793,
+    "decode_updates": 0,
+    "reused": 0,
+    "reply_ms": null,
+    "send_only_ms": null
+  },
+  "remote": {
+    "requests": 8,
+    "decode_tps": 72.68991285363417,
+    "min_tps": 43.8198733991473,
+    "max_tps": 159.9905915043032,
+    "wall_tps": 67.41473133629636,
+    "rounds": 580.0,
+    "accepted": 1471.0,
+    "acceptance": 0.3623152709359606,
+    "decode_updates": 587,
+    "reused": 0,
+    "reply_ms": 2.707335,
+    "send_only_ms": null
+  }
+}

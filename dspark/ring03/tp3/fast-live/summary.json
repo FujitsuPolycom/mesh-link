@@ -1,0 +1,1284 @@
+{
+  "ranks": [
+    {
+      "checked": 190948,
+      "changed": 52137,
+      "rss_kib": 3010500,
+      "swap_kib": 0,
+      "free_bytes": 2097459200
+    },
+    {
+      "checked": 190948,
+      "changed": 52496,
+      "rss_kib": 3003644,
+      "swap_kib": 0,
+      "free_bytes": 1984155648
+    },
+    {
+      "checked": 190948,
+      "changed": 53428,
+      "rss_kib": 3017744,
+      "swap_kib": 0,
+      "free_bytes": 1100775424
+    }
+  ],
+  "exchanges": 2688,
+  "pairs": [
+    {
+      "topic": "dispatch",
+      "seed": 4702,
+      "arm": "later",
+      "rounds": 120,
+      "dense": 49.03458103797199,
+      "fast": 47.126179418118916,
+      "gain_pct": -3.8919504958658147,
+      "fast_first": true,
+      "mean_ms_saved": {
+        "verify_and_vote": -0.8181165632170936,
+        "exchange": 0.1337191672064364,
+        "remainder": -1.951464203496774
+      },
+      "faster_rounds": 59
+    },
+    {
+      "topic": "dispatch",
+      "seed": 4702,
+      "arm": "trim",
+      "rounds": 122,
+      "dense": 47.613286511701276,
+      "fast": 50.62404228383979,
+      "gain_pct": 6.323352141210847,
+      "fast_first": false,
+      "mean_ms_saved": {
+        "verify_and_vote": 2.9999248141453405,
+        "exchange": 0.1436847750647146,
+        "remainder": 0.7776851884135213
+      },
+      "faster_rounds": 118
+    },
+    {
+      "topic": "dispatch",
+      "seed": 4802,
+      "arm": "trim",
+      "rounds": 113,
+      "dense": 50.94417896928865,
+      "fast": 50.99055124191412,
+      "gain_pct": 0.09102565506733384,
+      "fast_first": true,
+      "mean_ms_saved": {
+        "verify_and_vote": 0.6173704256328334,
+        "exchange": -0.45566812808732543,
+        "remainder": -0.10119685573519858
+      },
+      "faster_rounds": 84
+    },
+    {
+      "topic": "dispatch",
+      "seed": 4802,
+      "arm": "later",
+      "rounds": 113,
+      "dense": 49.60497186254683,
+      "fast": 52.08450734520362,
+      "gain_pct": 4.998562421378794,
+      "fast_first": false,
+      "mean_ms_saved": {
+        "verify_and_vote": 3.076486901454298,
+        "exchange": 0.11662197241609075,
+        "remainder": 0.05968759429797662
+      },
+      "faster_rounds": 106
+    },
+    {
+      "topic": "maintenance",
+      "seed": 7138,
+      "arm": "trim",
+      "rounds": 226,
+      "dense": 62.34528980526058,
+      "fast": 66.0376064695787,
+      "gain_pct": 5.922366670924628,
+      "fast_first": false,
+      "mean_ms_saved": {
+        "verify_and_vote": 4.217066057232431,
+        "exchange": -0.13167011465020148,
+        "remainder": -0.025908867581294175
+      },
+      "faster_rounds": 211
+    },
+    {
+      "topic": "maintenance",
+      "seed": 7138,
+      "arm": "later",
+      "rounds": 223,
+      "dense": 64.4500004858938,
+      "fast": 66.50130822781338,
+      "gain_pct": 3.1827893350730996,
+      "fast_first": true,
+      "mean_ms_saved": {
+        "verify_and_vote": 1.5447886259766972,
+        "exchange": 0.4084086736806171,
+        "remainder": 0.24237870572828124
+      },
+      "faster_rounds": 200
+    }
+  ],
+  "results": {
+    "all.fast": {
+      "requests": 6,
+      "transport": {
+        "app_bytes": 11144068,
+        "app_mbps": 1.4512477107882327,
+        "rpc_share": 0.07558412984494882,
+        "median_rpc_ms": 4.4924181420356035
+      },
+      "decode_tps": 58.24359099837125,
+      "decode_through_stop_tps": 58.25315006761143,
+      "decode_through_stop_tokens": 3578,
+      "per_pass": [
+        60.38608180159141,
+        51.531724106676954
+      ],
+      "rounds": 917,
+      "tokens_per_round": 3.90185387131952,
+      "mean_round_ms": 66.98099359074727,
+      "live_rows": 6865,
+      "depth2": {
+        "attempts": 40,
+        "wins": 8,
+        "reached": 37
+      },
+      "depth3": {
+        "attempts": 12,
+        "wins": 2,
+        "reached": 8
+      },
+      "root_forks": 249,
+      "quarters": [
+        {
+          "tokens": 910,
+          "rounds": 286,
+          "tps": 49.503973776834265,
+          "yield_per_round": 3.1818181818181817
+        },
+        {
+          "tokens": 886,
+          "rounds": 264,
+          "tps": 50.89223024346116,
+          "yield_per_round": 3.356060606060606
+        },
+        {
+          "tokens": 918,
+          "rounds": 177,
+          "tps": 73.22433045328214,
+          "yield_per_round": 5.186440677966102
+        },
+        {
+          "tokens": 864,
+          "rounds": 190,
+          "tps": 65.98918478244985,
+          "yield_per_round": 4.5473684210526315
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "prefill_tps": 117.07188319648112,
+      "median_first_token_s": 3.580245636519976,
+      "end_to_end_tps": 40.577072452082696
+    },
+    "dispatch.fast": {
+      "requests": 4,
+      "transport": {
+        "app_bytes": 4794384,
+        "app_mbps": 1.2551843161995764,
+        "rpc_share": 0.07593216185886102,
+        "median_rpc_ms": 4.484986420720816
+      },
+      "decode_tps": 50.135282562310174,
+      "decode_through_stop_tps": 50.14426054233101,
+      "decode_through_stop_tokens": 1532,
+      "per_pass": [
+        48.81252764444355,
+        51.531724106676954
+      ],
+      "rounds": 468,
+      "tokens_per_round": 3.2735042735042734,
+      "mean_round_ms": 65.28173390334138,
+      "live_rows": 3436,
+      "depth2": {
+        "attempts": 27,
+        "wins": 4,
+        "reached": 25
+      },
+      "depth3": {
+        "attempts": 9,
+        "wins": 2,
+        "reached": 6
+      },
+      "root_forks": 173,
+      "quarters": [
+        {
+          "tokens": 392,
+          "rounds": 141,
+          "tps": 43.7520547611731,
+          "yield_per_round": 2.780141843971631
+        },
+        {
+          "tokens": 380,
+          "rounds": 148,
+          "tps": 40.63116066391638,
+          "yield_per_round": 2.5675675675675675
+        },
+        {
+          "tokens": 394,
+          "rounds": 85,
+          "tps": 66.21552505845035,
+          "yield_per_round": 4.635294117647059
+        },
+        {
+          "tokens": 366,
+          "rounds": 94,
+          "tps": 58.19150173755362,
+          "yield_per_round": 3.893617021276596
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "prefill_tps": 116.6885006771761,
+      "median_first_token_s": 3.570401274948381,
+      "end_to_end_tps": 34.24402132730427
+    },
+    "later.fast": {
+      "requests": 3,
+      "transport": {
+        "app_bytes": 5573280,
+        "app_mbps": 1.4446170972100358,
+        "rpc_share": 0.07372430568860802,
+        "median_rpc_ms": 4.39706607721746
+      },
+      "decode_tps": 57.96451970179038,
+      "decode_through_stop_tps": 57.9735844338914,
+      "decode_through_stop_tokens": 1789,
+      "per_pass": [
+        59.80364267473566,
+        52.08450734520362
+      ],
+      "rounds": 456,
+      "tokens_per_round": 3.9232456140350878,
+      "mean_round_ms": 67.67298679813139,
+      "live_rows": 3460,
+      "depth2": {
+        "attempts": 40,
+        "wins": 8,
+        "reached": 37
+      },
+      "depth3": {
+        "attempts": 12,
+        "wins": 2,
+        "reached": 8
+      },
+      "root_forks": 112,
+      "quarters": [
+        {
+          "tokens": 455,
+          "rounds": 142,
+          "tps": 49.22836762033785,
+          "yield_per_round": 3.204225352112676
+        },
+        {
+          "tokens": 443,
+          "rounds": 131,
+          "tps": 50.64255128050468,
+          "yield_per_round": 3.381679389312977
+        },
+        {
+          "tokens": 459,
+          "rounds": 88,
+          "tps": 73.39926911714258,
+          "yield_per_round": 5.215909090909091
+        },
+        {
+          "tokens": 432,
+          "rounds": 95,
+          "tps": 65.30423915355729,
+          "yield_per_round": 4.5473684210526315
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null,
+        null
+      ],
+      "prefill_tps": 117.53009379514681,
+      "median_first_token_s": 3.571984542068094,
+      "end_to_end_tps": 40.48949177453768
+    },
+    "dispatch.later.fast": {
+      "requests": 2,
+      "transport": {
+        "app_bytes": 2398612,
+        "app_mbps": 1.23954857991624,
+        "rpc_share": 0.07453726311061258,
+        "median_rpc_ms": 4.462625831365585
+      },
+      "decode_tps": 49.48144031922628,
+      "decode_through_stop_tps": 49.49015813125261,
+      "decode_through_stop_tokens": 766,
+      "per_pass": [
+        47.126179418118916,
+        52.08450734520362
+      ],
+      "rounds": 233,
+      "tokens_per_round": 3.2875536480686693,
+      "mean_round_ms": 66.4284328886112,
+      "live_rows": 1745,
+      "depth2": {
+        "attempts": 27,
+        "wins": 4,
+        "reached": 25
+      },
+      "depth3": {
+        "attempts": 9,
+        "wins": 2,
+        "reached": 6
+      },
+      "root_forks": 78,
+      "quarters": [
+        {
+          "tokens": 196,
+          "rounds": 70,
+          "tps": 43.329060781480166,
+          "yield_per_round": 2.8
+        },
+        {
+          "tokens": 190,
+          "rounds": 74,
+          "tps": 39.5684998135723,
+          "yield_per_round": 2.5675675675675675
+        },
+        {
+          "tokens": 197,
+          "rounds": 42,
+          "tps": 66.12496978464875,
+          "yield_per_round": 4.690476190476191
+        },
+        {
+          "tokens": 183,
+          "rounds": 47,
+          "tps": 57.66876225035571,
+          "yield_per_round": 3.893617021276596
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null
+      ],
+      "prefill_tps": 117.29241390297162,
+      "median_first_token_s": 3.542136889998801,
+      "end_to_end_tps": 33.99369000146886
+    },
+    "all.dense": {
+      "requests": 6,
+      "transport": {
+        "app_bytes": 11144068,
+        "app_mbps": 1.4067416619617137,
+        "rpc_share": 0.07415895715248846,
+        "median_rpc_ms": 4.51862602494657
+      },
+      "decode_tps": 56.45740929724913,
+      "decode_through_stop_tps": 56.46694003201052,
+      "decode_through_stop_tokens": 3578,
+      "per_pass": [
+        58.417604896655604,
+        50.265657013027656
+      ],
+      "rounds": 917,
+      "tokens_per_round": 3.90185387131952,
+      "mean_round_ms": 69.09979306666168,
+      "live_rows": 6865,
+      "depth2": {
+        "attempts": 40,
+        "wins": 8,
+        "reached": 37
+      },
+      "depth3": {
+        "attempts": 12,
+        "wins": 2,
+        "reached": 8
+      },
+      "root_forks": 249,
+      "quarters": [
+        {
+          "tokens": 910,
+          "rounds": 286,
+          "tps": 47.5632934286191,
+          "yield_per_round": 3.1818181818181817
+        },
+        {
+          "tokens": 886,
+          "rounds": 264,
+          "tps": 49.40634379928874,
+          "yield_per_round": 3.356060606060606
+        },
+        {
+          "tokens": 918,
+          "rounds": 177,
+          "tps": 70.96972300047284,
+          "yield_per_round": 5.186440677966102
+        },
+        {
+          "tokens": 864,
+          "rounds": 190,
+          "tps": 64.65083730998956,
+          "yield_per_round": 4.5473684210526315
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null,
+        null,
+        null,
+        null,
+        null
+      ],
+      "prefill_tps": 113.3893341674416,
+      "median_first_token_s": 3.6760219569550827,
+      "end_to_end_tps": 39.32292846841833
+    },
+    "dispatch.dense": {
+      "requests": 4,
+      "transport": {
+        "app_bytes": 4794384,
+        "app_mbps": 1.2335271677007342,
+        "rpc_share": 0.07446969112284067,
+        "median_rpc_ms": 4.475866095162928
+      },
+      "decode_tps": 49.270240476084226,
+      "decode_through_stop_tps": 49.27913904485735,
+      "decode_through_stop_tokens": 1532,
+      "per_pass": [
+        48.31348306246386,
+        50.265657013027656
+      ],
+      "rounds": 468,
+      "tokens_per_round": 3.2735042735042734,
+      "mean_round_ms": 66.42778946532525,
+      "live_rows": 3436,
+      "depth2": {
+        "attempts": 27,
+        "wins": 4,
+        "reached": 25
+      },
+      "depth3": {
+        "attempts": 9,
+        "wins": 2,
+        "reached": 6
+      },
+      "root_forks": 173,
+      "quarters": [
+        {
+          "tokens": 392,
+          "rounds": 141,
+          "tps": 42.56921531871093,
+          "yield_per_round": 2.780141843971631
+        },
+        {
+          "tokens": 380,
+          "rounds": 148,
+          "tps": 40.112823311085315,
+          "yield_per_round": 2.5675675675675675
+        },
+        {
+          "tokens": 394,
+          "rounds": 85,
+          "tps": 64.94693794301902,
+          "yield_per_round": 4.635294117647059
+        },
+        {
+          "tokens": 366,
+          "rounds": 94,
+          "tps": 57.729595077803474,
+          "yield_per_round": 3.893617021276596
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null,
+        null,
+        null
+      ],
+      "prefill_tps": 113.43775936260361,
+      "median_first_token_s": 3.669705071952194,
+      "end_to_end_tps": 33.53636903339701
+    },
+    "later.dense": {
+      "requests": 3,
+      "transport": {
+        "app_bytes": 5573280,
+        "app_mbps": 1.419736691084404,
+        "rpc_share": 0.07628520589473818,
+        "median_rpc_ms": 4.564449889585376
+      },
+      "decode_tps": 56.96620617369841,
+      "decode_through_stop_tps": 56.97625633419691,
+      "decode_through_stop_tokens": 1789,
+      "per_pass": [
+        59.36601579791979,
+        49.60497186254683
+      ],
+      "rounds": 456,
+      "tokens_per_round": 3.9232456140350878,
+      "mean_round_ms": 68.85755341704282,
+      "live_rows": 3460,
+      "depth2": {
+        "attempts": 40,
+        "wins": 8,
+        "reached": 37
+      },
+      "depth3": {
+        "attempts": 12,
+        "wins": 2,
+        "reached": 8
+      },
+      "root_forks": 112,
+      "quarters": [
+        {
+          "tokens": 455,
+          "rounds": 142,
+          "tps": 48.086661653142805,
+          "yield_per_round": 3.204225352112676
+        },
+        {
+          "tokens": 443,
+          "rounds": 131,
+          "tps": 50.06600286655499,
+          "yield_per_round": 3.381679389312977
+        },
+        {
+          "tokens": 459,
+          "rounds": 88,
+          "tps": 71.84632762449814,
+          "yield_per_round": 5.215909090909091
+        },
+        {
+          "tokens": 432,
+          "rounds": 95,
+          "tps": 64.47755613737364,
+          "yield_per_round": 4.5473684210526315
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null,
+        null
+      ],
+      "prefill_tps": 113.43642802543195,
+      "median_first_token_s": 3.677397432969883,
+      "end_to_end_tps": 39.57357947545858
+    },
+    "dispatch.later.dense": {
+      "requests": 2,
+      "transport": {
+        "app_bytes": 2398612,
+        "app_mbps": 1.2354574613599185,
+        "rpc_share": 0.07617284847797302,
+        "median_rpc_ms": 4.522513831034303
+      },
+      "decode_tps": 49.31812728578536,
+      "decode_through_stop_tps": 49.32748154194881,
+      "decode_through_stop_tokens": 766,
+      "per_pass": [
+        49.03458103797199,
+        49.60497186254683
+      ],
+      "rounds": 233,
+      "tokens_per_round": 3.2875536480686693,
+      "mean_round_ms": 66.64750652783451,
+      "live_rows": 1745,
+      "depth2": {
+        "attempts": 27,
+        "wins": 4,
+        "reached": 25
+      },
+      "depth3": {
+        "attempts": 9,
+        "wins": 2,
+        "reached": 6
+      },
+      "root_forks": 78,
+      "quarters": [
+        {
+          "tokens": 196,
+          "rounds": 70,
+          "tps": 42.59896365131004,
+          "yield_per_round": 2.8
+        },
+        {
+          "tokens": 190,
+          "rounds": 74,
+          "tps": 39.89509754310589,
+          "yield_per_round": 2.5675675675675675
+        },
+        {
+          "tokens": 197,
+          "rounds": 42,
+          "tps": 66.09541832188464,
+          "yield_per_round": 4.690476190476191
+        },
+        {
+          "tokens": 183,
+          "rounds": 47,
+          "tps": 57.46063957107122,
+          "yield_per_round": 3.893617021276596
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null
+      ],
+      "prefill_tps": 113.63191322159678,
+      "median_first_token_s": 3.657310222974047,
+      "end_to_end_tps": 33.57676092719808
+    },
+    "trim.dense": {
+      "requests": 3,
+      "transport": {
+        "app_bytes": 5565256,
+        "app_mbps": 1.392592438764458,
+        "rpc_share": 0.07207035360071111,
+        "median_rpc_ms": 4.437249852344394
+      },
+      "decode_tps": 55.95762065908593,
+      "decode_through_stop_tps": 55.966648710659356,
+      "decode_through_stop_tokens": 1789,
+      "per_pass": [
+        57.49902046600094,
+        50.94417896928865
+      ],
+      "rounds": 461,
+      "tokens_per_round": 3.880694143167028,
+      "mean_round_ms": 69.33940538819354,
+      "live_rows": 3405,
+      "depth2": {
+        "attempts": 0,
+        "wins": 0,
+        "reached": 0
+      },
+      "depth3": {
+        "attempts": 0,
+        "wins": 0,
+        "reached": 0
+      },
+      "root_forks": 137,
+      "quarters": [
+        {
+          "tokens": 455,
+          "rounds": 144,
+          "tps": 47.05119507161575,
+          "yield_per_round": 3.1597222222222223
+        },
+        {
+          "tokens": 443,
+          "rounds": 133,
+          "tps": 48.76384173179095,
+          "yield_per_round": 3.330827067669173
+        },
+        {
+          "tokens": 459,
+          "rounds": 89,
+          "tps": 70.1142516185516,
+          "yield_per_round": 5.157303370786517
+        },
+        {
+          "tokens": 432,
+          "rounds": 95,
+          "tps": 64.82505236654397,
+          "yield_per_round": 4.5473684210526315
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null,
+        null
+      ],
+      "prefill_tps": 113.34227939585648,
+      "median_first_token_s": 3.6746464809402823,
+      "end_to_end_tps": 39.07543262227231
+    },
+    "dispatch.trim.dense": {
+      "requests": 2,
+      "transport": {
+        "app_bytes": 2392952,
+        "app_mbps": 1.230150934361857,
+        "rpc_share": 0.0727698380155254,
+        "median_rpc_ms": 4.397202981635928
+      },
+      "decode_tps": 49.22244657023953,
+      "decode_through_stop_tps": 49.23089120935668,
+      "decode_through_stop_tokens": 766,
+      "per_pass": [
+        47.613286511701276,
+        50.94417896928865
+      ],
+      "rounds": 235,
+      "tokens_per_round": 3.2595744680851064,
+      "mean_round_ms": 66.2099423352629,
+      "live_rows": 1691,
+      "depth2": {
+        "attempts": 0,
+        "wins": 0,
+        "reached": 0
+      },
+      "depth3": {
+        "attempts": 0,
+        "wins": 0,
+        "reached": 0
+      },
+      "root_forks": 95,
+      "quarters": [
+        {
+          "tokens": 196,
+          "rounds": 71,
+          "tps": 42.539508505700454,
+          "yield_per_round": 2.76056338028169
+        },
+        {
+          "tokens": 190,
+          "rounds": 74,
+          "tps": 40.332938577558274,
+          "yield_per_round": 2.5675675675675675
+        },
+        {
+          "tokens": 197,
+          "rounds": 43,
+          "tps": 63.83768810271899,
+          "yield_per_round": 4.5813953488372094
+        },
+        {
+          "tokens": 183,
+          "rounds": 47,
+          "tps": 58.00108022029606,
+          "yield_per_round": 3.893617021276596
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null
+      ],
+      "prefill_tps": 113.2442678425971,
+      "median_first_token_s": 3.669705071952194,
+      "end_to_end_tps": 33.496074203442696
+    },
+    "trim.fast": {
+      "requests": 3,
+      "transport": {
+        "app_bytes": 5565256,
+        "app_mbps": 1.4564946884852201,
+        "rpc_share": 0.07746194895679648,
+        "median_rpc_ms": 4.549969919025898
+      },
+      "decode_tps": 58.52536248332644,
+      "decode_through_stop_tps": 58.53542506168397,
+      "decode_through_stop_tokens": 1789,
+      "per_pass": [
+        60.979977478337034,
+        50.99055124191412
+      ],
+      "rounds": 461,
+      "tokens_per_round": 3.880694143167028,
+      "mean_round_ms": 66.29650573268403,
+      "live_rows": 3405,
+      "depth2": {
+        "attempts": 0,
+        "wins": 0,
+        "reached": 0
+      },
+      "depth3": {
+        "attempts": 0,
+        "wins": 0,
+        "reached": 0
+      },
+      "root_forks": 137,
+      "quarters": [
+        {
+          "tokens": 455,
+          "rounds": 144,
+          "tps": 49.78268328240547,
+          "yield_per_round": 3.1597222222222223
+        },
+        {
+          "tokens": 443,
+          "rounds": 133,
+          "tps": 51.144383349353966,
+          "yield_per_round": 3.330827067669173
+        },
+        {
+          "tokens": 459,
+          "rounds": 89,
+          "tps": 73.05022369878331,
+          "yield_per_round": 5.157303370786517
+        },
+        {
+          "tokens": 432,
+          "rounds": 95,
+          "tps": 66.68865085837764,
+          "yield_per_round": 4.5473684210526315
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null,
+        null
+      ],
+      "prefill_tps": 116.61723154298052,
+      "median_first_token_s": 3.588506730971858,
+      "end_to_end_tps": 40.66503283320464
+    },
+    "dispatch.trim.fast": {
+      "requests": 2,
+      "transport": {
+        "app_bytes": 2392952,
+        "app_mbps": 1.2697424619204623,
+        "rpc_share": 0.07736441832128607,
+        "median_rpc_ms": 4.501313902437687
+      },
+      "decode_tps": 50.806635790807455,
+      "decode_through_stop_tps": 50.81588484201688,
+      "decode_through_stop_tokens": 766,
+      "per_pass": [
+        50.62404228383979,
+        50.99055124191412
+      ],
+      "rounds": 235,
+      "tokens_per_round": 3.2595744680851064,
+      "mean_round_ms": 64.14479405837173,
+      "live_rows": 1691,
+      "depth2": {
+        "attempts": 0,
+        "wins": 0,
+        "reached": 0
+      },
+      "depth3": {
+        "attempts": 0,
+        "wins": 0,
+        "reached": 0
+      },
+      "root_forks": 95,
+      "quarters": [
+        {
+          "tokens": 196,
+          "rounds": 71,
+          "tps": 44.18338900228794,
+          "yield_per_round": 2.76056338028169
+        },
+        {
+          "tokens": 190,
+          "rounds": 74,
+          "tps": 41.75247485688377,
+          "yield_per_round": 2.5675675675675675
+        },
+        {
+          "tokens": 197,
+          "rounds": 43,
+          "tps": 66.30632869540241,
+          "yield_per_round": 4.5813953488372094
+        },
+        {
+          "tokens": 183,
+          "rounds": 47,
+          "tps": 58.72380467495378,
+          "yield_per_round": 3.893617021276596
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null
+      ],
+      "prefill_tps": 116.09077443265765,
+      "median_first_token_s": 3.578662369400263,
+      "end_to_end_tps": 34.498066911302104
+    },
+    "maintenance.dense": {
+      "requests": 2,
+      "transport": {
+        "app_bytes": 6344296,
+        "app_mbps": 1.572248688847456,
+        "rpc_share": 0.07385965445256318,
+        "median_rpc_ms": 4.5647218357771635
+      },
+      "decode_tps": 63.38017680334223,
+      "decode_through_stop_tps": 63.39015616658584,
+      "decode_through_stop_tokens": 2046,
+      "per_pass": [
+        63.38017680334223
+      ],
+      "rounds": 449,
+      "tokens_per_round": 4.556792873051225,
+      "mean_round_ms": 71.8848658627094,
+      "live_rows": 3429,
+      "depth2": {
+        "attempts": 13,
+        "wins": 4,
+        "reached": 12
+      },
+      "depth3": {
+        "attempts": 3,
+        "wins": 0,
+        "reached": 2
+      },
+      "root_forks": 76,
+      "quarters": [
+        {
+          "tokens": 518,
+          "rounds": 145,
+          "tps": 52.19738649691973,
+          "yield_per_round": 3.5724137931034483
+        },
+        {
+          "tokens": 506,
+          "rounds": 116,
+          "tps": 59.813420306939264,
+          "yield_per_round": 4.362068965517241
+        },
+        {
+          "tokens": 524,
+          "rounds": 92,
+          "tps": 76.28917029896792,
+          "yield_per_round": 5.695652173913044
+        },
+        {
+          "tokens": 498,
+          "rounds": 96,
+          "tps": 70.89781778172222,
+          "yield_per_round": 5.1875
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null
+      ],
+      "prefill_tps": 113.33480719544261,
+      "median_first_token_s": 6.516170398099348,
+      "end_to_end_tps": 45.16810314648229
+    },
+    "maintenance.trim.dense": {
+      "requests": 1,
+      "transport": {
+        "app_bytes": 3172304,
+        "app_mbps": 1.5466526860636352,
+        "rpc_share": 0.07140695946185158,
+        "median_rpc_ms": 4.506289958953857
+      },
+      "decode_tps": 62.34528980526058,
+      "decode_through_stop_tps": 62.35474394142936,
+      "decode_through_stop_tokens": 1023,
+      "per_pass": [
+        62.34528980526058
+      ],
+      "rounds": 226,
+      "tokens_per_round": 4.5265486725663715,
+      "mean_round_ms": 72.5934930759754,
+      "live_rows": 1714,
+      "depth2": {
+        "attempts": 0,
+        "wins": 0,
+        "reached": 0
+      },
+      "depth3": {
+        "attempts": 0,
+        "wins": 0,
+        "reached": 0
+      },
+      "root_forks": 42,
+      "quarters": [
+        {
+          "tokens": 259,
+          "rounds": 73,
+          "tps": 51.1570978246465,
+          "yield_per_round": 3.547945205479452
+        },
+        {
+          "tokens": 253,
+          "rounds": 59,
+          "tps": 57.84430293616222,
+          "yield_per_round": 4.288135593220339
+        },
+        {
+          "tokens": 262,
+          "rounds": 46,
+          "tps": 75.7114580186294,
+          "yield_per_round": 5.695652173913044
+        },
+        {
+          "tokens": 249,
+          "rounds": 48,
+          "tps": 70.96086063338034,
+          "yield_per_round": 5.1875
+        }
+      ],
+      "first_eos_indices": [
+        null
+      ],
+      "prefill_tps": 113.45294461458036,
+      "median_first_token_s": 6.509371779160574,
+      "end_to_end_tps": 44.653842938820645
+    },
+    "maintenance.fast": {
+      "requests": 2,
+      "transport": {
+        "app_bytes": 6344296,
+        "app_mbps": 1.6439018845331586,
+        "rpc_share": 0.07523967130057298,
+        "median_rpc_ms": 4.504850134253502
+      },
+      "decode_tps": 66.2686461932664,
+      "decode_through_stop_tps": 66.2785416519176,
+      "decode_through_stop_tokens": 2046,
+      "per_pass": [
+        66.2686461932664
+      ],
+      "rounds": 449,
+      "tokens_per_round": 4.556792873051225,
+      "mean_round_ms": 68.7521595900924,
+      "live_rows": 3429,
+      "depth2": {
+        "attempts": 13,
+        "wins": 4,
+        "reached": 12
+      },
+      "depth3": {
+        "attempts": 3,
+        "wins": 0,
+        "reached": 2
+      },
+      "root_forks": 76,
+      "quarters": [
+        {
+          "tokens": 518,
+          "rounds": 145,
+          "tps": 54.97314051955329,
+          "yield_per_round": 3.5724137931034483
+        },
+        {
+          "tokens": 506,
+          "rounds": 116,
+          "tps": 62.80323840487109,
+          "yield_per_round": 4.362068965517241
+        },
+        {
+          "tokens": 524,
+          "rounds": 92,
+          "tps": 79.55606031330551,
+          "yield_per_round": 5.695652173913044
+        },
+        {
+          "tokens": 498,
+          "rounds": 96,
+          "tps": 73.19787253891184,
+          "yield_per_round": 5.1875
+        }
+      ],
+      "first_eos_indices": [
+        null,
+        null
+      ],
+      "prefill_tps": 117.50699644162763,
+      "median_first_token_s": 6.284403066034429,
+      "end_to_end_tps": 47.11165519088586
+    },
+    "maintenance.trim.fast": {
+      "requests": 1,
+      "transport": {
+        "app_bytes": 3172304,
+        "app_mbps": 1.6382511292580286,
+        "rpc_share": 0.07755687056229892,
+        "median_rpc_ms": 4.584945389069617
+      },
+      "decode_tps": 66.0376064695787,
+      "decode_through_stop_tps": 66.04831097719475,
+      "decode_through_stop_tokens": 1023,
+      "per_pass": [
+        66.0376064695787
+      ],
+      "rounds": 226,
+      "tokens_per_round": 4.5265486725663715,
+      "mean_round_ms": 68.53390504004417,
+      "live_rows": 1714,
+      "depth2": {
+        "attempts": 0,
+        "wins": 0,
+        "reached": 0
+      },
+      "depth3": {
+        "attempts": 0,
+        "wins": 0,
+        "reached": 0
+      },
+      "root_forks": 42,
+      "quarters": [
+        {
+          "tokens": 259,
+          "rounds": 73,
+          "tps": 55.06340981298716,
+          "yield_per_round": 3.547945205479452
+        },
+        {
+          "tokens": 253,
+          "rounds": 59,
+          "tps": 61.540344047539534,
+          "yield_per_round": 4.288135593220339
+        },
+        {
+          "tokens": 262,
+          "rounds": 46,
+          "tps": 79.0993653093714,
+          "yield_per_round": 5.695652173913044
+        },
+        {
+          "tokens": 249,
+          "rounds": 48,
+          "tps": 74.07229487825909,
+          "yield_per_round": 5.1875
+        }
+      ],
+      "first_eos_indices": [
+        null
+      ],
+      "prefill_tps": 117.2163154922851,
+      "median_first_token_s": 6.30001893802546,
+      "end_to_end_tps": 46.96121653119846
+    },
+    "maintenance.later.fast": {
+      "requests": 1,
+      "transport": {
+        "app_bytes": 3174668,
+        "app_mbps": 1.6509839701972695,
+        "rpc_share": 0.07290620116791025,
+        "median_rpc_ms": 4.3254271149635315
+      },
+      "decode_tps": 66.50130822781338,
+      "decode_through_stop_tps": 66.51038301365351,
+      "decode_through_stop_tokens": 1023,
+      "per_pass": [
+        66.50130822781338
+      ],
+      "rounds": 223,
+      "tokens_per_round": 4.5874439461883405,
+      "mean_round_ms": 68.97335030000673,
+      "live_rows": 1715,
+      "depth2": {
+        "attempts": 13,
+        "wins": 4,
+        "reached": 12
+      },
+      "depth3": {
+        "attempts": 3,
+        "wins": 0,
+        "reached": 2
+      },
+      "root_forks": 34,
+      "quarters": [
+        {
+          "tokens": 259,
+          "rounds": 72,
+          "tps": 54.883166711224646,
+          "yield_per_round": 3.5972222222222223
+        },
+        {
+          "tokens": 253,
+          "rounds": 57,
+          "tps": 64.11905146284366,
+          "yield_per_round": 4.43859649122807
+        },
+        {
+          "tokens": 262,
+          "rounds": 46,
+          "tps": 80.01805957066357,
+          "yield_per_round": 5.695652173913044
+        },
+        {
+          "tokens": 249,
+          "rounds": 48,
+          "tps": 72.34385441354316,
+          "yield_per_round": 5.1875
+        }
+      ],
+      "first_eos_indices": [
+        null
+      ],
+      "prefill_tps": 117.79912267565287,
+      "median_first_token_s": 6.268787194043398,
+      "end_to_end_tps": 47.263060798415516
+    },
+    "maintenance.later.dense": {
+      "requests": 1,
+      "transport": {
+        "app_bytes": 3174668,
+        "app_mbps": 1.6000575104011845,
+        "rpc_share": 0.07639514981776033,
+        "median_rpc_ms": 4.639793187379837
+      },
+      "decode_tps": 64.4500004858938,
+      "decode_through_stop_tps": 64.46053545501574,
+      "decode_through_stop_tokens": 1023,
+      "per_pass": [
+        64.4500004858938
+      ],
+      "rounds": 223,
+      "tokens_per_round": 4.5874439461883405,
+      "mean_round_ms": 71.16670554791965,
+      "live_rows": 1715,
+      "depth2": {
+        "attempts": 13,
+        "wins": 4,
+        "reached": 12
+      },
+      "depth3": {
+        "attempts": 3,
+        "wins": 0,
+        "reached": 2
+      },
+      "root_forks": 34,
+      "quarters": [
+        {
+          "tokens": 259,
+          "rounds": 72,
+          "tps": 53.280862297023454,
+          "yield_per_round": 3.5972222222222223
+        },
+        {
+          "tokens": 253,
+          "rounds": 57,
+          "tps": 61.92132641481529,
+          "yield_per_round": 4.43859649122807
+        },
+        {
+          "tokens": 262,
+          "rounds": 46,
+          "tps": 76.87576677576368,
+          "yield_per_round": 5.695652173913044
+        },
+        {
+          "tokens": 249,
+          "rounds": 48,
+          "tps": 70.8348868473469,
+          "yield_per_round": 5.1875
+        }
+      ],
+      "first_eos_indices": [
+        null
+      ],
+      "prefill_tps": 113.21691555101354,
+      "median_first_token_s": 6.522969017038122,
+      "end_to_end_tps": 45.69434641083909
+    }
+  }
+}

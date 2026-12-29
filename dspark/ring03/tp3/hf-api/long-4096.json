@@ -1,0 +1,48 @@
+{
+  "count": 4096,
+  "seconds": 53.95115179999266,
+  "response": {
+    "id": "chatcmpl-388ea0a4a43c2b941cd6fe4c",
+    "object": "chat.completion",
+    "created": 1797726672,
+    "model": "deepseek-v4.1-flash-1214",
+    "choices": [
+      {
+        "index": 0,
+        "finish_reason": "stop",
+        "message": {
+          "role": "assistant",
+          "content": "WREN-ORBIT-731\nJuniper Dawn\nviolet"
+        }
+      }
+    ],
+    "usage": {
+      "prompt_tokens": 102433,
+      "completion_tokens": 16,
+      "total_tokens": 102449
+    }
+  },
+  "health": {
+    "status": "ready",
+    "model": "deepseek-v4.1-flash-1214",
+    "max_context": 1048576,
+    "max_concurrency": 1,
+    "target": "TP3 GB10",
+    "draft": "RTX 5090",
+    "completed": 2,
+    "phase": "idle",
+    "prompt_tokens": 102433,
+    "prefilled": 102433,
+    "generated": 16,
+    "rounds": 3,
+    "last": {
+      "tokens": 16,
+      "finish": "stop",
+      "rounds": 3,
+      "exchanges": 3,
+      "ttft_s": 53.5526,
+      "decode_tps": 65.0
+    },
+    "busy": false
+  }
+}

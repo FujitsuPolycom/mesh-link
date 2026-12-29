@@ -1,0 +1,6 @@
+{
+  "spark-0": "2026-12-19T17:37:01-06:00\n    PID     ELAPSED COMMAND\n 557609       03:04 python\nVmHWM:\t 3149036 kB\nVmRSS:\t 3149036 kB\nVmSwap:\t       0 kB",
+  "spark-1": "2026-12-19T17:37:01-06:00\n    PID     ELAPSED COMMAND\n 176051       03:04 python\nVmHWM:\t 3147764 kB\nVmRSS:\t 3147764 kB\nVmSwap:\t       0 kB",
+  "spark-2": "2026-12-19T17:37:01-06:00\n    PID     ELAPSED COMMAND\n2428811       03:04 python\nVmHWM:\t 3161148 kB\nVmRSS:\t 3161148 kB\nVmSwap:\t       0 kB",
+  "rtx5090-host": "2026-12-19T17:37:01-06:00\n    PID     ELAPSED COMMAND\n3818941       05:30 python3.12\nVmHWM:\t 2415220 kB\nVmRSS:\t 2385052 kB\nVmSwap:\t       0 kB"
+}

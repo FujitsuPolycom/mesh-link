@@ -1,0 +1,65 @@
+{
+  "cases": [
+    {
+      "topic": "short",
+      "prompt": 99,
+      "output": 48,
+      "feedback_rows": 99,
+      "rounds": 24,
+      "accepted_in_budget": 23,
+      "target_first_s": 0.24485308397561312,
+      "remote_first_s": 0.2366375089623034,
+      "prefill_s": 0.28430398600175977,
+      "decode_tps": 30.685601208310207
+    },
+    {
+      "topic": "full",
+      "prompt": 128,
+      "output": 32,
+      "feedback_rows": 128,
+      "rounds": 5,
+      "accepted_in_budget": 26,
+      "target_first_s": 0.26685135206207633,
+      "remote_first_s": 0.25847923406399786,
+      "prefill_s": 0.2825784229207784,
+      "decode_tps": 77.64909867698861
+    },
+    {
+      "topic": "partial",
+      "prompt": 129,
+      "output": 48,
+      "feedback_rows": 128,
+      "rounds": 19,
+      "accepted_in_budget": 28,
+      "target_first_s": 0.32110204896889627,
+      "remote_first_s": 0.32475851685740054,
+      "prefill_s": 0.3446407918818295,
+      "decode_tps": 35.59923275083119
+    },
+    {
+      "topic": "multi",
+      "prompt": 417,
+      "output": 64,
+      "feedback_rows": 128,
+      "rounds": 28,
+      "accepted_in_budget": 35,
+      "target_first_s": 0.8161765208933502,
+      "remote_first_s": 0.8202599480282515,
+      "prefill_s": 0.8406209570821375,
+      "decode_tps": 34.47767743981783
+    },
+    {
+      "topic": "reset",
+      "prompt": 17,
+      "output": 32,
+      "feedback_rows": 17,
+      "rounds": 18,
+      "accepted_in_budget": 13,
+      "target_first_s": 0.12854585889726877,
+      "remote_first_s": 0.1287955699954182,
+      "prefill_s": 0.14576975791715086,
+      "decode_tps": 27.068284474100974
+    }
+  ],
+  "exchanges": 99
+}

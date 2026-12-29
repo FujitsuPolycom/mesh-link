@@ -1,0 +1,200 @@
+{
+  "sha256": {
+    "decoder/target/release/mesh-decoder.exe": "d1e3e4b2db4918e581128c327d6cc1dc2f12267ea623698eb2e0b5bfbbe087d7",
+    "decoder/target-linux/release/mesh-decoder": "7bdc8b9c933ecf2c6b3c4beaaa81caad24ccd359832d864a854f44ef4689ec3f",
+    "decoder/decoder.cu": "c0361dc68d17062b1e74c54736021ca7e4eec1acf39f5e199f149f642cc16548",
+    "decoder/src/main.rs": "37123ae6cedb45baba757de19953007a25ac2244a10ff93852da80cc1e75f470",
+    "decoder/src/weights.rs": "82269646450f528f2b07378a432150c9e192ae9ca5d943ee29bfec6a0ba60c8b",
+    "native/src/cuda.rs": "ea121c6447a34e6fe1ecdc46d90d87f4cdb071720a9c936fbdca2da2be63bd9c",
+    "decoder/mistral-files.json": "f5679dae620adbfe2a2e3447a7e554f8ea66bdb120c40c04250dee3d7933c343",
+    "decoder/mistral_layout.py": "c93b0b309b3763e8fded46a3ecd792e5354d0432d2b71810d05afe49ec53014f",
+    "decoder/generate.py": "d966075b6cd59a899640e643f4ba750a8044a31ec69028ea7eb343bda80c8835",
+    "decoder/validate_mistral.py": "a914d4a88d20f9df1dd6618a7cec7ce1a1f0c524a5c8e62b0b5e84408e35c7e8",
+    "decoder/cache/mistral.cubin": "573002a9804c43047a1c6533f9a408a1b3b8df81803cb4297e61b28fd998a9a6",
+    "decoder/cache/mistral.last.map": "e2350f7f3fefe1cd0c254ba6600d178645f3aaaca6687f5a120efa053b53b22f",
+    "decoder/cache/mistral21.last.map": "887cc65524ae8749a8edd472cc21e9f29a8ee2a2bef2c55ac55614c0f51d4415",
+    "models/Mistral-Small-24B-Instruct-2501/tokenizer.json": "b76085f9923309d873994d444989f7eb6ec074b06f25b58f1e8d7b7741070949",
+    "models/Mistral-Small-24B-Instruct-2501/tekken.json": "c4b90a968dbc67ef3975129d0b78a2e3cbb6bea340ab9205f22e8a0308b1ffc5",
+    "peer/mistral.first.map": "f38e4d6eb4e8023f8081bc9c22bb05343281816303635a8f7f65e76990cca5be",
+    "peer/mistral21.first.map": "546ee8897e7116775a529d3ea119fdf2275b8c91ddb59e4090d5957ad0841d91"
+  },
+  "cases": {
+    "math": {
+      "model": "mistral",
+      "prompt": "What is 1234 + 5678? Give only the number.",
+      "prompt_ids": [
+        1,
+        17,
+        4568,
+        1584,
+        1261,
+        20351,
+        27089,
+        1046,
+        18,
+        3,
+        7493,
+        1395,
+        1032,
+        1049,
+        1050,
+        1051,
+        1052,
+        1867,
+        1032,
+        1053,
+        1054,
+        1055,
+        1056,
+        1063,
+        49287,
+        2342,
+        1278,
+        2782,
+        1046,
+        4
+      ],
+      "text": "6912",
+      "requested_tokens": 16,
+      "split": {
+        "ids": [
+          1054,
+          1057,
+          1049,
+          1050,
+          2
+        ],
+        "logits_fnv64": null,
+        "first_ms": [
+          466.111057,
+          466.058062,
+          466.430422
+        ],
+        "decode_tps": [
+          33.59800525954934,
+          33.74169728599164,
+          33.80974532775522
+        ],
+        "cuda_bytes": {
+          "weights": 23572398080,
+          "free_before": 33073856512,
+          "free_after": 9499770880,
+          "total": 33670758400
+        }
+      },
+      "consumer": {
+        "ids": [
+          1054,
+          1057,
+          1049,
+          1050,
+          2
+        ],
+        "logits_fnv64": "956f3b9f495492e5",
+        "first_ms": [
+          466.0856,
+          466.022,
+          466.4147
+        ],
+        "decode_tps": [
+          33.591004329040686,
+          33.73344004344867,
+          33.809254945448764
+        ],
+        "cuda_bytes": {
+          "weights": 23572408320,
+          "free_before": 32431407104,
+          "free_after": 6526005248,
+          "total": 34190458880
+        }
+      },
+      "single": null,
+      "split_wall_seconds": 9.775738099997398,
+      "alternate": {
+        "model": "mistral21",
+        "prompt": "What is 1234 + 5678? Give only the number.",
+        "prompt_ids": [
+          1,
+          17,
+          4568,
+          1584,
+          1261,
+          20351,
+          27089,
+          1046,
+          18,
+          3,
+          7493,
+          1395,
+          1032,
+          1049,
+          1050,
+          1051,
+          1052,
+          1867,
+          1032,
+          1053,
+          1054,
+          1055,
+          1056,
+          1063,
+          49287,
+          2342,
+          1278,
+          2782,
+          1046,
+          4
+        ],
+        "text": "6912",
+        "requested_tokens": 16,
+        "split": {
+          "ids": [
+            1054,
+            1057,
+            1049,
+            1050,
+            2
+          ],
+          "logits_fnv64": null,
+          "first_ms": [
+            452.030829
+          ],
+          "decode_tps": [
+            33.9123373201864
+          ],
+          "cuda_bytes": {
+            "weights": 24683909120,
+            "free_before": 33073856512,
+            "free_after": 8388280320,
+            "total": 33670758400
+          }
+        },
+        "consumer": {
+          "ids": [
+            1054,
+            1057,
+            1049,
+            1050,
+            2
+          ],
+          "logits_fnv64": "956f3b9f495492e5",
+          "first_ms": [
+            452.0195
+          ],
+          "decode_tps": [
+            33.91258860723542
+          ],
+          "cuda_bytes": {
+            "weights": 22460897280,
+            "free_before": 32431407104,
+            "free_after": 7635660800,
+            "total": 34190458880
+          }
+        },
+        "single": null,
+        "split_wall_seconds": 7.4548351999837905,
+        "alternate": null
+      }
+    }
+  }
+}

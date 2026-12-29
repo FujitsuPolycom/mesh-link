@@ -1,0 +1,102 @@
+{
+  "pins": {
+    "core": [
+      "hyperflare-inference",
+      "651d2b7649897f4ef70189920a0543776d79b63e",
+      "ignition"
+    ],
+    "recipes": [
+      "hyperflare-recipes",
+      "1c4b9e62b105b7f25b3274f0e0aaf6730211e175",
+      "hyperflare_recipes"
+    ],
+    "fi": [
+      "flashinfer",
+      "99b0b71dd7c8280188570d60eb26527c5fb67bed",
+      "flashinfer"
+    ]
+  },
+  "hosts": {
+    "spark-0": {
+      "hf_trial.py": "076bfa6f4a15f87b2bb071c10c19e366a55fa2caf2a8adc7b34e96dc42db5deb",
+      "hf_history.py": "68c673e66dc74207f1f75407eb5925bad88d7111ffccc004713bd109c319b34f",
+      "hf_requests.py": "14e97b1ed2f6f801f646c958c9e71335ba1431f8669d7db0f9a376b5b044520a",
+      "fast_index.py": "34984246f223c98cda463f5daab3eed822dba69c06b12e9f1bac30dd203c93b1",
+      "stable_index.py": "999ec6f059300a7b6875b2ffa9e83c3c8530da23b6bcd2aea6cd6f984089c851",
+      "verify.py": "33235f6aeb19b8bef51c8679db3ff92d3337a464973fe61812814465d9b89c3e",
+      "target.py": "b545fc2f1ba71111ce1bfa3daf2f6142f184fa13c05af7b36ecd539f3f03a877",
+      "forward.py": "4d6272c27723dc1510ad5fd7b65863e4302783c5f641b3bf72cf2c6c957e2e7a",
+      "replay.py": "18ef8dfa841a780588a0f8127aaf5dd15f51f873f78e821927f6b83405683bfb",
+      "long_lab.py": "e689554f81c9cfb1c432d34a6bafc67188706a2893ec4fa93999d705b2dba61d",
+      "long_cases.py": "f763ad696e7cb4a5f5d408fdc8b53fc9c040be10e1ee8770633d8ab741590ee8",
+      "proposal.py": "a1478798707c792b7132d86d02ac492610edfb923d80ab639d13e3b353758c30",
+      "branch_lab.py": "2804ea3380a77bf7a233ec8bacfbf90229148755ca169d49b22a6a038b326845",
+      "tail_policy.py": "7dd1de7758fea1ac6554d3b2e0df1530d058fb1d8b6f252db71987f78b9c810e",
+      "branches.py": "13bea96d0876ccf4c4c4a58841af79c6f783fc41a7fdc9e7f6d62b4787fe5a38",
+      "long_policy.py": "fbeeb761c8819146bb8eb8256daa1cd58568ba84f78c5401e09c60fae9d7ed0a",
+      "depths.py": "3c8dd797e014784dc5661026ca6235a35003f8f7f6341260f9d815bd0c763cfe",
+      "link_lab.py": "0ef4339f30942558246cd851acd8546b79b7e015bfac5315b9d52db3368dd80a",
+      "experiment/qualify/deepseek41_remote.py": "363d0e4ee21486d5d4412e0489535d8826e6aa66911d85a96ddb76a781774b44",
+      "651d2b7649897f4ef70189920a0543776d79b63e.pkg.tgz": "1ceaa5121e059a31e5804954b07c8e28cbce28c015628ae0554c7e887a5cd92d",
+      "1c4b9e62b105b7f25b3274f0e0aaf6730211e175.pkg.tgz": "e06071821ff095c035141e6e6b8b8c1ed2eaf21222b23324a30478c462e75cb1",
+      "99b0b71dd7c8280188570d60eb26527c5fb67bed.pkg.tgz": "3ed0731fda6f388d242612c2e8bfeb9a047960cc9a4004c9d0b2423235541706"
+    },
+    "spark-1": {
+      "hf_trial.py": "076bfa6f4a15f87b2bb071c10c19e366a55fa2caf2a8adc7b34e96dc42db5deb",
+      "hf_history.py": "68c673e66dc74207f1f75407eb5925bad88d7111ffccc004713bd109c319b34f",
+      "hf_requests.py": "14e97b1ed2f6f801f646c958c9e71335ba1431f8669d7db0f9a376b5b044520a",
+      "fast_index.py": "34984246f223c98cda463f5daab3eed822dba69c06b12e9f1bac30dd203c93b1",
+      "stable_index.py": "999ec6f059300a7b6875b2ffa9e83c3c8530da23b6bcd2aea6cd6f984089c851",
+      "verify.py": "33235f6aeb19b8bef51c8679db3ff92d3337a464973fe61812814465d9b89c3e",
+      "target.py": "b545fc2f1ba71111ce1bfa3daf2f6142f184fa13c05af7b36ecd539f3f03a877",
+      "forward.py": "4d6272c27723dc1510ad5fd7b65863e4302783c5f641b3bf72cf2c6c957e2e7a",
+      "replay.py": "18ef8dfa841a780588a0f8127aaf5dd15f51f873f78e821927f6b83405683bfb",
+      "long_lab.py": "e689554f81c9cfb1c432d34a6bafc67188706a2893ec4fa93999d705b2dba61d",
+      "long_cases.py": "f763ad696e7cb4a5f5d408fdc8b53fc9c040be10e1ee8770633d8ab741590ee8",
+      "proposal.py": "a1478798707c792b7132d86d02ac492610edfb923d80ab639d13e3b353758c30",
+      "branch_lab.py": "2804ea3380a77bf7a233ec8bacfbf90229148755ca169d49b22a6a038b326845",
+      "tail_policy.py": "7dd1de7758fea1ac6554d3b2e0df1530d058fb1d8b6f252db71987f78b9c810e",
+      "branches.py": "13bea96d0876ccf4c4c4a58841af79c6f783fc41a7fdc9e7f6d62b4787fe5a38",
+      "long_policy.py": "fbeeb761c8819146bb8eb8256daa1cd58568ba84f78c5401e09c60fae9d7ed0a",
+      "depths.py": "3c8dd797e014784dc5661026ca6235a35003f8f7f6341260f9d815bd0c763cfe",
+      "link_lab.py": "0ef4339f30942558246cd851acd8546b79b7e015bfac5315b9d52db3368dd80a",
+      "experiment/qualify/deepseek41_remote.py": "363d0e4ee21486d5d4412e0489535d8826e6aa66911d85a96ddb76a781774b44",
+      "651d2b7649897f4ef70189920a0543776d79b63e.pkg.tgz": "1ceaa5121e059a31e5804954b07c8e28cbce28c015628ae0554c7e887a5cd92d",
+      "1c4b9e62b105b7f25b3274f0e0aaf6730211e175.pkg.tgz": "e06071821ff095c035141e6e6b8b8c1ed2eaf21222b23324a30478c462e75cb1",
+      "99b0b71dd7c8280188570d60eb26527c5fb67bed.pkg.tgz": "3ed0731fda6f388d242612c2e8bfeb9a047960cc9a4004c9d0b2423235541706"
+    },
+    "spark-2": {
+      "hf_trial.py": "076bfa6f4a15f87b2bb071c10c19e366a55fa2caf2a8adc7b34e96dc42db5deb",
+      "hf_history.py": "68c673e66dc74207f1f75407eb5925bad88d7111ffccc004713bd109c319b34f",
+      "hf_requests.py": "14e97b1ed2f6f801f646c958c9e71335ba1431f8669d7db0f9a376b5b044520a",
+      "fast_index.py": "34984246f223c98cda463f5daab3eed822dba69c06b12e9f1bac30dd203c93b1",
+      "stable_index.py": "999ec6f059300a7b6875b2ffa9e83c3c8530da23b6bcd2aea6cd6f984089c851",
+      "verify.py": "33235f6aeb19b8bef51c8679db3ff92d3337a464973fe61812814465d9b89c3e",
+      "target.py": "b545fc2f1ba71111ce1bfa3daf2f6142f184fa13c05af7b36ecd539f3f03a877",
+      "forward.py": "4d6272c27723dc1510ad5fd7b65863e4302783c5f641b3bf72cf2c6c957e2e7a",
+      "replay.py": "18ef8dfa841a780588a0f8127aaf5dd15f51f873f78e821927f6b83405683bfb",
+      "long_lab.py": "e689554f81c9cfb1c432d34a6bafc67188706a2893ec4fa93999d705b2dba61d",
+      "long_cases.py": "f763ad696e7cb4a5f5d408fdc8b53fc9c040be10e1ee8770633d8ab741590ee8",
+      "proposal.py": "a1478798707c792b7132d86d02ac492610edfb923d80ab639d13e3b353758c30",
+      "branch_lab.py": "2804ea3380a77bf7a233ec8bacfbf90229148755ca169d49b22a6a038b326845",
+      "tail_policy.py": "7dd1de7758fea1ac6554d3b2e0df1530d058fb1d8b6f252db71987f78b9c810e",
+      "branches.py": "13bea96d0876ccf4c4c4a58841af79c6f783fc41a7fdc9e7f6d62b4787fe5a38",
+      "long_policy.py": "fbeeb761c8819146bb8eb8256daa1cd58568ba84f78c5401e09c60fae9d7ed0a",
+      "depths.py": "3c8dd797e014784dc5661026ca6235a35003f8f7f6341260f9d815bd0c763cfe",
+      "link_lab.py": "0ef4339f30942558246cd851acd8546b79b7e015bfac5315b9d52db3368dd80a",
+      "experiment/qualify/deepseek41_remote.py": "363d0e4ee21486d5d4412e0489535d8826e6aa66911d85a96ddb76a781774b44",
+      "651d2b7649897f4ef70189920a0543776d79b63e.pkg.tgz": "1ceaa5121e059a31e5804954b07c8e28cbce28c015628ae0554c7e887a5cd92d",
+      "1c4b9e62b105b7f25b3274f0e0aaf6730211e175.pkg.tgz": "e06071821ff095c035141e6e6b8b8c1ed2eaf21222b23324a30478c462e75cb1",
+      "99b0b71dd7c8280188570d60eb26527c5fb67bed.pkg.tgz": "3ed0731fda6f388d242612c2e8bfeb9a047960cc9a4004c9d0b2423235541706"
+    },
+    "rtx5090-host": {
+      "draft.py": "bad94faec8c132c1d60cdc3eef21580d87c139678f2268a32eb0d9523e7f1f1d",
+      "server.py": "e2209fb136fc09c82ba16ece6508e0c49ae15bcd859b2149f201319ce0498cf6",
+      "long_policy.py": "fbeeb761c8819146bb8eb8256daa1cd58568ba84f78c5401e09c60fae9d7ed0a",
+      "tail_policy.py": "7dd1de7758fea1ac6554d3b2e0df1530d058fb1d8b6f252db71987f78b9c810e",
+      "651d2b7649897f4ef70189920a0543776d79b63e.pkg.tgz": "1ceaa5121e059a31e5804954b07c8e28cbce28c015628ae0554c7e887a5cd92d",
+      "1c4b9e62b105b7f25b3274f0e0aaf6730211e175.pkg.tgz": "e06071821ff095c035141e6e6b8b8c1ed2eaf21222b23324a30478c462e75cb1",
+      "99b0b71dd7c8280188570d60eb26527c5fb67bed.pkg.tgz": "3ed0731fda6f388d242612c2e8bfeb9a047960cc9a4004c9d0b2423235541706"
+    }
+  }
+}
