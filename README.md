@@ -2,6 +2,13 @@
 
 Experimental studies on offloading LLM speculative drafters, pipeline stages, and layer activations over commodity **1 GbE and direct 10 GbE Ethernet** across **NVIDIA DGX Spark (GB10)** clusters and **RTX 5090 / RTX 4080 SUPER** hosts.
 
+## Related Public Offload Work
+
+- **Offloaded Vision Encoders:** [flare-local-inference#102](https://github.com/FujitsuPolycom/flare-local-inference/pull/102) · [hyperflare-recipes#39](https://github.com/FujitsuPolycom/hyperflare-recipes/pull/39)
+- **Remote Engram Server & Diskless Client:** [flare-local-inference#90](https://github.com/FujitsuPolycom/flare-local-inference/pull/90)
+- **Gemma 4 `--offload-ple`:** [hyperflare-recipes#37](https://github.com/FujitsuPolycom/hyperflare-recipes/pull/37)
+- **Persistent NVMe KV Context Cache:** [FujitsuPolycom/sparkcache](https://github.com/FujitsuPolycom/sparkcache) · upstream Hyperflare Selene disk offload ([hyperflare-inference#497](https://github.com/NVIDIA/hyperflare-inference/pull/497), [hyperflare-inference#734](https://github.com/NVIDIA/hyperflare-inference/pull/734))
+
 ---
 
 ## Executive Findings
